@@ -5,3 +5,26 @@ dist/
 .venv/
 __pycache__/
 *.pyc
+
+# Leftover from an interrupted scraper run (write_events uses a temp file)
+src/data/*.tmp
+
+# Secrets and local environment
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Python test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
