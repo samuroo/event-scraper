@@ -35,6 +35,36 @@ Captured 29 September 2026 using the descriptive scraper User-Agent:
   `timeofday` is a day-part hint, NOT an event start. Only Aanvang/Vanaf gives a
   usable start; ticketshop links are kept when present, otherwise the agenda URL.
 
+Captured 27 November 2026 using the descriptive scraper User-Agent:
+
+- `filmhuis_lumen.html`: two days with two screenings each from
+  https://filmhuis-lumen.nl/weekoverzicht/. Day headings carry the full date
+  ("Vr. 27 november 2026"); the time button links to the film page.
+- `worm_agenda.html` / `worm_production.html`: two items from
+  https://worm.org/agenda/ (dates without times) and the date/time block of one
+  production page, which gives "Start →" and "End →" times.
+- `maassilo_agenda.html` / `maassilo_event.html`: three cards across the year
+  change from https://maassilo.com/dance/agenda/ and the "Info evenement" card of
+  one event page ("Tijd: 19:00 - 22:00"). Cards print "9 jan" without a year;
+  descriptions only sometimes mention one, so years come from agenda order.
+  nowandwowclub.com redirects to maassilo.com; Now&Wow is the agenda's own
+  `now-en-wow` location filter. robots.txt sets Crawl-delay: 10.
+- `jazzcafe_dizzy.html`: two items from the homepage events block of
+  https://dizzy.nl/. The /events/ archive shows publication dates, not event dates.
+
+- `mono.html`: two programme cards from https://www.mono.ooo/program plus their
+  two records from the page's own embedded Next.js data, which hold the full
+  start ("date":"2026-11-27T22:00:00+01:00"). The site has no robots.txt (404).
+- `toffler.html`: two event cards and the house-hours sentence from
+  https://www.toffler.nl/club/. Cards give only "Friday 27.11". By agreement
+  (27 November 2026) the published "Doors open at 23:00 till 05:00" is used for
+  every night; the parser fails if that sentence disappears. The Paylogic ticket
+  shop disallows all crawling in robots.txt and is only linked.
+
+Not added: Shunter (Rotterdam) has no website that could be found (searched 27
+November 2026; listings exist only on third-party ticket sites and Instagram).
+Export is pending a URL.
+
 Theater de Veste: https://www.theaterdeveste.nl/robots.txt returns HTTP 307 to
 `https://www.theaterdeveste.nl/csq/`, with `x-redirect-reason: no-token` and a
 challenge-target cookie. No browser challenge was attempted. Its module is an
