@@ -2,21 +2,41 @@ import { useState } from 'react';
 import Calendar from './components/Calendar.jsx';
 import EventList from './components/EventList.jsx';
 import SourceFilter from './components/SourceFilter.jsx';
-import { sources } from './data/sources.js';
+import { categories, cities, sources } from './data/sources.js';
 import events from './data/events.json';
 import { dateKey } from './dates.js';
+
+const venueCity = new Map(sources.map((source) => [source.venue, source.city]));
+
+function toggled(set, value) {
+  const next = new Set(set);
+  if (next.has(value)) next.delete(value);
+  else next.add(value);
+  return next;
+}
 
 export default function App() {
   const [today] = useState(() => new Date());
   const [month, setMonth] = useState(() => new Date(today.getFullYear(), today.getMonth(), 1));
   const [selectedDate, setSelectedDate] = useState(() => dateKey(today));
+  const [selectedCities, setSelectedCities] = useState(() => new Set(cities));
   const [selectedSources, setSelectedSources] = useState(() => new Set(sources.map((source) => source.venue)));
 
   function toggleSource(venue) {
+    setSelectedSources((previous) => toggled(previous, venue));
+  }
+
+  function toggleCity(city) {
+    setSelectedCities((previous) => toggled(previous, city));
+  }
+
+  function setSources(venues, checked) {
     setSelectedSources((previous) => {
       const next = new Set(previous);
-      if (next.has(venue)) next.delete(venue);
-      else next.add(venue);
+      for (const venue of venues) {
+        if (checked) next.add(venue);
+        else next.delete(venue);
+      }
       return next;
     });
   }
@@ -28,7 +48,8 @@ export default function App() {
       ? dateKey(today) : null);
   }
 
-  const visibleEvents = events.filter((event) => selectedSources.has(event.venue));
+  const visibleEvents = events.filter((event) =>
+    selectedSources.has(event.venue) && selectedCities.has(venueCity.get(event.venue)));
   const eventDates = new Set(visibleEvents.map((event) => event.date));
   const selectedEvents = visibleEvents
     .filter((event) => event.date === selectedDate)
@@ -36,7 +57,9 @@ export default function App() {
 
   return (
     <main>
-      <SourceFilter sources={sources} selectedSources={selectedSources} onToggle={toggleSource} />
+      <SourceFilter sources={sources} cities={cities} categories={categories}
+        selectedCities={selectedCities} selectedSources={selectedSources}
+        onToggleCity={toggleCity} onToggle={toggleSource} onSetMany={setSources} />
       <div className="calendar-content">
         <Calendar month={month} today={dateKey(today)} selectedDate={selectedDate}
           eventDates={eventDates} onSelectDate={setSelectedDate} onChangeMonth={changeMonth} />

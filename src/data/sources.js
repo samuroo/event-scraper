@@ -1,12 +1,28 @@
 // Labels match the README; values match the venues in events.json.
+// A source may sit in several categories; ticking it anywhere toggles the same filter.
+export const cities = ['Delft', 'Rotterdam'];
+
+export const categories = [
+  { id: 'music', label: 'Music' },
+  { id: 'arts', label: 'Arts & culture' },
+  { id: 'learning', label: 'Workshops & learning' },
+];
+
 export const sources = [
-  { label: 'HAL015', venue: 'HAL015' },
-  { label: 'Jazz Cafe Bebop', venue: 'Jazz Cafe Bebop' },
-  { label: 'OPEN Delft', venue: 'OPEN Delft' },
-  { label: 'Delfts Brouwhuis', venue: 'Delfts Brouwhuis' },
-  { label: 'TU Delft', venue: 'TU Delft / Studium Generale' },
-  { label: 'Theater de Veste', venue: 'Theater de Veste' },
-  { label: 'OJV De Koornbeurs', venue: 'OJV De Koornbeurs' },
-  { label: 'STECK', venue: 'STECK' },
-  { label: 'Cultuurlab', venue: 'Cultuurlab' },
+  { label: 'Jazz Cafe Bebop', venue: 'Jazz Cafe Bebop', city: 'Delft', categories: ['music'] },
+  { label: 'STECK', venue: 'STECK', city: 'Delft', categories: ['music'] },
+  { label: 'OJV De Koornbeurs', venue: 'OJV De Koornbeurs', city: 'Delft', categories: ['music', 'arts'] },
+  { label: 'HAL015', venue: 'HAL015', city: 'Delft', categories: ['music', 'arts'] },
+  { label: 'Theater de Veste', venue: 'Theater de Veste', city: 'Delft', categories: ['arts'] },
+  { label: 'Cultuurlab', venue: 'Cultuurlab', city: 'Delft', categories: ['arts', 'music'] },
+  { label: 'Filmhuis Lumen', venue: 'Filmhuis Lumen', city: 'Delft', categories: ['arts'] },
+  { label: 'Delfts Brouwhuis', venue: 'Delfts Brouwhuis', city: 'Delft', categories: ['arts'] },
+  { label: 'TU Delft', venue: 'TU Delft / Studium Generale', city: 'Delft', categories: ['learning'] },
+  { label: 'OPEN Delft', venue: 'OPEN Delft', city: 'Delft', categories: ['learning'] },
+  { label: 'Worm', venue: 'Worm', city: 'Rotterdam', categories: ['music', 'arts'] },
+  { label: 'Maassilo', venue: 'Maassilo', city: 'Rotterdam', categories: ['music'] },
+  { label: 'Now&Wow', venue: 'Now&Wow', city: 'Rotterdam', categories: ['music'] },
+  { label: 'Jazz Cafe Dizzy', venue: 'Jazz Cafe Dizzy', city: 'Rotterdam', categories: ['music'] },
+  { label: 'Mono', venue: 'Mono', city: 'Rotterdam', categories: ['music', 'arts'] },
+  { label: 'Toffler', venue: 'Toffler', city: 'Rotterdam', categories: ['music'] },
 ];
