@@ -89,6 +89,8 @@ class NormalizationTests(unittest.TestCase):
         for text in ('zaterdag 3 oktober 2026', '3 okt. 2026', '03-10-2026', '2026-10-03'):
             self.assertEqual(parse_date(text), '2026-10-03')
         self.assertEqual(parse_date('1 jan', year=2027), '2027-01-01')
+        for text in ('Sat 3 October 2026', '03 October 2026', 'Saturday 3 Oct 2026'):
+            self.assertEqual(parse_date(text), '2026-10-03')
         self.assertEqual(parse_date('2026-09-30T23:30:00Z'), '2026-10-01')
         for text in ('3 oktober', '31 februari 2026', '2026-13-01'):
             with self.assertRaises(ValueError):

@@ -13,6 +13,14 @@ def required_text(node):
     return node.get_text(" ", strip=True)
 
 
+def fetch_entry(fetch, url):
+    """Fetch one event detail page; a failure skips that entry, not the whole source."""
+    try:
+        return fetch(url)
+    except (OSError, RuntimeError) as error:  # requests errors and FetchError
+        raise ParseError(f"Could not fetch {url}: {error}") from error
+
+
 def parse_cards(cards, extract, *, source, base_url):
     if not cards:
         raise ParseError("No recognizable event entries; the page may be empty or have changed")

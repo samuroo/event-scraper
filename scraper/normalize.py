@@ -15,6 +15,9 @@ MONTHS = {
     "augustus": 8, "sep": 9, "sept": 9, "september": 9,
     "okt": 10, "oktober": 10, "nov": 11, "november": 11,
     "dec": 12, "december": 12,
+    # English names used by Worm and Jazz Cafe Dizzy.
+    "january": 1, "february": 2, "mar": 3, "march": 3, "may": 5,
+    "june": 6, "july": 7, "august": 8, "oct": 10, "october": 10,
 }
 VENUES = {
     "hal015": "HAL015", "hal 015": "HAL015",
@@ -43,7 +46,9 @@ def parse_date(value, *, year=None):
     if numeric:
         day, month, event_year = map(int, numeric.groups())
         return date(event_year, month, day).isoformat()
-    text = re.sub(r"^(?:maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|ma|di|wo|do|vr|za|zo)[.,]?\s+", "", text)
+    text = re.sub(r"^(?:maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|ma|di|wo|do|vr|za|zo"
+                  r"|monday|tuesday|wednesday|thursday|friday|saturday|sunday|mon|tue|wed|thu|fri|sat|sun)[.,]?\s+",
+                  "", text)
     match = re.fullmatch(r"(\d{1,2})\s+([a-z]+)\.?(?:\s+(\d{4}))?", text)
     if not match or match[2] not in MONTHS:
         raise ValueError(f"Unrecognized date: {value!r}")
