@@ -2,11 +2,14 @@
 
 **Live website: [samuroo.github.io/event-scraper](https://samuroo.github.io/event-scraper/)**
 
-A community event web scraper for Delft, collecting local events into a simple
-calendar. The project may later expand to Den Haag and possibly Rotterdam.
+A community event web scraper for Delft and Rotterdam, collecting local events
+into a simple calendar. The project may later expand to Den Haag.
 
-Use the Sources checkboxes to filter both the event list and calendar dots.
-All sources start selected; on mobile the checklist appears above the calendar.
+Use the City checkboxes and the Sources dropdowns (Music, Arts & culture,
+Workshops & learning) to filter both the event list and calendar dots. A source
+can appear in more than one dropdown; ticking it anywhere toggles the same
+filter. Everything starts selected; on mobile the filters appear above the
+calendar. Cities and categories are set per source in `src/data/sources.js`.
 
 ## Project structure
 
@@ -14,6 +17,7 @@ All sources start selected; on mobile the checklist appears above the calendar.
 src/
   components/           React calendar and event list
   data/events.json      Generated event data
+  data/sources.js       Source labels, city and categories for the sidebar
 scraper/
   run.py                Collect, filter, sort and write events
   normalize.py          Shared dates, times, venues and stable IDs
@@ -83,7 +87,7 @@ scraper does **not** publish the site.
 
 ## Event sources
 
-Checked 29 September 2026. “Partial” means some listings are intentionally skipped.
+Checked 29 September 2026; Rotterdam sources and Filmhuis Lumen added 27 November 2026. “Partial” means some listings are intentionally skipped.
 
 | Source | Parsing method | Coverage | Works? |
 | --- | --- | --- | --- |
@@ -96,6 +100,13 @@ Checked 29 September 2026. “Partial” means some listings are intentionally s
 | [OJV De Koornbeurs](https://koornbeurs.nl/agenda/) | HTML agenda + page update date | Public activities; missing years anchored to page update, inconsistent weekdays skipped | Partial |
 | [STECK](https://shop.steck.nl/) | Dated ticket listings | Public events at STECK, Kromstraat 25, Delft | Yes |
 | [Cultuurlab](https://cultuurlab.nl/) | First-party agenda data loaded by its page script | Entries with explicit start times; doors-only, untimed and cancelled entries skipped | Partial |
+| [Filmhuis Lumen](https://filmhuis-lumen.nl/weekoverzicht/) | HTML week overview | Every screening this week; no end times published | Yes |
+| [Worm](https://worm.org/agenda/) (Rotterdam) | HTML agenda + one production page per event | Events with an advertised start; doors-only skipped | Yes |
+| [Maassilo](https://maassilo.com/dance/agenda/?location%5B%5D=maassilo) (Rotterdam) | HTML agenda + event pages | Next 6 weeks only (robots Crawl-delay 10s); years inferred from agenda order | Partial |
+| [Now&Wow](https://maassilo.com/dance/agenda/?location%5B%5D=now-en-wow) (Rotterdam) | Maassilo agenda, Now&Wow location | As Maassilo | Partial |
+| [Jazz Cafe Dizzy](https://dizzy.nl/) (Rotterdam) | Homepage event cards | Events shown on the homepage (about a month ahead) | Partial |
+| [Mono](https://www.mono.ooo/program) (Rotterdam) | Programme cards + start times from the page's embedded data | Listed programme; no end times published | Yes |
+| [Toffler](https://www.toffler.nl/club/) (Rotterdam) | HTML club listing | Upcoming nights; **times are the club's published house hours (23:00–05:00), not per-event times** | Partial |
 
 No browser automation is needed. Fetching uses a clear User-Agent, robots rules,
 timeouts and request spacing. Past starts are excluded, including earlier today.

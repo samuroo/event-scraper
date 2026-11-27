@@ -1,1542 +1,111 @@
 [
   {
-    "id": "event-da2754e4abc95ee899e8",
-    "title": "Kinderboekenweek: Spot aan: Speurtocht!",
-    "date": "2026-09-30",
-    "startTime": "00:00",
-    "endTime": "00:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7060/spot-aan-speurtocht/30-09-2026"
-  },
-  {
-    "id": "event-218fe70cb389b51ba552",
-    "title": "Babylezen",
-    "date": "2026-09-30",
-    "startTime": "10:30",
-    "endTime": "11:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7377/babylezen/30-09-2026"
-  },
-  {
-    "id": "event-971e231255da090ccb07",
-    "title": "Het danspaleis",
-    "date": "2026-09-30",
-    "startTime": "14:00",
+    "id": "event-b3a3406b35c147f71269",
+    "title": "The Return || Focus on Andrey Zvyagintsev",
+    "date": "2026-11-27",
+    "startTime": "16:40",
     "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/het-danspaleis/"
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/the-return-english-subtitles/"
   },
   {
-    "id": "event-738b82b2ad0ba10c4b81",
-    "title": "Interactieve kindervoorstelling van ZieZus",
-    "date": "2026-09-30",
-    "startTime": "16:00",
-    "endTime": "17:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7064/interactieve-kindervoorstelling-van-ziezus/30-09-2026"
-  },
-  {
-    "id": "event-71b32c7bb5768270e67d",
-    "title": "Kinderboekenweek: Spot Aan! Een interactieve voorstelling van ZieZus. Sta jij op het podium?",
-    "date": "2026-09-30",
-    "startTime": "16:00",
-    "endTime": "17:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7064/spot-aan-een-interactieve-voorstelling-van-ziezus-sta-jij-op-het-podium/30-09-2026"
-  },
-  {
-    "id": "event-f5207caf23973b1374f2",
-    "title": "Poëzie lezen met Anne Vegter",
-    "date": "2026-09-30",
-    "startTime": "20:00",
-    "endTime": "21:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7117/pozie-lezen-met-anne-vegter/30-09-2026"
-  },
-  {
-    "id": "event-0c39d62e77cc27b05ffa",
-    "title": "Peutervoorlezen+",
-    "date": "2026-10-01",
-    "startTime": "10:30",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7244/peutervoorlezen-1/01-10-2026"
-  },
-  {
-    "id": "event-ab6c1ce22671b71b0ac2",
-    "title": "Kinderboekenweek: Klooibakken",
-    "date": "2026-10-01",
-    "startTime": "11:00",
-    "endTime": "13:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7290/klooibakken/01-10-2026"
-  },
-  {
-    "id": "event-c2fc466c08cbe30d5374",
-    "title": "Schrijfcafé",
-    "date": "2026-10-01",
-    "startTime": "13:30",
-    "endTime": "15:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7331/schrijfcafe/01-10-2026"
-  },
-  {
-    "id": "event-24d242ae32d9bcc457d5",
-    "title": "Kinderboekenweek: Spot Aan! Naspeelworkshop",
-    "date": "2026-10-01",
-    "startTime": "16:00",
-    "endTime": "17:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7063/spot-aan-naspeelworkshop/01-10-2026"
-  },
-  {
-    "id": "event-f4d21367b4ac8fc41c2b",
-    "title": "Twilight Safari",
-    "date": "2026-10-01",
-    "startTime": "18:30",
-    "endTime": "20:30",
-    "venue": "TU Delft / Studium Generale",
-    "url": "https://www.tudelft.nl/evenementen/2026/sg/10-oct/twilight-safari"
-  },
-  {
-    "id": "event-001d9b1328a40a4333d3",
-    "title": "Silent Book Club",
-    "date": "2026-10-01",
-    "startTime": "19:30",
-    "endTime": "21:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7269/silent-book-club/01-10-2026"
-  },
-  {
-    "id": "event-b2d8187fd0e81fe1ff0b",
-    "title": "Stips & Brokamp",
-    "date": "2026-10-01",
-    "startTime": "20:30",
+    "id": "event-75f956f4498fb0d2bddc",
+    "title": "Foret Ivre",
+    "date": "2026-11-27",
+    "startTime": "16:55",
     "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/stips-brokamp/"
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/here-x-deff-foret-ivre-inleiding/"
   },
   {
-    "id": "event-db550554d36b4972fe32",
-    "title": "Informatiepunt Digitale Overheid (IDO)",
-    "date": "2026-10-02",
-    "startTime": "10:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/6806/informatiepunt-digitale-overheid-ido/02-10-2026"
-  },
-  {
-    "id": "event-23bce1cef05333bcbcac",
-    "title": "Muziekbingo! FeelGoodClub 6070",
-    "date": "2026-10-02",
-    "startTime": "18:30",
-    "endTime": "19:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7536/muziekbingo-feelgoodclub-6070/02-10-2026"
-  },
-  {
-    "id": "event-e9a034e46cbdf74a5961",
-    "title": "Popjam",
-    "date": "2026-10-02",
-    "startTime": "20:00",
+    "id": "event-7a5b7c3e5cd17af0cd94",
+    "title": "The Cycle of Love",
+    "date": "2026-11-27",
+    "startTime": "17:20",
     "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/popjam/"
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/the-cycle-of-love/"
   },
   {
-    "id": "event-81a2894b64024546938c",
-    "title": "Het Blauwe Podium in OPEN",
-    "date": "2026-10-03",
-    "startTime": "14:00",
-    "endTime": "15:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7417/het-blauwe-podium-in-open/03-10-2026"
-  },
-  {
-    "id": "event-c90d063a4d2f9e138a83",
-    "title": "groover jazz sunday",
-    "date": "2026-10-04",
-    "startTime": "15:00",
+    "id": "event-a28fefd8d3a929296708",
+    "title": "The Only Living Pickpocket in New York",
+    "date": "2026-11-27",
+    "startTime": "18:25",
     "endTime": null,
-    "venue": "Delfts Brouwhuis",
-    "url": "https://delftsbrouwhuis.nl/events/#event-5112"
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/the-only-living-pickpocket-in-new-york/"
   },
   {
-    "id": "event-c03da05f625dab557d69",
-    "title": "Delft Vertelt #42",
-    "date": "2026-10-04",
-    "startTime": "15:00",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/delft-vertelt-42/"
-  },
-  {
-    "id": "event-6636e0102533eb647088",
-    "title": "Board Game Basement",
-    "date": "2026-10-05",
-    "startTime": "20:00",
-    "endTime": "00:00",
-    "venue": "OJV De Koornbeurs",
-    "url": "https://koornbeurs.nl/agenda/"
-  },
-  {
-    "id": "event-22fe6680ac11c43a7da0",
-    "title": "Informatiepunt Digitale Overheid (IDO)",
-    "date": "2026-10-06",
-    "startTime": "10:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/6768/informatiepunt-digitale-overheid-ido/06-10-2026"
-  },
-  {
-    "id": "event-fbfe940aa7985ff641f1",
-    "title": "Peutervoorlezen+",
-    "date": "2026-10-06",
-    "startTime": "10:30",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7215/peutervoorlezen-1/06-10-2026"
-  },
-  {
-    "id": "event-38099ad99f7fd508d404",
-    "title": "Kinderboekenweek: Klooibakken",
-    "date": "2026-10-06",
-    "startTime": "11:00",
-    "endTime": "13:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7291/klooibakken/06-10-2026"
-  },
-  {
-    "id": "event-f15529accf7f924e867e",
-    "title": "Would you want to simulate death?",
-    "date": "2026-10-06",
-    "startTime": "12:45",
-    "endTime": "13:30",
-    "venue": "TU Delft / Studium Generale",
-    "url": "https://www.tudelft.nl/evenementen/2026/sg/10-oct/would-you-want-to-simulate-death"
-  },
-  {
-    "id": "event-230d6e6a90a0b9789588",
-    "title": "Taalcafé",
-    "date": "2026-10-06",
-    "startTime": "20:00",
-    "endTime": "21:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7281/taalcafe/06-10-2026"
-  },
-  {
-    "id": "event-b36ed56d725c33d8e93e",
-    "title": "Peutervoorlezen+",
-    "date": "2026-10-08",
-    "startTime": "10:30",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7245/peutervoorlezen-1/08-10-2026"
-  },
-  {
-    "id": "event-ce85a0b504dfef311ff3",
-    "title": "Kinderboekenweek: Klooibakken",
-    "date": "2026-10-08",
-    "startTime": "11:00",
-    "endTime": "13:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7292/klooibakken/08-10-2026"
-  },
-  {
-    "id": "event-aacd908b0515188ecb8a",
-    "title": "Sci-fi in the Space Basement",
-    "date": "2026-10-08",
-    "startTime": "12:45",
-    "endTime": "14:00",
-    "venue": "TU Delft / Studium Generale",
-    "url": "https://www.tudelft.nl/evenementen/2026/sg/10-oct/sci-fi-in-the-space-basement"
-  },
-  {
-    "id": "event-c2d5561c37c3127eb717",
-    "title": "Kinderboekenweek Schrijfworkshop",
-    "date": "2026-10-08",
-    "startTime": "16:00",
-    "endTime": "17:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7065/schrijfworkshop/08-10-2026"
-  },
-  {
-    "id": "event-ba05de659b19917176d5",
-    "title": "Offline Library",
-    "date": "2026-10-08",
-    "startTime": "19:30",
-    "endTime": "21:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7523/offline-library/08-10-2026"
-  },
-  {
-    "id": "event-b6020b31e69ec04d3a73",
-    "title": "Roel C. Verburg - Try out",
-    "date": "2026-10-08",
-    "startTime": "20:30",
-    "endTime": null,
-    "venue": "Cultuurlab",
-    "url": "https://www.ticketkantoor.nl/shop/IQaNrvofDQ"
-  },
-  {
-    "id": "event-903614c17ebea9a7cb43",
-    "title": "Anne & Bas | De Natte Dromen Revue | try-out",
-    "date": "2026-10-08",
-    "startTime": "20:30",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/anne-bas-de-natte-dromen-revue-try-out/"
-  },
-  {
-    "id": "event-f0137a2159c5cbbd00c2",
-    "title": "Informatiepunt Digitale Overheid (IDO)",
-    "date": "2026-10-09",
-    "startTime": "10:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/6807/informatiepunt-digitale-overheid-ido/09-10-2026"
-  },
-  {
-    "id": "event-172a01aa70e86f9515ae",
-    "title": "Oktoberfest Weekender",
-    "date": "2026-10-09",
-    "startTime": "17:30",
-    "endTime": null,
-    "venue": "Delfts Brouwhuis",
-    "url": "https://delftsbrouwhuis.nl/events/#event-5409"
-  },
-  {
-    "id": "event-86ddf573d305c4baab6b",
-    "title": "Back to the 90's & 00's QuizAvond",
-    "date": "2026-10-09",
-    "startTime": "20:00",
-    "endTime": null,
-    "venue": "Cultuurlab",
-    "url": "https://cultuurlab.nl/"
-  },
-  {
-    "id": "event-a986d5605d79e87e1f6f",
-    "title": "Kelderjam",
-    "date": "2026-10-09",
-    "startTime": "20:00",
-    "endTime": "01:00",
-    "venue": "OJV De Koornbeurs",
-    "url": "https://koornbeurs.nl/agenda/"
-  },
-  {
-    "id": "event-c0fa897ea0408b00c343",
-    "title": "Kinderboekenweek: Vertelvoorstelling De Trollenkoning",
-    "date": "2026-10-10",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7297/vertelvoorstelling-de-trollenkoning/10-10-2026"
-  },
-  {
-    "id": "event-fa313d39e05416dd8a94",
-    "title": "Schrijver op bezoek: Mohana van den Kroonenberg",
-    "date": "2026-10-10",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7297/schrijver-op-bezoek-mohana-van-den-kroonenberg/10-10-2026"
-  },
-  {
-    "id": "event-dfc1492c5cf23a108aff",
-    "title": "Operastichting Delcanto: De gloriejaren van Rembrandt",
-    "date": "2026-10-10",
-    "startTime": "15:00",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/operastichting-delcanto-de-gloriejaren-van-rembrandt-3/"
-  },
-  {
-    "id": "event-b7f8b890c403a2a6edb4",
-    "title": "Oktoberfest weekender",
-    "date": "2026-10-10",
-    "startTime": "16:00",
-    "endTime": null,
-    "venue": "Delfts Brouwhuis",
-    "url": "https://delftsbrouwhuis.nl/events/#event-5120"
-  },
-  {
-    "id": "event-9a9df4e329847e732acc",
-    "title": "Operastichting Delcanto: De gloriejaren van Rembrandt",
-    "date": "2026-10-10",
-    "startTime": "20:00",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/operastichting-delcanto-de-gloriejaren-van-rembrandt-2/"
-  },
-  {
-    "id": "event-221b525637d439ef4ec5",
-    "title": "Metalcafé",
-    "date": "2026-10-10",
-    "startTime": "20:00",
-    "endTime": "02:00",
-    "venue": "OJV De Koornbeurs",
-    "url": "https://koornbeurs.nl/agenda/"
-  },
-  {
-    "id": "event-059f621fc043a94b1e18",
-    "title": "Operastichting Delcanto: De gloriejaren van Rembrandt",
-    "date": "2026-10-11",
-    "startTime": "14:00",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/operastichting-delcanto-de-gloriejaren-van-rembrandt/"
-  },
-  {
-    "id": "event-4141b73d7837ecd1aef5",
-    "title": "Knipkring Delft: ontdek de kunst van het papierknippen",
-    "date": "2026-10-12",
-    "startTime": "13:30",
-    "endTime": "15:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7473/knipkring-delft-ontdek-de-kunst-van-het-papierknippen/12-10-2026"
-  },
-  {
-    "id": "event-99f63b13ec18c025b120",
-    "title": "Alzheimercafé",
-    "date": "2026-10-12",
-    "startTime": "19:00",
-    "endTime": "21:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7318/alzheimercaf/12-10-2026"
-  },
-  {
-    "id": "event-2b9f443112e588b0867c",
-    "title": "Critical Mass | Looksmaxxing? A Satirical Workshop",
-    "date": "2026-10-12",
-    "startTime": "19:00",
-    "endTime": "21:00",
-    "venue": "TU Delft / Studium Generale",
-    "url": "https://www.tudelft.nl/evenementen/2026/sg/10-oct/h"
-  },
-  {
-    "id": "event-babe8d411ab07dfb744d",
-    "title": "Spellenavond in OPEN",
-    "date": "2026-10-12",
-    "startTime": "19:30",
-    "endTime": "21:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7461/spellenavond-in-open/12-10-2026"
-  },
-  {
-    "id": "event-14c7f2a8d59ca346eb78",
-    "title": "Digitale Huiskamer",
-    "date": "2026-10-13",
-    "startTime": "10:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7134/digitale-huiskamer/13-10-2026"
-  },
-  {
-    "id": "event-f49b55f707735ae2cad6",
-    "title": "Informatiepunt Digitale Overheid (IDO)",
-    "date": "2026-10-13",
-    "startTime": "10:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/6769/informatiepunt-digitale-overheid-ido/13-10-2026"
-  },
-  {
-    "id": "event-1ebd5b22b5098585f1f5",
-    "title": "Peutervoorlezen+",
-    "date": "2026-10-13",
-    "startTime": "10:30",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7216/peutervoorlezen-1/13-10-2026"
-  },
-  {
-    "id": "event-3ef19058ecf95bbcbb1d",
-    "title": "Lunchpauzeconcert",
-    "date": "2026-10-13",
-    "startTime": "12:15",
-    "endTime": "13:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7071/lunchpauzeconcert/13-10-2026"
-  },
-  {
-    "id": "event-90d7b832d07cf6f99ead",
-    "title": "Brouwhuis Pubquiz",
-    "date": "2026-10-13",
-    "startTime": "20:00",
-    "endTime": null,
-    "venue": "Delfts Brouwhuis",
-    "url": "https://delftsbrouwhuis.nl/events/#event-1663"
-  },
-  {
-    "id": "event-f2649a0a32a8d11c0660",
-    "title": "Dominion",
-    "date": "2026-10-13",
-    "startTime": "20:00",
-    "endTime": "00:00",
-    "venue": "OJV De Koornbeurs",
-    "url": "https://koornbeurs.nl/agenda/"
-  },
-  {
-    "id": "event-e0ed78f21a19fc274fb6",
-    "title": "Delftse Schrijvers: Margriet de Graaf",
-    "date": "2026-10-13",
-    "startTime": "20:00",
-    "endTime": "21:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7344/delftse-schrijvers-margriet-de-graaf/13-10-2026"
-  },
-  {
-    "id": "event-f08658fa7aa580bf7032",
-    "title": "Taalcafé",
-    "date": "2026-10-13",
-    "startTime": "20:00",
-    "endTime": "21:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7282/taalcafe/13-10-2026"
-  },
-  {
-    "id": "event-68f44ca13fcbe22ea81f",
-    "title": "Datawandeling: De verborgen laag van Delft",
-    "date": "2026-10-14",
-    "startTime": "18:00",
-    "endTime": "20:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7466/datawandeling-de-verborgen-laag-van-delft/14-10-2026"
-  },
-  {
-    "id": "event-140383e628a40b1348d2",
-    "title": "Sjors van der Panne – Van Boeijen tot Brel",
-    "date": "2026-10-14",
-    "startTime": "20:30",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/sjors-van-der-panne-van-boeijen-tot-brel/"
-  },
-  {
-    "id": "event-0214a03608e9bf72cbe1",
-    "title": "Peutervoorlezen+",
-    "date": "2026-10-15",
-    "startTime": "10:30",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7246/peutervoorlezen-1/15-10-2026"
-  },
-  {
-    "id": "event-c25b2753a78d2aeea0dc",
-    "title": "What should TU Delft do about Ukraine? | Joris Luyendijk",
-    "date": "2026-10-15",
-    "startTime": "20:00",
-    "endTime": "22:00",
-    "venue": "TU Delft / Studium Generale",
-    "url": "https://www.tudelft.nl/evenementen/2026/sg/10-oct/what-should-tu-delft-do-about-ukraine-joris-luyendijk"
-  },
-  {
-    "id": "event-4159f212536001cb87cd",
-    "title": "Datawandeling: De verborgen laag van Delft",
-    "date": "2026-10-16",
-    "startTime": "09:30",
-    "endTime": "11:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7467/datawandeling-de-verborgen-laag-van-delft/16-10-2026"
-  },
-  {
-    "id": "event-f8f23e44432847785cb4",
-    "title": "Informatiepunt Digitale Overheid (IDO)",
-    "date": "2026-10-16",
-    "startTime": "10:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/6808/informatiepunt-digitale-overheid-ido/16-10-2026"
-  },
-  {
-    "id": "event-4ef750768b6350429fef",
-    "title": "Boeklancering Delft Vertelt 2",
-    "date": "2026-10-16",
-    "startTime": "16:00",
-    "endTime": "17:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7550/boeklancering-delft-vertelt-2/16-10-2026"
-  },
-  {
-    "id": "event-e0b25dacc6cf3f73ed26",
-    "title": "Latin in the City",
-    "date": "2026-10-16",
-    "startTime": "20:00",
-    "endTime": "00:00",
-    "venue": "Cultuurlab",
-    "url": "https://www.ticketkantoor.nl/shop/qWNckXxLbZ"
-  },
-  {
-    "id": "event-3260fc660353f290b3b0",
-    "title": "Guido Spek – Voor Spek En Bonen",
-    "date": "2026-10-16",
-    "startTime": "20:30",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/guido-spek-voor-spek-en-bonen/"
-  },
-  {
-    "id": "event-35590004fef84db44cd8",
-    "title": "Indie-Rock Band Night",
-    "date": "2026-10-16",
-    "startTime": "20:30",
-    "endTime": "01:00",
-    "venue": "OJV De Koornbeurs",
-    "url": "https://koornbeurs.nl/agenda/"
-  },
-  {
-    "id": "event-fe63b0788ae4828c3e7a",
-    "title": "Cultuurbarbaren: Hossein leest: De grotteling – Benji Davis",
-    "date": "2026-10-17",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7345/cultuurbarbaren-hossein-leest-de-grotteling-benji-davis/17-10-2026"
-  },
-  {
-    "id": "event-c24ba5a43ffa2fe900a2",
-    "title": "Biertocht Delft | Herfst editie | 2026",
-    "date": "2026-10-17",
-    "startTime": "12:00",
-    "endTime": "23:00",
-    "venue": "Jazz Cafe Bebop",
-    "url": "https://shop.jazzcafebebop.nl/home/biertocht-delft-herfst-2026/date/196/2026-10-17"
-  },
-  {
-    "id": "event-44b2487a8047be6f9d54",
-    "title": "Tijdig Tukken",
-    "date": "2026-10-17",
-    "startTime": "20:00",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/tijdig-tukken/"
-  },
-  {
-    "id": "event-855b175326681e25994c",
-    "title": "Kelderjam",
-    "date": "2026-10-17",
-    "startTime": "20:00",
-    "endTime": "01:00",
-    "venue": "OJV De Koornbeurs",
-    "url": "https://koornbeurs.nl/agenda/"
-  },
-  {
-    "id": "event-b8e6058de4f965ce0291",
-    "title": "Biertocht Delft | Herfst editie | 2026",
-    "date": "2026-10-18",
-    "startTime": "12:00",
-    "endTime": "22:00",
-    "venue": "Jazz Cafe Bebop",
-    "url": "https://shop.jazzcafebebop.nl/home/biertocht-delft-herfst-2026/date/197/2026-10-18"
-  },
-  {
-    "id": "event-9d33ffa2aabf54182cea",
-    "title": "Ruben Hoeke Band | Tribute to the Blues",
-    "date": "2026-10-18",
-    "startTime": "15:00",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/ruben-hoeke-band-tribute-tot-the-blues/"
-  },
-  {
-    "id": "event-543d094a6c3681d6b714",
-    "title": "Cultuurbarbaren Minecraft Robots",
-    "date": "2026-10-19",
-    "startTime": "10:00",
-    "endTime": "15:15",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7500/cultuurbarbaren-minecraft-robots/19-10-2026"
-  },
-  {
-    "id": "event-0d56f468c0d20c844981",
-    "title": "Cultuurbarbaren: Durven tekenen!",
-    "date": "2026-10-19",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7350/cultuurbarbaren-durven-tekenen/19-10-2026"
-  },
-  {
-    "id": "event-ed3f46214422dc5503fc",
-    "title": "Cultuurbarbaren: Ineke leest: Prinses Arabella in het theater – Mylo Freeman",
-    "date": "2026-10-19",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7346/cultuurbarbaren-ineke-leest-prinses-arabella-in-het-theater-mylo-freeman/19-10-2026"
-  },
-  {
-    "id": "event-37671b0d3c2e70b7178d",
-    "title": "Cultuurbarbaren: Spot on Stip!",
-    "date": "2026-10-19",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7347/cultuurbarbaren-spot-on-stip/19-10-2026"
-  },
-  {
-    "id": "event-6cfc2720cb1b8c6e26bc",
-    "title": "Cultuurbarbaren Workshops voor en door Cultuurbarbaren",
-    "date": "2026-10-19",
-    "startTime": "11:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7501/cultuurbarbaren-workshops-voor-en-door-cultuurbarbaren/19-10-2026"
-  },
-  {
-    "id": "event-c390cbe24f40f53c7570",
-    "title": "Cultuurbarbaren: Durven tekenen!",
-    "date": "2026-10-19",
-    "startTime": "11:15",
-    "endTime": "12:15",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7351/cultuurbarbaren-durven-tekenen/19-10-2026"
-  },
-  {
-    "id": "event-454ff1102a6b22c7b609",
-    "title": "Cultuurbarbaren: Spot on Stip!",
-    "date": "2026-10-19",
-    "startTime": "11:15",
-    "endTime": "12:15",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7348/cultuurbarbaren-spot-on-stip/19-10-2026"
-  },
-  {
-    "id": "event-de849fe6d69d1907cd6f",
-    "title": "Cultuurbarbaren: Sportslim (TU Delft Science Centre)",
-    "date": "2026-10-19",
-    "startTime": "12:00",
-    "endTime": "15:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7513/cultuurbarbaren-sportslim-tu-delft-science-centre/19-10-2026"
-  },
-  {
-    "id": "event-a5a7d281b1801f2deed4",
-    "title": "Cultuurbarbaren Workshops voor en door Cultuurbarbaren",
-    "date": "2026-10-19",
-    "startTime": "13:00",
-    "endTime": "14:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7503/cultuurbarbaren-workshops-voor-en-door-cultuurbarbaren/19-10-2026"
-  },
-  {
-    "id": "event-8224094ff04e7b4f75b0",
-    "title": "Cultuurbarbaren: Voorstelling De blauwe kiekendief",
-    "date": "2026-10-19",
-    "startTime": "15:00",
-    "endTime": "15:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7520/cultuurbarbaren-voorstelling-de-blauwe-kiekendief/19-10-2026"
-  },
-  {
-    "id": "event-7c457a663208f13e6b6e",
-    "title": "Cultuurbarbaren Minecraft Robots",
-    "date": "2026-10-20",
-    "startTime": "10:00",
-    "endTime": "15:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7517/cultuurbarbaren-minecraft-robots/20-10-2026"
-  },
-  {
-    "id": "event-6116d2b1323e67e0e70d",
-    "title": "Cultuurbarbaren: Kim leest: Boer Boris, dans met mij! – Ted van Lieshout",
-    "date": "2026-10-20",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7361/cultuurbarbaren-kim-leest-boer-boris-dans-met-mij-ted-van-lieshout/20-10-2026"
-  },
-  {
-    "id": "event-a3c46ae06c6a7f925926",
-    "title": "Cultuurbarbaren: Sportslim (TU Delft Science Centre)",
-    "date": "2026-10-20",
-    "startTime": "10:00",
-    "endTime": "15:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7514/cultuurbarbaren-sportslim-tu-delft-science-centre/20-10-2026"
-  },
-  {
-    "id": "event-8e407fc74f33ed3c3fe4",
-    "title": "Informatiepunt Digitale Overheid (IDO)",
-    "date": "2026-10-20",
-    "startTime": "10:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/6770/informatiepunt-digitale-overheid-ido/20-10-2026"
-  },
-  {
-    "id": "event-03961e5a34de582fb00f",
-    "title": "Peutervoorlezen+",
-    "date": "2026-10-20",
-    "startTime": "10:30",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7217/peutervoorlezen-1/20-10-2026"
-  },
-  {
-    "id": "event-95653c7d14fd4d7b200b",
-    "title": "Cultuurbarbaren Workshops voor en door Cultuurbarbaren",
-    "date": "2026-10-20",
-    "startTime": "11:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7504/cultuurbarbaren-workshops-voor-en-door-cultuurbarbaren/20-10-2026"
-  },
-  {
-    "id": "event-ca1e39053ed7e5c0fa58",
-    "title": "Janos en de Walvis | Wie Walvis 6+",
-    "date": "2026-10-20",
-    "startTime": "11:30",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/janos-en-de-walvis-wie-walvis/"
-  },
-  {
-    "id": "event-798a07152a8a7a7cf0df",
-    "title": "Cultuurbarbaren Workshops voor en door Cultuurbarbaren",
-    "date": "2026-10-20",
-    "startTime": "13:00",
-    "endTime": "14:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7505/cultuurbarbaren-workshops-voor-en-door-cultuurbarbaren/20-10-2026"
-  },
-  {
-    "id": "event-c0e008666422a10d785e",
-    "title": "Janos en de walvis | Wie Walvis",
-    "date": "2026-10-20",
-    "startTime": "14:30",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/janos-en-de-walvis-wie-walvis-2/"
-  },
-  {
-    "id": "event-b6e11a95f872356dfebe",
-    "title": "Cultuurbarbaren: Silent Cinema - Sing",
-    "date": "2026-10-20",
-    "startTime": "15:00",
-    "endTime": "16:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7362/cultuurbarbaren-silent-cinema-sing/20-10-2026"
-  },
-  {
-    "id": "event-f0dd4ab9d69ac0e0475e",
-    "title": "Cultuurbarbaren Minecraft Robots",
-    "date": "2026-10-21",
-    "startTime": "10:00",
-    "endTime": "15:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7518/cultuurbarbaren-minecraft-robots/21-10-2026"
-  },
-  {
-    "id": "event-d41a6123eb2f3a357923",
-    "title": "Cultuurbarbaren: Amy leest: Wonder – Mark Janssen",
-    "date": "2026-10-21",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7365/cultuurbarbaren-amy-leest-wonder-mark-janssen/21-10-2026"
-  },
-  {
-    "id": "event-71d1610c945f24ff8e52",
-    "title": "Cultuurbarbaren: Sportslim (TU Delft Science Centre)",
-    "date": "2026-10-21",
-    "startTime": "10:00",
-    "endTime": "15:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7515/cultuurbarbaren-sportslim-tu-delft-science-centre/21-10-2026"
-  },
-  {
-    "id": "event-ea8b80009569a66a99e3",
-    "title": "Cultuurbarbaren: Spot On DJ!",
-    "date": "2026-10-21",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7356/cultuurbarbaren-spot-on-dj/21-10-2026"
-  },
-  {
-    "id": "event-8472ec94ea1e793ef175",
-    "title": "Cultuurbarbaren: Superhelden gezocht!",
-    "date": "2026-10-21",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7366/cultuurbarbaren-superhelden-gezocht/21-10-2026"
-  },
-  {
-    "id": "event-dcd26a60c8a5d874b4d0",
-    "title": "Cultuurbarbaren Workshops voor en door Cultuurbarbaren",
-    "date": "2026-10-21",
-    "startTime": "11:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7506/cultuurbarbaren-workshops-voor-en-door-cultuurbarbaren/21-10-2026"
-  },
-  {
-    "id": "event-9edfeea43785cf6908ee",
-    "title": "Cultuurbarbaren: Superhelden gezocht!",
-    "date": "2026-10-21",
-    "startTime": "11:00",
-    "endTime": "12:15",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7367/cultuurbarbaren-superhelden-gezocht/21-10-2026"
-  },
-  {
-    "id": "event-082310b784e220fd513b",
-    "title": "Cultuurbarbaren: Spot On DJ!",
-    "date": "2026-10-21",
-    "startTime": "11:15",
-    "endTime": "12:15",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7512/cultuurbarbaren-spot-on-dj-let-op-voor-deze-vak-activiteit-betaal-je-eur8/21-10-2026"
-  },
-  {
-    "id": "event-b994d3445d692de4e993",
-    "title": "Cultuurbarbaren Workshops voor en door Cultuurbarbaren",
-    "date": "2026-10-21",
-    "startTime": "13:00",
-    "endTime": "14:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7507/cultuurbarbaren-workshops-voor-en-door-cultuurbarbaren/21-10-2026"
-  },
-  {
-    "id": "event-e549c554754bff2ef243",
-    "title": "Cultuurbarbaren: Circus Pavlof in de spotlight!",
-    "date": "2026-10-21",
-    "startTime": "14:30",
-    "endTime": "15:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7370/cultuurbarbaren-circus-pavlof-in-de-spotlight/21-10-2026"
-  },
-  {
-    "id": "event-6d5f1089cab79b393827",
-    "title": "Cultuurbarbaren: Silent disco",
-    "date": "2026-10-21",
-    "startTime": "15:00",
-    "endTime": "16:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7371/cultuurbarbaren-silent-disco/21-10-2026"
-  },
-  {
-    "id": "event-0e3b1ed164d048f04331",
-    "title": "Cultuurbarbaren Minecraft Robots",
-    "date": "2026-10-22",
-    "startTime": "10:00",
-    "endTime": "15:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7519/cultuurbarbaren-minecraft-robots/22-10-2026"
-  },
-  {
-    "id": "event-aba67e59f5528b82771e",
-    "title": "Cultuurbarbaren: Ellen leest: Herrie in de tent – Harmen van Straaten",
-    "date": "2026-10-22",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7372/cultuurbarbaren-ellen-leest-herrie-in-de-tent-harmen-van-straaten/22-10-2026"
-  },
-  {
-    "id": "event-7e6afdc4ed1c7b30a8df",
-    "title": "Cultuurbarbaren: Sportslim (TU Delft Science Centre)",
-    "date": "2026-10-22",
-    "startTime": "10:00",
-    "endTime": "15:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7516/cultuurbarbaren-sportslim-tu-delft-science-centre/22-10-2026"
-  },
-  {
-    "id": "event-0adcab69c557335ce1ff",
-    "title": "Cultuurbarbaren: Spot On DJ!",
-    "date": "2026-10-22",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7357/cultuurbarbaren-spot-on-dj-let-op-voor-deze-vak-activiteit-betaal-je-eur8/22-10-2026"
-  },
-  {
-    "id": "event-f1ccd4b9e41856f2ff32",
-    "title": "Cultuurbarbaren: Superhelden gezocht!",
-    "date": "2026-10-22",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7368/cultuurbarbaren-superhelden-gezocht/22-10-2026"
-  },
-  {
-    "id": "event-c61cf9824c4679557aee",
-    "title": "Peutervoorlezen+",
-    "date": "2026-10-22",
-    "startTime": "10:30",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7247/peutervoorlezen-1/22-10-2026"
-  },
-  {
-    "id": "event-5dc83c5adf2ed2f0f2d9",
-    "title": "Cultuurbarbaren Workshops voor en door Cultuurbarbaren",
-    "date": "2026-10-22",
-    "startTime": "11:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7508/cultuurbarbaren-workshops-voor-en-door-cultuurbarbaren/22-10-2026"
-  },
-  {
-    "id": "event-f45923316bedc0104994",
-    "title": "Cultuurbarbaren: Superhelden gezocht!",
-    "date": "2026-10-22",
-    "startTime": "11:00",
-    "endTime": "12:15",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7369/cultuurbarbaren-superhelden-gezocht/22-10-2026"
-  },
-  {
-    "id": "event-d6a8d0a8ca26fd1975af",
-    "title": "Cultuurbarbaren: Spot On DJ!",
-    "date": "2026-10-22",
-    "startTime": "11:15",
-    "endTime": "12:15",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7358/cultuurbarbaren-spot-on-dj-let-op-voor-deze-vak-activiteit-betaal-je-eur8/22-10-2026"
-  },
-  {
-    "id": "event-51f4136f8636541da499",
-    "title": "Cultuurbarbaren Workshops voor en door Cultuurbarbaren",
-    "date": "2026-10-22",
-    "startTime": "13:00",
-    "endTime": "14:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7509/cultuurbarbaren-workshops-voor-en-door-cultuurbarbaren/22-10-2026"
-  },
-  {
-    "id": "event-3b27315c5a722d00d3dc",
-    "title": "Cultuurbarbaren: Voorstelling Acrobot",
-    "date": "2026-10-22",
-    "startTime": "15:00",
-    "endTime": "15:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7521/cultuurbarbaren-voorstelling-acrobot/22-10-2026"
-  },
-  {
-    "id": "event-9d1cfa4b48682e6c1318",
-    "title": "Veteranencafé",
-    "date": "2026-10-22",
+    "id": "event-273d2d51042e1faa13b1",
+    "title": "Paper Tiger",
+    "date": "2026-11-27",
     "startTime": "19:00",
     "endTime": null,
-    "venue": "Cultuurlab",
-    "url": "https://cultuurlab.nl/"
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/paper-tiger/"
   },
   {
-    "id": "event-994ae0430e4389129d73",
-    "title": "Cultuurbarbaren: Durven tekenen!",
-    "date": "2026-10-23",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7354/cultuurbarbaren-durven-tekenen/23-10-2026"
-  },
-  {
-    "id": "event-a2ef57b80695f1e97e49",
-    "title": "Cultuurbarbaren: Spot On DJ!",
-    "date": "2026-10-23",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7359/cultuurbarbaren-spot-on-dj-let-op-voor-deze-vak-activiteit-betaal-je-eur8/23-10-2026"
-  },
-  {
-    "id": "event-0231d888233a4143d8a8",
-    "title": "Cultuurbarbaren: Spot on Stip!",
-    "date": "2026-10-23",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7352/cultuurbarbaren-spot-on-stip-let-op-voor-deze-vak-activiteit-betaal-je-eur8/23-10-2026"
-  },
-  {
-    "id": "event-024a31df30253c54f825",
-    "title": "Informatiepunt Digitale Overheid (IDO)",
-    "date": "2026-10-23",
-    "startTime": "10:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/6809/informatiepunt-digitale-overheid-ido/23-10-2026"
-  },
-  {
-    "id": "event-d4132b7977e8dba7821f",
-    "title": "Cultuurbarbaren Workshops voor en door Cultuurbarbaren",
-    "date": "2026-10-23",
-    "startTime": "11:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7510/cultuurbarbaren-workshops-voor-en-door-cultuurbarbaren/23-10-2026"
-  },
-  {
-    "id": "event-9312b1ba39fe189f5304",
-    "title": "Cultuurbarbaren: Durven tekenen!",
-    "date": "2026-10-23",
-    "startTime": "11:00",
-    "endTime": "12:15",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7355/cultuurbarbaren-durven-tekenen/23-10-2026"
-  },
-  {
-    "id": "event-af24546b466e76e11f38",
-    "title": "Cultuurbarbaren: Spot On DJ!",
-    "date": "2026-10-23",
-    "startTime": "11:15",
-    "endTime": "12:15",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7360/cultuurbarbaren-spot-on-dj-let-op-voor-deze-vak-activiteit-betaal-je-eur8/23-10-2026"
-  },
-  {
-    "id": "event-720f5adfe6be81477d53",
-    "title": "Cultuurbarbaren: Spot on Stip!",
-    "date": "2026-10-23",
-    "startTime": "11:15",
-    "endTime": "12:15",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7349/cultuurbarbaren-spot-on-stip-let-op-voor-deze-vak-activiteit-betaal-je-eur8/23-10-2026"
-  },
-  {
-    "id": "event-212483b555fcc4344abe",
-    "title": "Cultuurbarbaren Workshops voor en door Cultuurbarbaren",
-    "date": "2026-10-23",
-    "startTime": "13:00",
-    "endTime": "14:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7511/cultuurbarbaren-workshops-voor-en-door-cultuurbarbaren/23-10-2026"
-  },
-  {
-    "id": "event-c476a1451c994e4c3390",
-    "title": "Cultuurbarbaren: Olifant en krokodil",
-    "date": "2026-10-23",
-    "startTime": "15:00",
-    "endTime": "15:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7373/cultuurbarbaren-olifant-en-krokodil/23-10-2026"
-  },
-  {
-    "id": "event-b74695fec6ea817e6b95",
-    "title": "Night of the Witch",
-    "date": "2026-10-23",
+    "id": "event-feff418a9eb6bfe29417",
+    "title": "Geannuleerd: De VAK Jazz Jam",
+    "date": "2026-11-27",
     "startTime": "19:00",
-    "endTime": "22:00",
-    "venue": "TU Delft / Studium Generale",
-    "url": "https://www.tudelft.nl/evenementen/2026/sg/10-oct/night-of-the-witch"
-  },
-  {
-    "id": "event-c5323be8cb51444925f2",
-    "title": "RUIS",
-    "date": "2026-10-23",
-    "startTime": "20:00",
-    "endTime": "02:00",
-    "venue": "OJV De Koornbeurs",
-    "url": "https://koornbeurs.nl/agenda/"
-  },
-  {
-    "id": "event-aa8c7395169eb6f4a5b8",
-    "title": "Cultuurbarbaren: Amy leest: Peter en de Wolf – Sergei Prokofjev – Met muziek van Krashna Musika!",
-    "date": "2026-10-24",
-    "startTime": "10:00",
-    "endTime": "11:00",
+    "endTime": "21:30",
     "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7374/cultuurbarbaren-amy-leest-peter-en-de-wolf-sergei-prokofjev-met-muziek-van-krashna-musika/24-10-2026"
+    "url": "https://dok.op-shop.nl/7644/de-vak-jazz-jam/27-11-2026"
   },
   {
-    "id": "event-eba0f93d37a016f6e3a8",
-    "title": "Digitale Huiskamer",
-    "date": "2026-10-24",
-    "startTime": "13:00",
-    "endTime": "15:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7155/digitale-huiskamer/24-10-2026"
+    "id": "event-2319fb8c18ccf60edfcc",
+    "title": "Fatherland",
+    "date": "2026-11-27",
+    "startTime": "19:15",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/fatherland/"
   },
   {
-    "id": "event-fb96917bc486086d0e22",
-    "title": "CoderDojo in OPEN oktober",
-    "date": "2026-10-24",
-    "startTime": "14:00",
-    "endTime": "16:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7170/coderdojo-in-open-oktober/24-10-2026"
-  },
-  {
-    "id": "event-ca93c313e87255a2b108",
-    "title": "Spellenavond in OPEN",
-    "date": "2026-10-26",
+    "id": "event-1f431a2537b9486a1096",
+    "title": "Nagi Notes",
+    "date": "2026-11-27",
     "startTime": "19:30",
-    "endTime": "21:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7462/spellenavond-in-open/26-10-2026"
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/nagi-notes/"
   },
   {
-    "id": "event-a8c22caa65a27f2c0c20",
-    "title": "Informatiepunt Digitale Overheid (IDO)",
-    "date": "2026-10-27",
-    "startTime": "10:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/6771/informatiepunt-digitale-overheid-ido/27-10-2026"
-  },
-  {
-    "id": "event-84188218c4bab35532e2",
-    "title": "Peutervoorlezen+",
-    "date": "2026-10-27",
-    "startTime": "10:30",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7218/peutervoorlezen-1/27-10-2026"
-  },
-  {
-    "id": "event-633e7a4b9421a356ff07",
-    "title": "OPEN: Architectuurcafé lezing",
-    "date": "2026-10-27",
+    "id": "event-c5198cbfd59be4e791c0",
+    "title": "Cinema Delfia | WOODSTOCK",
+    "date": "2026-11-27",
     "startTime": "20:00",
-    "endTime": "21:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7307/open-architectuurcafe-lezing/27-10-2026"
-  },
-  {
-    "id": "event-93152e8661133d27b1d1",
-    "title": "Taalcafé",
-    "date": "2026-10-27",
-    "startTime": "20:00",
-    "endTime": "21:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7283/taalcafe/27-10-2026"
-  },
-  {
-    "id": "event-46db59c75b82b7d3b946",
-    "title": "Babylezen",
-    "date": "2026-10-28",
-    "startTime": "10:30",
-    "endTime": "11:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7378/babylezen/28-10-2026"
-  },
-  {
-    "id": "event-85454c6fd5bfa7c3faa2",
-    "title": "Peutervoorlezen+",
-    "date": "2026-10-29",
-    "startTime": "10:30",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7248/peutervoorlezen-1/29-10-2026"
-  },
-  {
-    "id": "event-76da4b0087a82ea781b6",
-    "title": "Dorine Wiersma | Gaandeweg",
-    "date": "2026-10-29",
-    "startTime": "20:30",
     "endTime": null,
     "venue": "HAL015",
-    "url": "https://hal015.nl/product/dorine-wiersma-gaandeweg/"
+    "url": "https://hal015.nl/product/cinema-delfia-woodstock/"
   },
   {
-    "id": "event-f4158fe08c9ac46d3198",
-    "title": "Informatiepunt Digitale Overheid (IDO)",
-    "date": "2026-10-30",
-    "startTime": "10:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/6810/informatiepunt-digitale-overheid-ido/30-10-2026"
-  },
-  {
-    "id": "event-3b1edfc0f5fdc8afe69d",
-    "title": "Delft Vertelt: de geschiedenis leeft",
-    "date": "2026-10-30",
-    "startTime": "19:30",
-    "endTime": "21:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7548/delft-vertelt-de-geschiedenis-leeft/30-10-2026"
-  },
-  {
-    "id": "event-46fdd06a3f77c6e0dcdc",
-    "title": "VROEG PIEKEN | 30 oktober",
-    "date": "2026-10-30",
+    "id": "event-982c46cef593a79b95f7",
+    "title": "Martijn Fischer Zingt Hazes live met band",
+    "date": "2026-11-27",
     "startTime": "20:00",
     "endTime": "00:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/martijn-fischer-zingt-hazes-live-met-band/"
+  },
+  {
+    "id": "event-01f9f328d233aa7caa02",
+    "title": "TERUG NAAR TOEN",
+    "date": "2026-11-27",
+    "startTime": "20:00",
+    "endTime": "00:30",
     "venue": "STECK",
-    "url": "https://shop.steck.nl/home/vroeg-pieken-3/date/208/2026-10-30"
+    "url": "https://shop.steck.nl/home/terug-naar-toen-3/date/218/2026-11-27"
   },
   {
-    "id": "event-9d6f703319dd39827239",
-    "title": "Pubquiz",
-    "date": "2026-10-30",
-    "startTime": "20:30",
+    "id": "event-15eae68912e7fe9c60d5",
+    "title": "Minotaur",
+    "date": "2026-11-27",
+    "startTime": "20:25",
     "endTime": null,
-    "venue": "Cultuurlab",
-    "url": "https://www.ticketkantoor.nl/shop/OHhfwGdjPk"
-  },
-  {
-    "id": "event-08e3ec9cef5849346118",
-    "title": "Schrijf geschiedenis: vertel over jouw werk",
-    "date": "2026-10-31",
-    "startTime": "10:30",
-    "endTime": "17:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7549/schrijf-geschiedenis-vertel-over-jouw-werk/31-10-2026"
-  },
-  {
-    "id": "event-31605c80b2561d290141",
-    "title": "Living Library",
-    "date": "2026-10-31",
-    "startTime": "13:00",
-    "endTime": "15:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/6587/living-library/31-10-2026"
-  },
-  {
-    "id": "event-23998ab247cf61269be6",
-    "title": "GrijsGedraaid",
-    "date": "2026-10-31",
-    "startTime": "16:00",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/grijsgedraaid/"
-  },
-  {
-    "id": "event-aff03887af6fcf298054",
-    "title": "Trio Cor Nuiten XL zingt Cohen & Co",
-    "date": "2026-11-01",
-    "startTime": "15:00",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/trio-cor-nuiten-xl-zingt-cohen-co/"
-  },
-  {
-    "id": "event-8de97baf280226ad2799",
-    "title": "Informatiepunt Digitale Overheid (IDO)",
-    "date": "2026-11-03",
-    "startTime": "10:00",
-    "endTime": "12:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/6772/informatiepunt-digitale-overheid-ido/03-11-2026"
-  },
-  {
-    "id": "event-f8e544ba2167d319b55a",
-    "title": "Peutervoorlezen+",
-    "date": "2026-11-03",
-    "startTime": "10:30",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7219/peutervoorlezen-1/03-11-2026"
-  },
-  {
-    "id": "event-ccfe6f1114f4205c14f8",
-    "title": "Taalcafé",
-    "date": "2026-11-03",
-    "startTime": "20:00",
-    "endTime": "21:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7284/taalcafe/03-11-2026"
-  },
-  {
-    "id": "event-7f5ba26e12e60258f785",
-    "title": "Spinvis & Saartje van Camp | Duo",
-    "date": "2026-11-04",
-    "startTime": "20:30",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/spinvis-saartje-van-camp-duo/"
-  },
-  {
-    "id": "event-e94fea17504fa18bd6f0",
-    "title": "Peutervoorlezen+",
-    "date": "2026-11-05",
-    "startTime": "10:30",
-    "endTime": "11:00",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7249/peutervoorlezen-1/05-11-2026"
-  },
-  {
-    "id": "event-0379d668b4819f3c1e0d",
-    "title": "FResh Hop Bierweekend",
-    "date": "2026-11-05",
-    "startTime": "11:00",
-    "endTime": null,
-    "venue": "Delfts Brouwhuis",
-    "url": "https://delftsbrouwhuis.nl/events/#event-5916"
-  },
-  {
-    "id": "event-2608c0d94fe1c73f0b6a",
-    "title": "Schrijfcafé",
-    "date": "2026-11-05",
-    "startTime": "13:30",
-    "endTime": "15:30",
-    "venue": "OPEN Delft",
-    "url": "https://dok.op-shop.nl/7332/schrijfcafe/05-11-2026"
-  },
-  {
-    "id": "event-b227c0dd02f46ad5c3b0",
-    "title": "60e editie Cameretten Festival – De try-outs",
-    "date": "2026-11-05",
-    "startTime": "20:30",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/60e-editie-cameretten-festival-de-try-outs/"
-  },
-  {
-    "id": "event-b3e328a4367d9e4e1928",
-    "title": "60e editie Cameretten Festival – De try-outs",
-    "date": "2026-11-06",
-    "startTime": "20:30",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/60e-editie-cameretten-festival-de-try-outs-2/"
-  },
-  {
-    "id": "event-554b67f9efb90471a960",
-    "title": "Jubileumconcert FOcalicious: Dit zijn wij!",
-    "date": "2026-11-07",
-    "startTime": "15:00",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/jubileumconcert-focalicious-dit-zijn-wij/"
-  },
-  {
-    "id": "event-97ab53c9a1ccee66abe0",
-    "title": "Jubileumconcert FOcalicious: Dit zijn wij!",
-    "date": "2026-11-07",
-    "startTime": "20:00",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/focalicious-jubileumconcert/"
-  },
-  {
-    "id": "event-53b3f6b61c2ef36a3372",
-    "title": "Mingler: Let's Mingle & Dance - Singles Only",
-    "date": "2026-11-07",
-    "startTime": "20:00",
-    "endTime": "01:00",
-    "venue": "STECK",
-    "url": "https://shop.steck.nl/home/mingler-lets-mingle-and-dance-singles-only/date/207/2026-11-07"
-  },
-  {
-    "id": "event-0171b21e26c17d5b2681",
-    "title": "Blue Autumn Jamboree",
-    "date": "2026-11-08",
-    "startTime": "14:30",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/blue-autumn-jamboree/"
-  },
-  {
-    "id": "event-e7f66d35c0d5c074b80b",
-    "title": "Print with Wastewater",
-    "date": "2026-11-11",
-    "startTime": "14:00",
-    "endTime": "17:00",
-    "venue": "TU Delft / Studium Generale",
-    "url": "https://www.tudelft.nl/evenementen/2026/sg/11-nov/print-with-wastewater"
-  },
-  {
-    "id": "event-5d278fcdbf16e8dec1d5",
-    "title": "Redux Party",
-    "date": "2026-11-13",
-    "startTime": "20:00",
-    "endTime": "02:00",
-    "venue": "OJV De Koornbeurs",
-    "url": "https://koornbeurs.nl/agenda/"
-  },
-  {
-    "id": "event-b22874ebdbba682947a1",
-    "title": "Sabrina Starke | Weather the Storm",
-    "date": "2026-11-13",
-    "startTime": "20:30",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/sabrina-starke-weather-the-storm/"
-  },
-  {
-    "id": "event-dfcd3848b0e879153519",
-    "title": "Carrousel du Monde | Autumn party with global dance & music",
-    "date": "2026-11-14",
-    "startTime": "20:30",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/carrousel-du-monde-autumn-party-with-global-dance-music/"
-  },
-  {
-    "id": "event-6e6b87a830cedff0467e",
-    "title": "Metalcafé",
-    "date": "2026-11-14",
-    "startTime": "20:30",
-    "endTime": "23:30",
-    "venue": "OJV De Koornbeurs",
-    "url": "https://koornbeurs.nl/agenda/"
-  },
-  {
-    "id": "event-0446554b475f3146983f",
-    "title": "Robert Simpson",
-    "date": "2026-11-17",
-    "startTime": "20:30",
-    "endTime": "22:30",
-    "venue": "TU Delft / Studium Generale",
-    "url": "https://www.tudelft.nl/evenementen/2026/sg/11-nov/robert-simpson"
-  },
-  {
-    "id": "event-6366e25e1b1a1c9c3097",
-    "title": "R.I.P BITS & PIECES | Jan Boiten, Jan van Eerd, Hans Dagelet en Laurens de Boer",
-    "date": "2026-11-18",
-    "startTime": "20:30",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/r-i-p-bits-pieces-jan-boiten-jan-van-eerd-hans-dagelet-en-laurens-de-boer/"
-  },
-  {
-    "id": "event-bd20082c68afcc760316",
-    "title": "Riza Tisserand + Toby Kooiman + Tim Hartog + Aniek",
-    "date": "2026-11-19",
-    "startTime": "20:30",
-    "endTime": null,
-    "venue": "Cultuurlab",
-    "url": "https://cultuurlab.stager.co/shop/comedylab"
-  },
-  {
-    "id": "event-5df2f3da1e7cfeb6d995",
-    "title": "Latin in the City",
-    "date": "2026-11-20",
-    "startTime": "20:00",
-    "endTime": "00:00",
-    "venue": "Cultuurlab",
-    "url": "https://www.ticketkantoor.nl/shop/wDVusISYlh"
-  },
-  {
-    "id": "event-f5f825108c8cf3591fc7",
-    "title": "Dubbel cabaretprogramma: Maaike Dirkje Hop en Farida Laan",
-    "date": "2026-11-20",
-    "startTime": "20:30",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/dubbel-cabaretprogramma-maaike-dirkje-hop-en-farida-laan/"
-  },
-  {
-    "id": "event-5228f193bfa08e8141ed",
-    "title": "StationtoStation | The Serious Moonlight Tour",
-    "date": "2026-11-21",
-    "startTime": "20:30",
-    "endTime": null,
-    "venue": "HAL015",
-    "url": "https://hal015.nl/product/stationtostation-the-serious-moonlight-tour/"
-  },
-  {
-    "id": "event-8783fb662bff18567360",
-    "title": "Beginning",
-    "date": "2026-11-23",
-    "startTime": "20:30",
-    "endTime": "22:00",
-    "venue": "TU Delft / Studium Generale",
-    "url": "https://www.tudelft.nl/evenementen/2026/sg/11-nov/beginning"
-  },
-  {
-    "id": "event-f4204648933c558e4d3f",
-    "title": "Veteranencafé",
-    "date": "2026-11-26",
-    "startTime": "19:00",
-    "endTime": null,
-    "venue": "Cultuurlab",
-    "url": "https://cultuurlab.nl/"
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/minotaur/"
   },
   {
     "id": "event-274d2cbe8b7c96a589f2",
@@ -1548,6 +117,276 @@
     "url": "https://www.ticketkantoor.nl/shop/eQTBhLVxld"
   },
   {
+    "id": "event-f402e25c42b828a4e153",
+    "title": "Wild Horse Nine",
+    "date": "2026-11-27",
+    "startTime": "21:05",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/wild-horse-nine/"
+  },
+  {
+    "id": "event-e64d89baee2c7dc5a140",
+    "title": "Club Kid",
+    "date": "2026-11-27",
+    "startTime": "21:25",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/club-kid/"
+  },
+  {
+    "id": "event-3d5de083b415e844c8e1",
+    "title": "Fool the blues",
+    "date": "2026-11-27",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Jazz Cafe Dizzy",
+    "url": "https://dizzy.nl/events/fool-the-blues/"
+  },
+  {
+    "id": "event-099b047ff269fa773a18",
+    "title": "Donnie Darko || 25th Anniversary",
+    "date": "2026-11-27",
+    "startTime": "21:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/donnie-darko-25th-anniversary/"
+  },
+  {
+    "id": "event-d192639723def67e4812",
+    "title": "Fugazii x Rinse",
+    "date": "2026-11-27",
+    "startTime": "22:00",
+    "endTime": null,
+    "venue": "Mono",
+    "url": "https://www.mono.ooo/program/event-111665606"
+  },
+  {
+    "id": "event-50334b39072d8eb3a862",
+    "title": "Techno Koffie",
+    "date": "2026-11-27",
+    "startTime": "22:00",
+    "endTime": "04:00",
+    "venue": "OJV De Koornbeurs",
+    "url": "https://koornbeurs.nl/agenda/"
+  },
+  {
+    "id": "event-64b2bb8e13fdee71ac8e",
+    "title": "xessionz welcome party",
+    "date": "2026-11-27",
+    "startTime": "23:00",
+    "endTime": "05:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/xessionz-welcome-party/"
+  },
+  {
+    "id": "event-988cc7c51936ba8f7e47",
+    "title": "UNWIND - UNBROKEN",
+    "date": "2026-11-27",
+    "startTime": "23:00",
+    "endTime": "06:00",
+    "venue": "Now&Wow",
+    "url": "https://maassilo.com/dance/agenda/unwind-unbroken/"
+  },
+  {
+    "id": "event-adbecccde74e4d638ee1",
+    "title": "Afrovision",
+    "date": "2026-11-27",
+    "startTime": "23:00",
+    "endTime": "05:00",
+    "venue": "Toffler",
+    "url": "https://www.afrovision.nl/shop"
+  },
+  {
+    "id": "event-ebc4e839c493a51427e2",
+    "title": "Digitale Huiskamer",
+    "date": "2026-11-28",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7138/digitale-huiskamer/28-11-2026"
+  },
+  {
+    "id": "event-fcf4ed48180f15e23bb0",
+    "title": "Junior Archive",
+    "date": "2026-11-28",
+    "startTime": "12:00",
+    "endTime": null,
+    "venue": "Mono",
+    "url": "https://www.mono.ooo/program/event-111719006"
+  },
+  {
+    "id": "event-6d555cfc57672cebb2e8",
+    "title": "Circuitbending: The trigger edition",
+    "date": "2026-11-28",
+    "startTime": "12:00",
+    "endTime": "17:30",
+    "venue": "Worm",
+    "url": "https://worm.org/production/circuitbending-the-trigger-edition/"
+  },
+  {
+    "id": "event-09315574d080bf4d5911",
+    "title": "Time and Water",
+    "date": "2026-11-28",
+    "startTime": "13:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/time-and-water/"
+  },
+  {
+    "id": "event-5afe157dffe6bd8fa04c",
+    "title": "Wild Horse Nine",
+    "date": "2026-11-28",
+    "startTime": "14:00",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/wild-horse-nine/"
+  },
+  {
+    "id": "event-39a401e8256c4ec544fb",
+    "title": "LOUDNESS",
+    "date": "2026-11-28",
+    "startTime": "14:00",
+    "endTime": "23:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/loudness/"
+  },
+  {
+    "id": "event-c36774d9170e48fc097a",
+    "title": "CoderDojo in OPEN november",
+    "date": "2026-11-28",
+    "startTime": "14:00",
+    "endTime": "16:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7171/coderdojo-in-open-november/28-11-2026"
+  },
+  {
+    "id": "event-fd54a0ca2aeef8b84b9d",
+    "title": "Trippel Trappel Dierensinterklaas (4+)",
+    "date": "2026-11-28",
+    "startTime": "14:15",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/trippel-trappel-dierensinterklaas-4-343/"
+  },
+  {
+    "id": "event-109371c4db2342f06575",
+    "title": "The Cycle of Love",
+    "date": "2026-11-28",
+    "startTime": "14:35",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/the-cycle-of-love/"
+  },
+  {
+    "id": "event-691fc24f59cce80caa11",
+    "title": "Minotaur",
+    "date": "2026-11-28",
+    "startTime": "16:00",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/minotaur/"
+  },
+  {
+    "id": "event-6a3db6d548fe591f8a19",
+    "title": "The Only Living Pickpocket in New York",
+    "date": "2026-11-28",
+    "startTime": "16:20",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/the-only-living-pickpocket-in-new-york/"
+  },
+  {
+    "id": "event-44eadb42373450d53e12",
+    "title": "Nagi Notes",
+    "date": "2026-11-28",
+    "startTime": "16:40",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/nagi-notes/"
+  },
+  {
+    "id": "event-d93908b35a212ffcf2fd",
+    "title": "Bungkus Friendsgiving Dinner",
+    "date": "2026-11-28",
+    "startTime": "18:00",
+    "endTime": null,
+    "venue": "Mono",
+    "url": "https://www.mono.ooo/program/event-111713371"
+  },
+  {
+    "id": "event-2fe1627729a0aa717edd",
+    "title": "Wicker",
+    "date": "2026-11-28",
+    "startTime": "18:20",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/wicker/"
+  },
+  {
+    "id": "event-ee7861ce2cb80a22d3e1",
+    "title": "Queen at Sea",
+    "date": "2026-11-28",
+    "startTime": "18:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/queen-at-sea/"
+  },
+  {
+    "id": "event-ee8b04fe311f651fbe67",
+    "title": "Fatherland",
+    "date": "2026-11-28",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/fatherland/"
+  },
+  {
+    "id": "event-074796812af368d61b66",
+    "title": "Laatbloeier",
+    "date": "2026-11-28",
+    "startTime": "19:15",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/laatbloeier/"
+  },
+  {
+    "id": "event-3a557c196c67abaf31d1",
+    "title": "Hurryland + Artemis + Anatidaephobia",
+    "date": "2026-11-28",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://www.ticketkantoor.nl/shop/dpn"
+  },
+  {
+    "id": "event-f327f54fb0b714e660e9",
+    "title": "Reggae Night: Etana & Jahvolution live at S.S. Rdm",
+    "date": "2026-11-28",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "Jazz Cafe Dizzy",
+    "url": "https://dizzy.nl/events/reggae-night-etana-jahvolution-live-at-s-s-rdm/"
+  },
+  {
+    "id": "event-100bd94bcf20ad5760e7",
+    "title": "Punk Bandnight",
+    "date": "2026-11-28",
+    "startTime": "20:00",
+    "endTime": "01:00",
+    "venue": "OJV De Koornbeurs",
+    "url": "https://koornbeurs.nl/agenda/"
+  },
+  {
+    "id": "event-95d2939e1d448f8c2b7f",
+    "title": "Paper Tiger",
+    "date": "2026-11-28",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/paper-tiger/"
+  },
+  {
     "id": "event-cdeed220bdd6931bc074",
     "title": "Tennessee Bob",
     "date": "2026-11-28",
@@ -1555,6 +394,1041 @@
     "endTime": null,
     "venue": "HAL015",
     "url": "https://hal015.nl/product/tennessee-bob/"
+  },
+  {
+    "id": "event-c825af7ce6630639fa8c",
+    "title": "Noodlebar with Sybren Danz, Julian Edwardes, Roberto Auser, NØ-1 and 5/50",
+    "date": "2026-11-28",
+    "startTime": "20:30",
+    "endTime": "23:30",
+    "venue": "Worm",
+    "url": "https://worm.org/production/noodlebar-with-sybren-danz-julian-edwardes-roberto-auser-no-1-and-5-50/"
+  },
+  {
+    "id": "event-65b55f57be232351e9c8",
+    "title": "Minotaur",
+    "date": "2026-11-28",
+    "startTime": "20:50",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/minotaur/"
+  },
+  {
+    "id": "event-efda6e34af85a5a2213b",
+    "title": "Wild Horse Nine",
+    "date": "2026-11-28",
+    "startTime": "21:15",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/wild-horse-nine/"
+  },
+  {
+    "id": "event-c3607c382c9ace8b501f",
+    "title": "Club Kid",
+    "date": "2026-11-28",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/club-kid/"
+  },
+  {
+    "id": "event-b800cc4f16374b6ede4c",
+    "title": "La Reunion",
+    "date": "2026-11-28",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Jazz Cafe Dizzy",
+    "url": "https://dizzy.nl/events/la-reunion-2/"
+  },
+  {
+    "id": "event-12183bc20d0f20f3ef2a",
+    "title": "THE COUCH | baddies united",
+    "date": "2026-11-28",
+    "startTime": "22:00",
+    "endTime": null,
+    "venue": "Mono",
+    "url": "https://www.mono.ooo/program/event-111679325"
+  },
+  {
+    "id": "event-a3cdca4c7731dd6cbbb2",
+    "title": "Psychedelic Rave",
+    "date": "2026-11-28",
+    "startTime": "22:00",
+    "endTime": "08:00",
+    "venue": "Now&Wow",
+    "url": "https://maassilo.com/dance/agenda/psychedelic-rave-3/"
+  },
+  {
+    "id": "event-1089d45e0bc612227fe5",
+    "title": "HAVANA XL",
+    "date": "2026-11-28",
+    "startTime": "23:00",
+    "endTime": "05:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/2419/"
+  },
+  {
+    "id": "event-7b0501692730836c2dd9",
+    "title": "Toffler Presents Ranger Trucco (3HR set)",
+    "date": "2026-11-28",
+    "startTime": "23:00",
+    "endTime": "05:00",
+    "venue": "Toffler",
+    "url": "https://shop.paylogic.com/4daf381a1f62435faf1524cf22d5b845"
+  },
+  {
+    "id": "event-ef657316b978d6bd231d",
+    "title": "Shaun het Schaap: Het Beest van de Boerderij (6+)",
+    "date": "2026-11-29",
+    "startTime": "10:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/shaun-het-schaap-het-beest-van-de-boerderij/"
+  },
+  {
+    "id": "event-b303cb2cec3121b5ff57",
+    "title": "Fjord",
+    "date": "2026-11-29",
+    "startTime": "11:00",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/fjord/"
+  },
+  {
+    "id": "event-76bf5ab6bd15c5f089a7",
+    "title": "Girls Just Wanna Have Brunch",
+    "date": "2026-11-29",
+    "startTime": "11:00",
+    "endTime": null,
+    "venue": "Mono",
+    "url": "https://www.mono.ooo/program/event-111717725"
+  },
+  {
+    "id": "event-8e57de92933c733f668a",
+    "title": "Foret Ivre",
+    "date": "2026-11-29",
+    "startTime": "11:15",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/here-x-deff-foret-ivre-inleiding/"
+  },
+  {
+    "id": "event-6aa7e8e98000703befa7",
+    "title": "The Year of the Ghost",
+    "date": "2026-11-29",
+    "startTime": "11:35",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/the-year-of-the-ghost/"
+  },
+  {
+    "id": "event-8d6fd406d343517c22f1",
+    "title": "Whispers in May",
+    "date": "2026-11-29",
+    "startTime": "12:35",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/whispers-in-may/"
+  },
+  {
+    "id": "event-49919c747098c6f8edd2",
+    "title": "Sinterklaasfeest voor iedereen",
+    "date": "2026-11-29",
+    "startTime": "13:00",
+    "endTime": null,
+    "venue": "HAL015",
+    "url": "https://hal015.nl/product/sinterklaasfeest-voor-iedereen/"
+  },
+  {
+    "id": "event-c1bd3e00d285c3dbb519",
+    "title": "Laatbloeier",
+    "date": "2026-11-29",
+    "startTime": "13:25",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/laatbloeier/"
+  },
+  {
+    "id": "event-748ba10f45d7a5ffa6a4",
+    "title": "Wild Horse Nine",
+    "date": "2026-11-29",
+    "startTime": "13:40",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/wild-horse-nine/"
+  },
+  {
+    "id": "event-344aa6bcfeaeb6a39962",
+    "title": "Nagi Notes",
+    "date": "2026-11-29",
+    "startTime": "14:00",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/nagi-notes/"
+  },
+  {
+    "id": "event-b693e95d70bed0475a92",
+    "title": "The Only Living Pickpocket in New York",
+    "date": "2026-11-29",
+    "startTime": "14:40",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/the-only-living-pickpocket-in-new-york/"
+  },
+  {
+    "id": "event-f6ddb5067f7f1802a79d",
+    "title": "Minotaur",
+    "date": "2026-11-29",
+    "startTime": "15:30",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/minotaur/"
+  },
+  {
+    "id": "event-98e5f01172d2fe8cada5",
+    "title": "Fatherland",
+    "date": "2026-11-29",
+    "startTime": "16:00",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/fatherland/"
+  },
+  {
+    "id": "event-531cef64b76f3be96f2c",
+    "title": "Paper Tiger",
+    "date": "2026-11-29",
+    "startTime": "16:20",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/paper-tiger/"
+  },
+  {
+    "id": "event-0bb81a46db7f80efcc51",
+    "title": "Queen at Sea",
+    "date": "2026-11-29",
+    "startTime": "16:40",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/queen-at-sea/"
+  },
+  {
+    "id": "event-1b4f5dad7e0d7390ab46",
+    "title": "Time and Water",
+    "date": "2026-11-29",
+    "startTime": "17:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/time-and-water/"
+  },
+  {
+    "id": "event-04cafcadf43531b6197f",
+    "title": "Minotaur",
+    "date": "2026-11-29",
+    "startTime": "18:25",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/minotaur/"
+  },
+  {
+    "id": "event-0a7e27d6847f92637b34",
+    "title": "Killer Of Sheep (digitale restauratie)",
+    "date": "2026-11-29",
+    "startTime": "18:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/killer-of-sheep-digitale-restauratie/"
+  },
+  {
+    "id": "event-81900663401486661b33",
+    "title": "Club Kid",
+    "date": "2026-11-29",
+    "startTime": "19:10",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/club-kid/"
+  },
+  {
+    "id": "event-897f2a858528df204288",
+    "title": "Fatherland",
+    "date": "2026-11-29",
+    "startTime": "19:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/fatherland/"
+  },
+  {
+    "id": "event-32d78c08b14be1859f7f",
+    "title": "Aina Mateu Trio",
+    "date": "2026-11-29",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "Jazz Cafe Dizzy",
+    "url": "https://dizzy.nl/events/aina-mateu-trio/"
+  },
+  {
+    "id": "event-24c6aa81180c90c9688a",
+    "title": "Sneak Preview",
+    "date": "2026-11-29",
+    "startTime": "20:35",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/sneak-preview-2978/"
+  },
+  {
+    "id": "event-bc532058154ef586e8c9",
+    "title": "The Return || Focus on Andrey Zvyagintsev",
+    "date": "2026-11-29",
+    "startTime": "21:15",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/the-return-english-subtitles/"
+  },
+  {
+    "id": "event-9dd08ee4f9f446ce446c",
+    "title": "George Michael – The Faith Tour",
+    "date": "2026-11-29",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/george-michael-the-faith-tour/"
+  },
+  {
+    "id": "event-fc0c38ca85fb41fef0ab",
+    "title": "Primetime",
+    "date": "2026-11-29",
+    "startTime": "21:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/primetime/"
+  },
+  {
+    "id": "event-9251f0633b320fe86003",
+    "title": "Foret Ivre",
+    "date": "2026-11-30",
+    "startTime": "13:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/here-x-deff-foret-ivre-inleiding/"
+  },
+  {
+    "id": "event-7f249a7f11cbfbda4c65",
+    "title": "Minotaur",
+    "date": "2026-11-30",
+    "startTime": "14:00",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/minotaur/"
+  },
+  {
+    "id": "event-dc4a6ca6e3a61e382a69",
+    "title": "Laatbloeier",
+    "date": "2026-11-30",
+    "startTime": "14:15",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/laatbloeier/"
+  },
+  {
+    "id": "event-a104c692e82dc47d39bc",
+    "title": "All of a Sudden",
+    "date": "2026-11-30",
+    "startTime": "14:30",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/all-of-a-sudden/"
+  },
+  {
+    "id": "event-bc6a967b65b1708d8101",
+    "title": "Fatherland",
+    "date": "2026-11-30",
+    "startTime": "15:55",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/fatherland/"
+  },
+  {
+    "id": "event-39046b6b411e8c2f0333",
+    "title": "Club Kid",
+    "date": "2026-11-30",
+    "startTime": "16:15",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/club-kid/"
+  },
+  {
+    "id": "event-bd89ca580efdcd8c5cdd",
+    "title": "Breakfast at Tiffany’s || 65th anniversary",
+    "date": "2026-11-30",
+    "startTime": "16:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/breakfast-at-tiffanys-65th-anniversary/"
+  },
+  {
+    "id": "event-31ad7b881e3da6eed777",
+    "title": "Spinoza",
+    "date": "2026-11-30",
+    "startTime": "17:40",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/spinoza-2/"
+  },
+  {
+    "id": "event-684260c14c8219f634db",
+    "title": "Whispers in May",
+    "date": "2026-11-30",
+    "startTime": "18:25",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/whispers-in-may/"
+  },
+  {
+    "id": "event-795dc24a59f01d9fcce1",
+    "title": "Nagi Notes",
+    "date": "2026-11-30",
+    "startTime": "18:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/nagi-notes/"
+  },
+  {
+    "id": "event-3043bcd549a9c3c7c48e",
+    "title": "Minotaur",
+    "date": "2026-11-30",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/minotaur/"
+  },
+  {
+    "id": "event-a1daca39191f00f6c84e",
+    "title": "Fatherland",
+    "date": "2026-11-30",
+    "startTime": "19:25",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/fatherland/"
+  },
+  {
+    "id": "event-ead559512fce69594958",
+    "title": "Delftse Horeca-Pubquiz",
+    "date": "2026-11-30",
+    "startTime": "20:00",
+    "endTime": "23:00",
+    "venue": "Delfts Brouwhuis",
+    "url": "https://delftsbrouwhuis.nl/events/#event-6113"
+  },
+  {
+    "id": "event-e19e73fffb0dee17b7c8",
+    "title": "Queen at Sea",
+    "date": "2026-11-30",
+    "startTime": "20:25",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/queen-at-sea/"
+  },
+  {
+    "id": "event-25d2a959d450470ad2b5",
+    "title": "Paper Tiger",
+    "date": "2026-11-30",
+    "startTime": "21:00",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/paper-tiger/"
+  },
+  {
+    "id": "event-4723a48cdf65d65faf47",
+    "title": "The Lyrebirds",
+    "date": "2026-11-30",
+    "startTime": "21:00",
+    "endTime": null,
+    "venue": "Jazz Cafe Dizzy",
+    "url": "https://dizzy.nl/events/the-lyrebirds/"
+  },
+  {
+    "id": "event-6a9b2c284a43cb304d11",
+    "title": "Wild Horse Nine",
+    "date": "2026-11-30",
+    "startTime": "21:15",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/wild-horse-nine/"
+  },
+  {
+    "id": "event-edb726661aa6e71ad0cc",
+    "title": "Killer Of Sheep (digitale restauratie)",
+    "date": "2026-11-30",
+    "startTime": "21:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/killer-of-sheep-digitale-restauratie/"
+  },
+  {
+    "id": "event-d955d54514b3650c02ab",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2026-12-01",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6776/informatiepunt-digitale-overheid-ido/01-12-2026"
+  },
+  {
+    "id": "event-9eeaed89cff103900a48",
+    "title": "Peutervoorlezen+",
+    "date": "2026-12-01",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7223/peutervoorlezen-1/01-12-2026"
+  },
+  {
+    "id": "event-e0a3d6a68ed764c1e00f",
+    "title": "Would you want all mysteries to be solved?",
+    "date": "2026-12-01",
+    "startTime": "12:45",
+    "endTime": "13:30",
+    "venue": "TU Delft / Studium Generale",
+    "url": "https://www.tudelft.nl/evenementen/2026/sg/12-dec/would-you-want-all-mysteries-to-be-solved-1"
+  },
+  {
+    "id": "event-595da4c03f4654b15daf",
+    "title": "Live Talks podcast JIP + Epic Youth",
+    "date": "2026-12-01",
+    "startTime": "18:45",
+    "endTime": "21:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7646/live-talks-podcast-jip-epic-youth/01-12-2026"
+  },
+  {
+    "id": "event-cb7276e8faebef0e6a2f",
+    "title": "Fatherland",
+    "date": "2026-12-01",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/fatherland/"
+  },
+  {
+    "id": "event-181c866485101feeca6f",
+    "title": "Sounds of Earth (Horse): A Live Radio Performance",
+    "date": "2026-12-01",
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/sounds-of-earth-horse-a-live-radio-performance/"
+  },
+  {
+    "id": "event-0730c35b5a1870bd5efd",
+    "title": "Time and Water",
+    "date": "2026-12-01",
+    "startTime": "19:15",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/time-and-water/"
+  },
+  {
+    "id": "event-e99f3c42989a99ea2453",
+    "title": "The Year of the Ghost",
+    "date": "2026-12-01",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/the-year-of-the-ghost/"
+  },
+  {
+    "id": "event-f93ad1fe3916897b61b1",
+    "title": "Minotaur",
+    "date": "2026-12-01",
+    "startTime": "19:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/minotaur/"
+  },
+  {
+    "id": "event-0def5d3da257b5f44c0b",
+    "title": "Dominion",
+    "date": "2026-12-01",
+    "startTime": "20:00",
+    "endTime": "00:00",
+    "venue": "OJV De Koornbeurs",
+    "url": "https://koornbeurs.nl/agenda/"
+  },
+  {
+    "id": "event-ec882d6a944daf2398d2",
+    "title": "Taalcafé",
+    "date": "2026-12-01",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7482/taalcafe/01-12-2026"
+  },
+  {
+    "id": "event-a88c4b0fdc3e73209e78",
+    "title": "Paper Tiger",
+    "date": "2026-12-01",
+    "startTime": "20:50",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/paper-tiger/"
+  },
+  {
+    "id": "event-0bc3b1b009133c153eb1",
+    "title": "Wild Horse Nine",
+    "date": "2026-12-01",
+    "startTime": "21:15",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/wild-horse-nine/"
+  },
+  {
+    "id": "event-27e9588a3c4146717ec9",
+    "title": "Wicker",
+    "date": "2026-12-01",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/wicker/"
+  },
+  {
+    "id": "event-c5b99c025396abb6f448",
+    "title": "Spinoza",
+    "date": "2026-12-02",
+    "startTime": "13:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/spinoza-2/"
+  },
+  {
+    "id": "event-72637f0c906a3b84a961",
+    "title": "Time and Water",
+    "date": "2026-12-02",
+    "startTime": "14:00",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/time-and-water/"
+  },
+  {
+    "id": "event-c4811ab2b7cf0fe5c7fa",
+    "title": "Nagi Notes",
+    "date": "2026-12-02",
+    "startTime": "14:20",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/nagi-notes/"
+  },
+  {
+    "id": "event-e35220e456d7fc9a72e3",
+    "title": "Trippel Trappel Dierensinterklaas (4+)",
+    "date": "2026-12-02",
+    "startTime": "14:40",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/trippel-trappel-dierensinterklaas-4-343/"
+  },
+  {
+    "id": "event-c7b5a9abfcae9c6c6f65",
+    "title": "Foret Ivre",
+    "date": "2026-12-02",
+    "startTime": "15:30",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/here-x-deff-foret-ivre-inleiding/"
+  },
+  {
+    "id": "event-022750b4627644c6bd32",
+    "title": "Makandra: Roots",
+    "date": "2026-12-02",
+    "startTime": "16:00",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/makandra-roots/"
+  },
+  {
+    "id": "event-15a54bd5ea39ef6a8bb8",
+    "title": "Hoor wie klopt daar kinderen? Meezingfeest met Félice van der Sande",
+    "date": "2026-12-02",
+    "startTime": "16:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7638/hoor-wie-klopt-daar-kinderen-meezingfeest-met-felice-van-der-sande/02-12-2026"
+  },
+  {
+    "id": "event-473699810cd94734b29b",
+    "title": "Laatbloeier",
+    "date": "2026-12-02",
+    "startTime": "16:15",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/laatbloeier/"
+  },
+  {
+    "id": "event-100efa2258bb9693110f",
+    "title": "The Cycle of Love",
+    "date": "2026-12-02",
+    "startTime": "16:40",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/the-cycle-of-love/"
+  },
+  {
+    "id": "event-34e06c978ddb39bcbf9b",
+    "title": "THE BLACK MAN, THE MACHINE AND THE ROAD: EUROPE",
+    "date": "2026-12-02",
+    "startTime": "17:30",
+    "endTime": "18:15",
+    "venue": "Worm",
+    "url": "https://worm.org/production/the-black-man-the-machine-and-the-road-europe/"
+  },
+  {
+    "id": "event-0d4ae6e781c5bcdca5d3",
+    "title": "Naza",
+    "date": "2026-12-02",
+    "startTime": "17:40",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/naza/"
+  },
+  {
+    "id": "event-6bacd8d93dd31062a053",
+    "title": "The Only Living Pickpocket in New York",
+    "date": "2026-12-02",
+    "startTime": "18:25",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/the-only-living-pickpocket-in-new-york/"
+  },
+  {
+    "id": "event-3b05499690672463159c",
+    "title": "Fatherland",
+    "date": "2026-12-02",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/fatherland/"
+  },
+  {
+    "id": "event-56508ff88448c0885521",
+    "title": "Wild Horse Nine",
+    "date": "2026-12-02",
+    "startTime": "19:15",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/wild-horse-nine/"
+  },
+  {
+    "id": "event-d30dbe5db788abbbbbe3",
+    "title": "All of a Sudden",
+    "date": "2026-12-02",
+    "startTime": "19:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/all-of-a-sudden/"
+  },
+  {
+    "id": "event-c34901882e1d5d2dbfad",
+    "title": "EVERYTHING ELSE IS NOISE",
+    "date": "2026-12-02",
+    "startTime": "20:30",
+    "endTime": "22:30",
+    "venue": "Worm",
+    "url": "https://worm.org/production/everything-else-is-noise/"
+  },
+  {
+    "id": "event-cb83898775e555197286",
+    "title": "Minotaur",
+    "date": "2026-12-02",
+    "startTime": "20:35",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/minotaur/"
+  },
+  {
+    "id": "event-611c3994a28a53789f23",
+    "title": "Paper Tiger",
+    "date": "2026-12-02",
+    "startTime": "20:50",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/paper-tiger/"
+  },
+  {
+    "id": "event-87bf044de61e7c1afc70",
+    "title": "Donnie Darko || 25th Anniversary",
+    "date": "2026-12-02",
+    "startTime": "21:35",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/donnie-darko-25th-anniversary/"
+  },
+  {
+    "id": "event-b968a423c4943be0cc8b",
+    "title": "Peutervoorlezen+",
+    "date": "2026-12-03",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7253/peutervoorlezen-1/03-12-2026"
+  },
+  {
+    "id": "event-6c2237dd10fe96f68d4f",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2026-12-03",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7605/spreekuur-jongeren-informatie-punt-jip/03-12-2026"
+  },
+  {
+    "id": "event-b1c9b34c60997281aa79",
+    "title": "Schrijfcafé",
+    "date": "2026-12-03",
+    "startTime": "13:30",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7333/schrijfcafe/03-12-2026"
+  },
+  {
+    "id": "event-72d023946934251eec64",
+    "title": "Fjord",
+    "date": "2026-12-03",
+    "startTime": "14:00",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/fjord/"
+  },
+  {
+    "id": "event-f5fb21c46660d1ab78f2",
+    "title": "Behemoth",
+    "date": "2026-12-03",
+    "startTime": "15:50",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/behemoth/"
+  },
+  {
+    "id": "event-044d83eb479a9e4325b3",
+    "title": "Belly of the Whale: Preopening for artists",
+    "date": "2026-12-03",
+    "startTime": "17:00",
+    "endTime": "22:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/belly-of-the-whale-preopening-for-artists/"
+  },
+  {
+    "id": "event-be4a7b2fe7cabca2a513",
+    "title": "Amélie – Le fabuleux destin d’Amélie Poulain || 25th anniversary",
+    "date": "2026-12-03",
+    "startTime": "18:20",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/amelie-le-fabuleux-destin-damelie-poulain-6150/"
+  },
+  {
+    "id": "event-1bbf8236ac37038b6822",
+    "title": "Fatherland",
+    "date": "2026-12-03",
+    "startTime": "18:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/fatherland/"
+  },
+  {
+    "id": "event-713a3f3c5de15c22957f",
+    "title": "Fjord",
+    "date": "2026-12-03",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/fjord/"
+  },
+  {
+    "id": "event-fee8b7451ef67be3b4ea",
+    "title": "Zwangere Guy",
+    "date": "2026-12-03",
+    "startTime": "19:00",
+    "endTime": "22:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/zwangere-guy/"
+  },
+  {
+    "id": "event-a879592eef3659fdcd0b",
+    "title": "[DIS]ORDER: A meditative art experience",
+    "date": "2026-12-03",
+    "startTime": "19:00",
+    "endTime": "21:30",
+    "venue": "TU Delft / Studium Generale",
+    "url": "https://www.tudelft.nl/evenementen/2026/sg/12-dec/disorder-a-meditative-art-experience"
+  },
+  {
+    "id": "event-3dbf8ecc4446cb0e5ba0",
+    "title": "A Little Gray Wolf Will Come",
+    "date": "2026-12-03",
+    "startTime": "19:20",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/a-little-gray-wolf-will-come/"
+  },
+  {
+    "id": "event-4d8ee452a3f9dbe34965",
+    "title": "Silent Book Club",
+    "date": "2026-12-03",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7271/silent-book-club/03-12-2026"
+  },
+  {
+    "id": "event-4e4896b92a1c3ff59acf",
+    "title": "Minotaur",
+    "date": "2026-12-03",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/minotaur/"
+  },
+  {
+    "id": "event-00aa25d5e7936e7e4bf4",
+    "title": "Rotterdam Late Night #121",
+    "date": "2026-12-03",
+    "startTime": "20:30",
+    "endTime": "23:30",
+    "venue": "Worm",
+    "url": "https://worm.org/production/rotterdam-late-night-121/"
+  },
+  {
+    "id": "event-d6b865444cfdfc3f21ef",
+    "title": "Behemoth",
+    "date": "2026-12-03",
+    "startTime": "20:45",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/behemoth/"
+  },
+  {
+    "id": "event-f72e83f6ef0fa4a08bcb",
+    "title": "Paper Tiger",
+    "date": "2026-12-03",
+    "startTime": "21:15",
+    "endTime": null,
+    "venue": "Filmhuis Lumen",
+    "url": "https://filmhuis-lumen.nl/films/paper-tiger/"
+  },
+  {
+    "id": "event-b97f4d0354d4d7d8442b",
+    "title": "Groovy Spiritual night",
+    "date": "2026-12-03",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Jazz Cafe Dizzy",
+    "url": "https://dizzy.nl/events/groovy-spiritual-night/"
+  },
+  {
+    "id": "event-88a18edadd0cf93bcb21",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2026-12-04",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6815/informatiepunt-digitale-overheid-ido/04-12-2026"
+  },
+  {
+    "id": "event-629cf0337a6a2c1e1982",
+    "title": "De Maasborrel",
+    "date": "2026-12-04",
+    "startTime": "17:00",
+    "endTime": "23:59",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/de-maasborrel/"
+  },
+  {
+    "id": "event-65910b2a11415e224e52",
+    "title": "Belly of the Whale: Opening night + Performance night",
+    "date": "2026-12-04",
+    "startTime": "17:00",
+    "endTime": "22:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/belly-of-the-whale-opening-night-performance-night/"
+  },
+  {
+    "id": "event-d0c1a002e2037deff231",
+    "title": "Guiding Voices: Dominique de Groen",
+    "date": "2026-12-04",
+    "startTime": "18:15",
+    "endTime": "20:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/guiding-voices-dominique-de-groen/"
+  },
+  {
+    "id": "event-2e36efc66096f8f25beb",
+    "title": "Delft World Music Collective & Open Choir Rotterdam",
+    "date": "2026-12-04",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "HAL015",
+    "url": "https://hal015.nl/product/delft-world-music-collective-open-choir-rotterdam/"
+  },
+  {
+    "id": "event-eb800f7264337da6f3eb",
+    "title": "Bluesshack",
+    "date": "2026-12-04",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Jazz Cafe Dizzy",
+    "url": "https://dizzy.nl/events/bluesshack/"
+  },
+  {
+    "id": "event-c8b1d4a723e8fd4d1a4e",
+    "title": "Fiesta Macumba",
+    "date": "2026-12-04",
+    "startTime": "23:00",
+    "endTime": "04:30",
+    "venue": "Now&Wow",
+    "url": "https://maassilo.com/dance/agenda/fiesta-macumba-2/"
+  },
+  {
+    "id": "event-71012737bc41e1f3a97f",
+    "title": "It's all Greek to me",
+    "date": "2026-12-04",
+    "startTime": "23:00",
+    "endTime": "04:00",
+    "venue": "STECK",
+    "url": "https://shop.steck.nl/home/its-all-greek-to-me/date/221/2026-12-04"
+  },
+  {
+    "id": "event-c5fd4bfea600fb5da83b",
+    "title": "TOFFLER Presents Justin Tinderdate B2B EloTrance (3HR set)",
+    "date": "2026-12-04",
+    "startTime": "23:00",
+    "endTime": "05:00",
+    "venue": "Toffler",
+    "url": "https://shop.paylogic.com/8fa4fea0e4b44c6585e729716455e73a"
+  },
+  {
+    "id": "event-78663330271eeccad8ae",
+    "title": "XSTELLAR: Body Language",
+    "date": "2026-12-04",
+    "startTime": "23:00",
+    "endTime": "04:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/xstellar-body-language/"
+  },
+  {
+    "id": "event-ccd4024147401e7f1034",
+    "title": "Belly of the Whale: Day 2",
+    "date": "2026-12-05",
+    "startTime": "15:00",
+    "endTime": "20:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/belly-of-the-whale-day-2/"
+  },
+  {
+    "id": "event-7ffdb83607eed6aacfaf",
+    "title": "Bingo Loco",
+    "date": "2026-12-05",
+    "startTime": "17:30",
+    "endTime": "22:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/bingo-loco-6/"
   },
   {
     "id": "event-94808a2099a7d50de2eb",
@@ -1566,13 +1440,337 @@
     "url": "https://hal015.nl/product/dance-club-back-to-the-dancefloor-with-dj-doc-rogers/"
   },
   {
-    "id": "event-9031b036800d61434769",
-    "title": "Ellen ten Damme | Medusa (try-out)",
-    "date": "2026-12-10",
+    "id": "event-b0eaa3198e87d37cc46d",
+    "title": "HIDDEN BEHIND x WORM: SICK PACK (BE) + MITRAILLE (BE)",
+    "date": "2026-12-05",
+    "startTime": "21:00",
+    "endTime": "23:30",
+    "venue": "Worm",
+    "url": "https://worm.org/production/hidden-behind-x-worm-sick-pack-be-paracetamol/"
+  },
+  {
+    "id": "event-88aeae5721080ca4e2ad",
+    "title": "AUNT - Gyatso b2b Beau Chris, Mahabe, Zowie",
+    "date": "2026-12-05",
+    "startTime": "22:00",
+    "endTime": null,
+    "venue": "Mono",
+    "url": "https://www.mono.ooo/program/event-111697403"
+  },
+  {
+    "id": "event-f6186f3d94d87735fd8a",
+    "title": "TOA – Episode III: DETTY DECEMBER",
+    "date": "2026-12-05",
+    "startTime": "23:00",
+    "endTime": "06:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/toa-episode-iii-detty-december/"
+  },
+  {
+    "id": "event-a8553d8611cdcb17d9a5",
+    "title": "De Interventie Japau ANL",
+    "date": "2026-12-05",
+    "startTime": "23:00",
+    "endTime": "07:00",
+    "venue": "Now&Wow",
+    "url": "https://maassilo.com/dance/agenda/de-interventie-japau-anl/"
+  },
+  {
+    "id": "event-20cd040e48c7aca2649b",
+    "title": "TOFFLER Presents GIGSTA B2B Fabio Santos (3HR set)",
+    "date": "2026-12-05",
+    "startTime": "23:00",
+    "endTime": "05:00",
+    "venue": "Toffler",
+    "url": "https://shop.paylogic.com/36256ca2143a45da853b124933e07b9a"
+  },
+  {
+    "id": "event-924d8616ef9a78eba1c5",
+    "title": "Brouwerijtour",
+    "date": "2026-12-06",
+    "startTime": "11:15",
+    "endTime": "13:00",
+    "venue": "Delfts Brouwhuis",
+    "url": "https://delftsbrouwhuis.nl/events/#event-5992"
+  },
+  {
+    "id": "event-50f1e53e81a879480e40",
+    "title": "Belly of the Whale: Day 3",
+    "date": "2026-12-06",
+    "startTime": "15:00",
+    "endTime": "20:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/belly-of-the-whale-day-3/"
+  },
+  {
+    "id": "event-db8d7b8c8befcae5d9f3",
+    "title": "Pirate Stitching Club – December '6",
+    "date": "2026-12-06",
+    "startTime": "16:00",
+    "endTime": "19:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/pirate-stitching-club-november-27/"
+  },
+  {
+    "id": "event-82a4c9ecd9bb5d861efb",
+    "title": "Inna – Echoes Tour 2026",
+    "date": "2026-12-06",
+    "startTime": "19:00",
+    "endTime": "22:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/inna-echoes-tour-2026/"
+  },
+  {
+    "id": "event-988ee0b2e337acedd3fb",
+    "title": "Tribute to Oscar Peterson",
+    "date": "2026-12-06",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "Jazz Cafe Dizzy",
+    "url": "https://dizzy.nl/events/tribute-to-oscar-peterson/"
+  },
+  {
+    "id": "event-1ce97af6edff4c876d63",
+    "title": "Kalponik Rekha x Chinabot",
+    "date": "2026-12-06",
     "startTime": "20:30",
+    "endTime": "23:30",
+    "venue": "Worm",
+    "url": "https://worm.org/production/kalponik-rekha-x-chinabot/"
+  },
+  {
+    "id": "event-677cf71ae6f542b227f2",
+    "title": "Spellenavond in OPEN",
+    "date": "2026-12-07",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7465/spellenavond-in-open/07-12-2026"
+  },
+  {
+    "id": "event-d3e2255f334442b22857",
+    "title": "Board Game Basement",
+    "date": "2026-12-07",
+    "startTime": "20:00",
+    "endTime": "00:00",
+    "venue": "OJV De Koornbeurs",
+    "url": "https://koornbeurs.nl/agenda/"
+  },
+  {
+    "id": "event-ae79741dc539cadcf1ca",
+    "title": "Digitale Huiskamer",
+    "date": "2026-12-08",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7139/digitale-huiskamer/08-12-2026"
+  },
+  {
+    "id": "event-0e6a9f45c54fb50316ee",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2026-12-08",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6777/informatiepunt-digitale-overheid-ido/08-12-2026"
+  },
+  {
+    "id": "event-0741356482c631d695a2",
+    "title": "Peutervoorlezen+",
+    "date": "2026-12-08",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7224/peutervoorlezen-1/08-12-2026"
+  },
+  {
+    "id": "event-116529162288498bdbed",
+    "title": "Lichtjesavond delft",
+    "date": "2026-12-08",
+    "startTime": "17:00",
+    "endTime": null,
+    "venue": "Delfts Brouwhuis",
+    "url": "https://delftsbrouwhuis.nl/events/#event-5247"
+  },
+  {
+    "id": "event-3054cd4902f5d59b66df",
+    "title": "Lichtjesavond in OPEN",
+    "date": "2026-12-08",
+    "startTime": "19:15",
+    "endTime": "22:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7639/lichtjesavond-in-open/08-12-2026"
+  },
+  {
+    "id": "event-b9585e6db6b3a8583d85",
+    "title": "Taalcafé",
+    "date": "2026-12-08",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7483/taalcafe/08-12-2026"
+  },
+  {
+    "id": "event-708d8a60c07063a4ca87",
+    "title": "RAT SCRATCH FEVER",
+    "date": "2026-12-09",
+    "startTime": "20:30",
+    "endTime": "22:30",
+    "venue": "Worm",
+    "url": "https://worm.org/production/rat-scratch-fever/"
+  },
+  {
+    "id": "event-175dd180f807bd428458",
+    "title": "Joan Fort Trio feat. Benjamin Herman",
+    "date": "2026-12-09",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Jazz Cafe Dizzy",
+    "url": "https://dizzy.nl/events/joan-fort-trio-feat-benjamin-herman/"
+  },
+  {
+    "id": "event-c9c8471d9b400b3173be",
+    "title": "Peutervoorlezen+",
+    "date": "2026-12-10",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7254/peutervoorlezen-1/10-12-2026"
+  },
+  {
+    "id": "event-008986f5d25041bde34a",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2026-12-10",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7606/spreekuur-jongeren-informatie-punt-jip/10-12-2026"
+  },
+  {
+    "id": "event-65b5b36da9ce0c6b5a21",
+    "title": "CIRCUIT: Eindhoven Chapter",
+    "date": "2026-12-10",
+    "startTime": "18:30",
+    "endTime": "22:30",
+    "venue": "Worm",
+    "url": "https://worm.org/production/circuit-eindhoven-chapter/"
+  },
+  {
+    "id": "event-fc71957420c5f25b3d8f",
+    "title": "Offline Library",
+    "date": "2026-12-10",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7525/offline-library/10-12-2026"
+  },
+  {
+    "id": "event-7fa1a6a9d87189ed9c63",
+    "title": "Groot Spraak Opening expositie",
+    "date": "2026-12-10",
+    "startTime": "20:00",
+    "endTime": "22:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7643/groot-spraak-opening-expositie/10-12-2026"
+  },
+  {
+    "id": "event-a3221736667c06ccd099",
+    "title": "Queer Solidarity Party – Supporting LGBTQIA+ people imprisoned in Turkey",
+    "date": "2026-12-10",
+    "startTime": "20:00",
+    "endTime": "01:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/queer-solidarity-party/"
+  },
+  {
+    "id": "event-2229bff7a31abf3b089d",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2026-12-11",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6816/informatiepunt-digitale-overheid-ido/11-12-2026"
+  },
+  {
+    "id": "event-e6e698bbb76b8b117afb",
+    "title": "TRAMHAUS",
+    "date": "2026-12-11",
+    "startTime": "19:00",
+    "endTime": "22:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/tramhaus/"
+  },
+  {
+    "id": "event-43a016cdef48665a36e1",
+    "title": "The Book Was Better: Sunrise On The Reaping 🎬📚",
+    "date": "2026-12-11",
+    "startTime": "19:30",
+    "endTime": "21:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7888/the-book-was-better-sunrise-on-the-reaping/11-12-2026"
+  },
+  {
+    "id": "event-6598e9068cf06e42cbdd",
+    "title": "Kelderjam",
+    "date": "2026-12-11",
+    "startTime": "20:00",
+    "endTime": "01:00",
+    "venue": "OJV De Koornbeurs",
+    "url": "https://koornbeurs.nl/agenda/"
+  },
+  {
+    "id": "event-5c6aae0f698ad644023b",
+    "title": "KET'S CLUB: Drum & Bass for horses and humans!",
+    "date": "2026-12-11",
+    "startTime": "23:00",
+    "endTime": "06:00",
+    "venue": "Now&Wow",
+    "url": "https://maassilo.com/dance/agenda/kets-club-drum-bass-for-horses-and-humans/"
+  },
+  {
+    "id": "event-0145584effd764d46d6a",
+    "title": "TOFFLER Presents Trancemaster Krause (3HR set)",
+    "date": "2026-12-11",
+    "startTime": "23:00",
+    "endTime": "05:00",
+    "venue": "Toffler",
+    "url": "https://shop.paylogic.com/fb454faa6d49414fb05267e0d27ff41e"
+  },
+  {
+    "id": "event-a84bc5fe7fc472c44116",
+    "title": "Levels in Wonderland",
+    "date": "2026-12-12",
+    "startTime": "11:00",
+    "endTime": "23:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/levels-in-wonderland/"
+  },
+  {
+    "id": "event-ca23e5f3b2eafc30d428",
+    "title": "Rotterdam Rave 'Winter Special 2026",
+    "date": "2026-12-12",
+    "startTime": "14:00",
+    "endTime": "23:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/rotterdam-rave-winter-special-2026/"
+  },
+  {
+    "id": "event-8e23ca854bc53c10b6ea",
+    "title": "Het Blauwe Podium in OPEN",
+    "date": "2026-12-12",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7419/het-blauwe-podium-in-open/12-12-2026"
+  },
+  {
+    "id": "event-3c692b31b483d05d7839",
+    "title": "Turbine | Volume 16 | The Final Volume",
+    "date": "2026-12-12",
+    "startTime": "20:00",
     "endTime": null,
     "venue": "HAL015",
-    "url": "https://hal015.nl/product/ellen-ten-damme-medusa-try-out/"
+    "url": "https://hal015.nl/product/turbine-volume-16-the-final-volume/"
   },
   {
     "id": "event-a8e9e4fe7497f8cc6796",
@@ -1584,6 +1782,24 @@
     "url": "https://koornbeurs.nl/agenda/"
   },
   {
+    "id": "event-c72d1adbb7311732c206",
+    "title": "TOFFLER Presents Menesix all night long",
+    "date": "2026-12-12",
+    "startTime": "23:00",
+    "endTime": "05:00",
+    "venue": "Toffler",
+    "url": "https://shop.paylogic.com/c8b699fb435e415790f82c719de8fbdf"
+  },
+  {
+    "id": "event-21020b190cf7529ce4f6",
+    "title": "Rotterdam Rave 'Winter Special by Night 2026'",
+    "date": "2026-12-12",
+    "startTime": "23:59",
+    "endTime": "07:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/rotterdam-rave-winter-special-by-night-2026/"
+  },
+  {
     "id": "event-dd5d04c87b829766e217",
     "title": "Delft Vertelt #43",
     "date": "2026-12-13",
@@ -1591,6 +1807,204 @@
     "endTime": null,
     "venue": "HAL015",
     "url": "https://hal015.nl/product/delft-vertelt-43/"
+  },
+  {
+    "id": "event-919e3a08e1dcebb5c263",
+    "title": "Book launch: Listening Glossary",
+    "date": "2026-12-13",
+    "startTime": "16:30",
+    "endTime": "18:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/book-launch-listening-glossary/"
+  },
+  {
+    "id": "event-5d505a671357ed373b3f",
+    "title": "WORM's Underground Kino Club Gran Finale",
+    "date": "2026-12-13",
+    "startTime": "18:00",
+    "endTime": "23:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/worms-underground-kino-club-gran-finale/"
+  },
+  {
+    "id": "event-119a953adb8a09a38fd4",
+    "title": "Knipkring Delft: ontdek de kunst van het papierknippen",
+    "date": "2026-12-14",
+    "startTime": "13:30",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7475/knipkring-delft-ontdek-de-kunst-van-het-papierknippen/14-12-2026"
+  },
+  {
+    "id": "event-97ad7ad923291e4a7db7",
+    "title": "Alzheimercafé",
+    "date": "2026-12-14",
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7756/alzheimercaf/14-12-2026"
+  },
+  {
+    "id": "event-d8b9bb8a23d1c9b9a014",
+    "title": "Dialoogtafels over discriminatie en (on)gelijkheid in Delft",
+    "date": "2026-12-14",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7640/dialoogtafels-over-discriminatie-en-ongelijkheid-in-delft/14-12-2026"
+  },
+  {
+    "id": "event-b9e3a702f8fc5041849a",
+    "title": "Spellenavond in OPEN",
+    "date": "2026-12-14",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7416/spellenavond-in-open/14-12-2026"
+  },
+  {
+    "id": "event-bc52f669ab24072219a4",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2026-12-15",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6778/informatiepunt-digitale-overheid-ido/15-12-2026"
+  },
+  {
+    "id": "event-2c5ed6ef14a7b35d0a00",
+    "title": "Peutervoorlezen+",
+    "date": "2026-12-15",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7225/peutervoorlezen-1/15-12-2026"
+  },
+  {
+    "id": "event-eb837666e6bdbf8e3105",
+    "title": "brouwhuis Pubquiz – Kersteditie",
+    "date": "2026-12-15",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "Delfts Brouwhuis",
+    "url": "https://delftsbrouwhuis.nl/events/#event-5113"
+  },
+  {
+    "id": "event-3f7809e898c5eb00a953",
+    "title": "Taalcafé",
+    "date": "2026-12-15",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7484/taalcafe/15-12-2026"
+  },
+  {
+    "id": "event-3295da70a8746c3ec347",
+    "title": "studiocoope night with lots and lots and lots and lots of people playing #8",
+    "date": "2026-12-15",
+    "startTime": "20:30",
+    "endTime": "23:30",
+    "venue": "Worm",
+    "url": "https://worm.org/production/studiocoope-night-with-lots-and-lots-and-lots-and-lots-of-people-playing-8/"
+  },
+  {
+    "id": "event-317a7ec0704db5d93ba6",
+    "title": "Ellen ten Damme | Medusa (try-out)",
+    "date": "2026-12-16",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "HAL015",
+    "url": "https://hal015.nl/product/ellen-ten-damme-medusa-try-out/"
+  },
+  {
+    "id": "event-d6d120ccb7fe804fb730",
+    "title": "La Bola Negra",
+    "date": "2026-12-16",
+    "startTime": "20:30",
+    "endTime": "23:30",
+    "venue": "TU Delft / Studium Generale",
+    "url": "https://www.tudelft.nl/evenementen/2026/sg/12-dec/la-bola-negra"
+  },
+  {
+    "id": "event-ecc50893e86bbb4cf827",
+    "title": "BEAUTY + PITY",
+    "date": "2026-12-16",
+    "startTime": "20:30",
+    "endTime": "22:30",
+    "venue": "Worm",
+    "url": "https://worm.org/production/beauty-pity/"
+  },
+  {
+    "id": "event-08f2c23231c2d6a29d25",
+    "title": "Peutervoorlezen+",
+    "date": "2026-12-17",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7255/peutervoorlezen-1/17-12-2026"
+  },
+  {
+    "id": "event-2b3eaa936adcbc3c5630",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2026-12-17",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7607/spreekuur-jongeren-informatie-punt-jip/17-12-2026"
+  },
+  {
+    "id": "event-45d42b32e913cef62a7d",
+    "title": "Kerstmis tap-take-over",
+    "date": "2026-12-17",
+    "startTime": "16:00",
+    "endTime": null,
+    "venue": "Delfts Brouwhuis",
+    "url": "https://delftsbrouwhuis.nl/events/#event-1124"
+  },
+  {
+    "id": "event-9ff2e56309ddeb0e6c07",
+    "title": "Queer leesclub in OPEN (NL)",
+    "date": "2026-12-17",
+    "startTime": "19:30",
+    "endTime": "21:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7892/queer-leesclub-in-open-nl/17-12-2026"
+  },
+  {
+    "id": "event-be8cd2567169f1360680",
+    "title": "Tribute to the Tower of Power",
+    "date": "2026-12-17",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Jazz Cafe Dizzy",
+    "url": "https://dizzy.nl/events/tribute-to-the-tower-of-power/"
+  },
+  {
+    "id": "event-bd2a9b81bc1eb86e5f0a",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2026-12-18",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6817/informatiepunt-digitale-overheid-ido/18-12-2026"
+  },
+  {
+    "id": "event-a6317a3ce55fb422d436",
+    "title": "De VAK Jazz Jam",
+    "date": "2026-12-18",
+    "startTime": "19:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7650/de-vak-jazz-jam/18-12-2026"
+  },
+  {
+    "id": "event-3dd0261198c2e5a10290",
+    "title": "VROEG PIEKEN",
+    "date": "2026-12-18",
+    "startTime": "19:30",
+    "endTime": "00:00",
+    "venue": "STECK",
+    "url": "https://shop.steck.nl/home/vroeg-pieken-4/date/219/2026-12-18"
   },
   {
     "id": "event-30d661d163438d2028b9",
@@ -1602,6 +2016,168 @@
     "url": "https://www.ticketkantoor.nl/shop/DSSdYFkLgb"
   },
   {
+    "id": "event-3b64bdda80b42b6dfbcc",
+    "title": "Joe Cuba Legacy",
+    "date": "2026-12-18",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Jazz Cafe Dizzy",
+    "url": "https://dizzy.nl/events/joe-cuba-legacy/"
+  },
+  {
+    "id": "event-1e55eaf5defd7226ffe1",
+    "title": "JØASE All Night Indoor Festival x Now&Wow",
+    "date": "2026-12-18",
+    "startTime": "23:00",
+    "endTime": "06:00",
+    "venue": "Now&Wow",
+    "url": "https://maassilo.com/dance/agenda/joase-all-night-indoor-festival-x-nowwow/"
+  },
+  {
+    "id": "event-6749d238d61475e76b32",
+    "title": "TOFFLER Presents Paco Osuna",
+    "date": "2026-12-18",
+    "startTime": "23:00",
+    "endTime": "05:00",
+    "venue": "Toffler",
+    "url": "https://shop.paylogic.com/ad2010bc211548eb934c78399bd0ed2f"
+  },
+  {
+    "id": "event-201f4d7818bfb1a2f672",
+    "title": "NoClout 1 Year Anniversary w/ Andrea Costanza, GISZA, MBQT & Le-Shay",
+    "date": "2026-12-18",
+    "startTime": "23:00",
+    "endTime": "04:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/noclout-1-year-anniversary-w-andrea-costanza-gisza-le-shay/"
+  },
+  {
+    "id": "event-f1f93319e71017c3ac85",
+    "title": "Legends event",
+    "date": "2026-12-19",
+    "startTime": "13:00",
+    "endTime": "22:00",
+    "venue": "Now&Wow",
+    "url": "https://maassilo.com/dance/agenda/legends-event/"
+  },
+  {
+    "id": "event-93773a97005bf3f49323",
+    "title": "CoderDojo in OPEN december",
+    "date": "2026-12-19",
+    "startTime": "14:00",
+    "endTime": "16:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7172/coderdojo-in-open-december/19-12-2026"
+  },
+  {
+    "id": "event-3412ef0b2045b70fa7b9",
+    "title": "TOFFLER Presents Chris Luno",
+    "date": "2026-12-19",
+    "startTime": "23:00",
+    "endTime": "05:00",
+    "venue": "Toffler",
+    "url": "https://shop.paylogic.com/f87c2f894be34e77a417b65be1a8da50"
+  },
+  {
+    "id": "event-decc0fa8da1b30ff97fa",
+    "title": "Nepo Baby #2",
+    "date": "2026-12-19",
+    "startTime": "23:00",
+    "endTime": "04:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/nepo-baby/"
+  },
+  {
+    "id": "event-bb66ef1e2ca92c1fc29a",
+    "title": "Money Vision Fest",
+    "date": "2026-12-20",
+    "startTime": "20:00",
+    "endTime": "01:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/money-vision-fest/"
+  },
+  {
+    "id": "event-ac7ff6691c376f66823d",
+    "title": "Winter aan de Maas",
+    "date": "2026-12-21",
+    "startTime": "11:00",
+    "endTime": "22:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/winter-aan-de-maas-2/"
+  },
+  {
+    "id": "event-056a7984d8b3edc8b6b1",
+    "title": "Peutervoorlezen+",
+    "date": "2026-12-22",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7226/peutervoorlezen-1/22-12-2026"
+  },
+  {
+    "id": "event-d6274ccfb8ece03f6946",
+    "title": "Winterse kinderfilms",
+    "date": "2026-12-23",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7904/winterse-kinderfilms/23-12-2026"
+  },
+  {
+    "id": "event-37bf1675e61142dd04ab",
+    "title": "TWO MOUNTAINS WEIGHING DOWN MY CHEST",
+    "date": "2026-12-23",
+    "startTime": "20:30",
+    "endTime": "22:30",
+    "venue": "Worm",
+    "url": "https://worm.org/production/two-mountains-weighing-down-my-chest/"
+  },
+  {
+    "id": "event-b1a85c0d646c78797a8d",
+    "title": "Peutervoorlezen+",
+    "date": "2026-12-24",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7256/peutervoorlezen-1/24-12-2026"
+  },
+  {
+    "id": "event-6e63b31df852c37c007c",
+    "title": "Tropical Valley",
+    "date": "2026-12-26",
+    "startTime": "22:00",
+    "endTime": "04:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/tropical-valley/"
+  },
+  {
+    "id": "event-40137555ecc75d7bfd4c",
+    "title": "U92",
+    "date": "2026-12-27",
+    "startTime": "15:00",
+    "endTime": "23:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/u92/"
+  },
+  {
+    "id": "event-936c63fb31b7dd9f97fd",
+    "title": "Top 2000 Café Quiz",
+    "date": "2026-12-27",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://cultuurlab.nl/"
+  },
+  {
+    "id": "event-8a1d959142a60169c345",
+    "title": "Peutervoorlezen+",
+    "date": "2026-12-29",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7227/peutervoorlezen-1/29-12-2026"
+  },
+  {
     "id": "event-9dc70ae1cb8acd0f6097",
     "title": "Pubquiz",
     "date": "2026-12-29",
@@ -1609,6 +2185,393 @@
     "endTime": null,
     "venue": "Cultuurlab",
     "url": "https://www.ticketkantoor.nl/shop/yJEHhRLYuz"
+  },
+  {
+    "id": "event-9fa9bba7e6e0ed9f25cf",
+    "title": "Peutervoorlezen+",
+    "date": "2026-12-31",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7257/peutervoorlezen-1/31-12-2026"
+  },
+  {
+    "id": "event-1f3e8da2c0babeafe004",
+    "title": "BakkaNa",
+    "date": "2026-12-31",
+    "startTime": "18:00",
+    "endTime": "22:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/bakkana/"
+  },
+  {
+    "id": "event-87d9a9b512b47b738d05",
+    "title": "Queer Futures: A New Year's Celebration!",
+    "date": "2026-12-31",
+    "startTime": "18:00",
+    "endTime": "06:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/queer-futures-a-new-years-celebration/"
+  },
+  {
+    "id": "event-e288255a39a4bf4c1c37",
+    "title": "TIKTAK NYE Indoor Festival",
+    "date": "2026-12-31",
+    "startTime": "20:00",
+    "endTime": "06:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/tiktak-nye-indoor-festival/"
+  },
+  {
+    "id": "event-3a5378885cdce0506e18",
+    "title": "Dizzy’s NYE party",
+    "date": "2026-12-31",
+    "startTime": "22:00",
+    "endTime": null,
+    "venue": "Jazz Cafe Dizzy",
+    "url": "https://dizzy.nl/events/dizzys-nye-party/"
+  },
+  {
+    "id": "event-6458349ce6d0dfea0e4d",
+    "title": "Moon × Buiten Gewoon NYE",
+    "date": "2026-12-31",
+    "startTime": "22:00",
+    "endTime": "06:00",
+    "venue": "Now&Wow",
+    "url": "https://maassilo.com/dance/agenda/moon-x-buiten-gewoon-nye/"
+  },
+  {
+    "id": "event-ddbd103be9c7dc648256",
+    "title": "Nieuwjaarsdag in het Brouwhuis",
+    "date": "2027-01-01",
+    "startTime": "11:00",
+    "endTime": null,
+    "venue": "Delfts Brouwhuis",
+    "url": "https://delftsbrouwhuis.nl/events/#event-6189"
+  },
+  {
+    "id": "event-6196bf713a654472e90e",
+    "title": "Winterse kinderfilms",
+    "date": "2027-01-02",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7906/winterse-kinderfilms/02-01-2027"
+  },
+  {
+    "id": "event-08e798421b7c6418b20c",
+    "title": "brouwerij tour",
+    "date": "2027-01-03",
+    "startTime": "11:15",
+    "endTime": "13:00",
+    "venue": "Delfts Brouwhuis",
+    "url": "https://delftsbrouwhuis.nl/events/#event-4950"
+  },
+  {
+    "id": "event-96667101ad5fc91397a4",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-01-05",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6781/informatiepunt-digitale-overheid-ido/05-01-2027"
+  },
+  {
+    "id": "event-c47b1bb13bedbbd93777",
+    "title": "Peutervoorlezen+",
+    "date": "2027-01-05",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7228/peutervoorlezen-1/05-01-2027"
+  },
+  {
+    "id": "event-f76856d81d8aa86076c2",
+    "title": "Peutervoorlezen+",
+    "date": "2027-01-07",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7258/peutervoorlezen-1/07-01-2027"
+  },
+  {
+    "id": "event-013a7ee02a576169ac1d",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-01-07",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7608/spreekuur-jongeren-informatie-punt-jip/07-01-2027"
+  },
+  {
+    "id": "event-181078edb14c6bb8f143",
+    "title": "Schrijfcafé",
+    "date": "2027-01-07",
+    "startTime": "13:30",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7334/schrijfcafe/07-01-2027"
+  },
+  {
+    "id": "event-6a2dc156d7bb9a39aefd",
+    "title": "Veteranencafé - Nieuwjaarsreceptie",
+    "date": "2027-01-07",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://cultuurlab.nl/"
+  },
+  {
+    "id": "event-29fb684154b10a470bca",
+    "title": "Silent Book Club",
+    "date": "2027-01-07",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7272/silent-book-club/07-01-2027"
+  },
+  {
+    "id": "event-0b7d9f46d8bf1fb4f60c",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-01-08",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6818/informatiepunt-digitale-overheid-ido/08-01-2027"
+  },
+  {
+    "id": "event-bf3044a5bc3d218ea7d7",
+    "title": "Hüsnü Arkan",
+    "date": "2027-01-08",
+    "startTime": "19:00",
+    "endTime": "23:00",
+    "venue": "Maassilo",
+    "url": "https://maassilo.com/dance/agenda/husnu-arkan/"
+  },
+  {
+    "id": "event-644385f8b3f346e628d1",
+    "title": "Het Blauwe Podium in OPEN",
+    "date": "2027-01-09",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7420/het-blauwe-podium-in-open/09-01-2027"
+  },
+  {
+    "id": "event-ce29dd95712bc49e7a94",
+    "title": "Dovetail & Lukraak",
+    "date": "2027-01-09",
+    "startTime": "20:30",
+    "endTime": "23:30",
+    "venue": "Worm",
+    "url": "https://worm.org/production/dovetail-lukraak/"
+  },
+  {
+    "id": "event-4d31fce1804a587f3eb0",
+    "title": "Alzheimercafé",
+    "date": "2027-01-11",
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7757/alzheimercaf/11-01-2027"
+  },
+  {
+    "id": "event-19af85fe1d4a173eb24c",
+    "title": "Spellenavond in OPEN",
+    "date": "2027-01-11",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7725/spellenavond-in-open/11-01-2027"
+  },
+  {
+    "id": "event-54bdcdd3e43bb05634c9",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-01-12",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6782/informatiepunt-digitale-overheid-ido/12-01-2027"
+  },
+  {
+    "id": "event-66f0dc4568a18b24230c",
+    "title": "Peutervoorlezen+",
+    "date": "2027-01-12",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7229/peutervoorlezen-1/12-01-2027"
+  },
+  {
+    "id": "event-80b1c057320175745da2",
+    "title": "Digitale Huiskamer",
+    "date": "2027-01-12",
+    "startTime": "13:00",
+    "endTime": "15:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7165/digitale-huiskamer/12-01-2027"
+  },
+  {
+    "id": "event-773028d2dcb04e4b2d76",
+    "title": "Brouwhuis Pubquiz",
+    "date": "2027-01-12",
+    "startTime": "20:00",
+    "endTime": "23:00",
+    "venue": "Delfts Brouwhuis",
+    "url": "https://delftsbrouwhuis.nl/events/#event-5991"
+  },
+  {
+    "id": "event-317fdd4a47ca025899af",
+    "title": "Taalcafé",
+    "date": "2027-01-12",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7713/taalcafe/12-01-2027"
+  },
+  {
+    "id": "event-5ad3950965a26aae28fa",
+    "title": "Peutervoorlezen+",
+    "date": "2027-01-14",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7259/peutervoorlezen-1/14-01-2027"
+  },
+  {
+    "id": "event-65a8256861b3c6ee7023",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-01-14",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7609/spreekuur-jongeren-informatie-punt-jip/14-01-2027"
+  },
+  {
+    "id": "event-01d03049cb22fd29f600",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-01-15",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6819/informatiepunt-digitale-overheid-ido/15-01-2027"
+  },
+  {
+    "id": "event-06c39a06fb4ceb738b09",
+    "title": "De Tafel van Delft",
+    "date": "2027-01-15",
+    "startTime": "16:30",
+    "endTime": "17:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7633/de-tafel-van-delft/15-01-2027"
+  },
+  {
+    "id": "event-007cce83dc3763d6fded",
+    "title": "Whisky Festival Delft",
+    "date": "2027-01-16",
+    "startTime": "13:30",
+    "endTime": null,
+    "venue": "HAL015",
+    "url": "https://hal015.nl/product/whisky-festival-delft/"
+  },
+  {
+    "id": "event-43af5e085ca10456ce77",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-01-19",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6783/informatiepunt-digitale-overheid-ido/19-01-2027"
+  },
+  {
+    "id": "event-e9026de8b610db9d8b03",
+    "title": "Peutervoorlezen+",
+    "date": "2027-01-19",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7230/peutervoorlezen-1/19-01-2027"
+  },
+  {
+    "id": "event-09a8df1567e407699862",
+    "title": "Lunchpauzeconcert",
+    "date": "2027-01-19",
+    "startTime": "12:15",
+    "endTime": "13:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7785/lunchpauzeconcert/19-01-2027"
+  },
+  {
+    "id": "event-72ad709203093b20847e",
+    "title": "OPEN: Architectuurcafé lezing",
+    "date": "2027-01-19",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7309/open-architectuurcafe-lezing/19-01-2027"
+  },
+  {
+    "id": "event-1d587dc2251ce4c193f1",
+    "title": "Taalcafé",
+    "date": "2027-01-19",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7714/taalcafe/19-01-2027"
+  },
+  {
+    "id": "event-a7906ca0ffee537a597c",
+    "title": "Voorstelling: Gewoon zoals je bent",
+    "date": "2027-01-20",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7931/voorstelling-gewoon-zoals-je-bent/20-01-2027"
+  },
+  {
+    "id": "event-2d75b579d0cfd0fc7879",
+    "title": "Nationale Voorleesdagen: Peuter voorlezen",
+    "date": "2027-01-21",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7933/nationale-voorleesdagen-peuter-voorlezen/21-01-2027"
+  },
+  {
+    "id": "event-3a2ff7032ce8d08343d5",
+    "title": "Peutervoorlezen+",
+    "date": "2027-01-21",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7260/peutervoorlezen-1/21-01-2027"
+  },
+  {
+    "id": "event-4117927358abc7e9f852",
+    "title": "Duplo-ochtend",
+    "date": "2027-01-21",
+    "startTime": "11:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7912/duplo-ochtend/21-01-2027"
+  },
+  {
+    "id": "event-2d19e31319348cf9f3dc",
+    "title": "Knutselen: maak je eigen prentenboek",
+    "date": "2027-01-21",
+    "startTime": "11:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7916/knutselen-maak-je-eigen-prentenboek/21-01-2027"
+  },
+  {
+    "id": "event-d9b079508022e99dde0a",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-01-21",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7610/spreekuur-jongeren-informatie-punt-jip/21-01-2027"
   },
   {
     "id": "event-a34626b31e98c31b78a5",
@@ -1629,6 +2592,195 @@
     "url": "https://hal015.nl/product/wouter-monden-met-blokjes/"
   },
   {
+    "id": "event-68671f98573462e00f0e",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-01-22",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6820/informatiepunt-digitale-overheid-ido/22-01-2027"
+  },
+  {
+    "id": "event-a678700d3e12c63ff0e4",
+    "title": "Bouwen met Kapla",
+    "date": "2027-01-22",
+    "startTime": "10:30",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7911/bouwen-met-kapla/22-01-2027"
+  },
+  {
+    "id": "event-7ad75667b181ff7cefdb",
+    "title": "Digitale Huiskamer",
+    "date": "2027-01-23",
+    "startTime": "13:00",
+    "endTime": "15:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7166/digitale-huiskamer/23-01-2027"
+  },
+  {
+    "id": "event-e869f5826672aca1af0f",
+    "title": "Schrijversbezoek: Loes Riphagen",
+    "date": "2027-01-23",
+    "startTime": "15:15",
+    "endTime": "16:15",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7928/schrijversbezoek-loes-riphagen/23-01-2027"
+  },
+  {
+    "id": "event-85a9f22bde390237ec34",
+    "title": "Mark Lotterman speelt Hans Verhagen & Andre Manuel",
+    "date": "2027-01-24",
+    "startTime": "15:30",
+    "endTime": "18:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/mark-lotterman-speelt-hans-verhagen-andre-manuel/"
+  },
+  {
+    "id": "event-8b0bf5afb06c58efe5c3",
+    "title": "Knipkring Delft: ontdek de kunst van het papierknippen",
+    "date": "2027-01-25",
+    "startTime": "13:30",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7476/knipkring-delft-ontdek-de-kunst-van-het-papierknippen/25-01-2027"
+  },
+  {
+    "id": "event-8a73189995a5fa730067",
+    "title": "Spellenavond in OPEN",
+    "date": "2027-01-25",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7726/spellenavond-in-open/25-01-2027"
+  },
+  {
+    "id": "event-cff8f1e4a3e03156131c",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-01-26",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6784/informatiepunt-digitale-overheid-ido/26-01-2027"
+  },
+  {
+    "id": "event-92ae8f5b5b1c4d3dae95",
+    "title": "Nationale Voorleesdagen: Peuter voorlezen",
+    "date": "2027-01-26",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7939/nationale-voorleesdagen-peuter-voorlezen/26-01-2027"
+  },
+  {
+    "id": "event-4994267195d05e2aea99",
+    "title": "Peutervoorlezen+",
+    "date": "2027-01-26",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7231/peutervoorlezen-1/26-01-2027"
+  },
+  {
+    "id": "event-69e52de50c2ebdea04a3",
+    "title": "Duplo-ochtend",
+    "date": "2027-01-26",
+    "startTime": "11:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7909/duplo-ochtend/26-01-2027"
+  },
+  {
+    "id": "event-ffd1d04a428f995e1c4a",
+    "title": "Knutselen: maak je eigen prentenboek",
+    "date": "2027-01-26",
+    "startTime": "11:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7917/knutselen-maak-je-eigen-prentenboek/26-01-2027"
+  },
+  {
+    "id": "event-3a3a88b5251d525d7db6",
+    "title": "Taalcafé",
+    "date": "2027-01-26",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7715/taalcafe/26-01-2027"
+  },
+  {
+    "id": "event-dc4aed56f4aa304d75f6",
+    "title": "Nationale Voorleesdagen: Peuter voorlezen",
+    "date": "2027-01-28",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7934/nationale-voorleesdagen-peuter-voorlezen/28-01-2027"
+  },
+  {
+    "id": "event-22f4e9e3d2a217df0872",
+    "title": "Peutervoorlezen+",
+    "date": "2027-01-28",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7261/peutervoorlezen-1/28-01-2027"
+  },
+  {
+    "id": "event-65ad0d44f5d648b4a05e",
+    "title": "Duplo-ochtend",
+    "date": "2027-01-28",
+    "startTime": "11:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7913/duplo-ochtend/28-01-2027"
+  },
+  {
+    "id": "event-23eb4c7fad5f9c135f66",
+    "title": "Knutselen: maak je eigen prentenboek",
+    "date": "2027-01-28",
+    "startTime": "11:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7918/knutselen-maak-je-eigen-prentenboek/28-01-2027"
+  },
+  {
+    "id": "event-e105ff82457f3963bdf8",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-01-28",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7611/spreekuur-jongeren-informatie-punt-jip/28-01-2027"
+  },
+  {
+    "id": "event-60be253494b37cde3d44",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-01-29",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6821/informatiepunt-digitale-overheid-ido/29-01-2027"
+  },
+  {
+    "id": "event-6a63c0e1817df387afd5",
+    "title": "Bouwen met Kapla",
+    "date": "2027-01-29",
+    "startTime": "10:30",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7910/bouwen-met-kapla/29-01-2027"
+  },
+  {
+    "id": "event-23c4a1061040ec82603d",
+    "title": "Pubquiz",
+    "date": "2027-01-29",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://www.ticketkantoor.nl/shop/wZlJPomlmD"
+  },
+  {
     "id": "event-8c7009aef7301c0ba661",
     "title": "De Meneertjes",
     "date": "2027-01-30",
@@ -1636,6 +2788,69 @@
     "endTime": null,
     "venue": "HAL015",
     "url": "https://hal015.nl/product/de-meneertjes/"
+  },
+  {
+    "id": "event-b5f54cf1266085e20933",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-02-02",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6785/informatiepunt-digitale-overheid-ido/02-02-2027"
+  },
+  {
+    "id": "event-63ab26cf8dc65ba08bbc",
+    "title": "Peutervoorlezen+",
+    "date": "2027-02-02",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7232/peutervoorlezen-1/02-02-2027"
+  },
+  {
+    "id": "event-185c265184374f37c4c9",
+    "title": "Taalcafé",
+    "date": "2027-02-02",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7716/taalcafe/02-02-2027"
+  },
+  {
+    "id": "event-6a2d618e97b6076dd95f",
+    "title": "Peutervoorlezen+",
+    "date": "2027-02-04",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7262/peutervoorlezen-1/04-02-2027"
+  },
+  {
+    "id": "event-75dd307e7c01875578e0",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-02-04",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7612/spreekuur-jongeren-informatie-punt-jip/04-02-2027"
+  },
+  {
+    "id": "event-18e6ebd14cb795997022",
+    "title": "Schrijfcafé",
+    "date": "2027-02-04",
+    "startTime": "13:30",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7335/schrijfcafe/04-02-2027"
+  },
+  {
+    "id": "event-9229f5e5dbadfb2d14f0",
+    "title": "Silent Book Club",
+    "date": "2027-02-04",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7273/silent-book-club/04-02-2027"
   },
   {
     "id": "event-3ef80ddff23b9ee36709",
@@ -1647,6 +2862,375 @@
     "url": "https://hal015.nl/product/annick-boer-vol-erin/"
   },
   {
+    "id": "event-30b55c0192a3a6a4622a",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-02-05",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6822/informatiepunt-digitale-overheid-ido/05-02-2027"
+  },
+  {
+    "id": "event-a08fa3781d7e2be2e1a4",
+    "title": "Het Blauwe Podium in OPEN",
+    "date": "2027-02-06",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7421/het-blauwe-podium-in-open/06-02-2027"
+  },
+  {
+    "id": "event-ed89c1aad7afb174ca31",
+    "title": "Concert: IMBOS & MAMEY",
+    "date": "2027-02-06",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "HAL015",
+    "url": "https://hal015.nl/product/concert-imbos-mamey/"
+  },
+  {
+    "id": "event-4d3cd107a95e68c833fe",
+    "title": "CIRCUIT: WORM x Amarte x De Fabriek",
+    "date": "2027-02-06",
+    "startTime": "20:30",
+    "endTime": "23:30",
+    "venue": "Worm",
+    "url": "https://worm.org/production/circuit-worm-x-amarte-x-de-fabriek/"
+  },
+  {
+    "id": "event-18f5888bf7a209af335c",
+    "title": "Alzheimercafé",
+    "date": "2027-02-08",
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7758/alzheimercaf/08-02-2027"
+  },
+  {
+    "id": "event-ceb96506f2f11f47a8b2",
+    "title": "Spellenavond in OPEN",
+    "date": "2027-02-08",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7727/spellenavond-in-open/08-02-2027"
+  },
+  {
+    "id": "event-98481e5ca65c497665f1",
+    "title": "Digitale Huiskamer",
+    "date": "2027-02-09",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7140/digitale-huiskamer/09-02-2027"
+  },
+  {
+    "id": "event-8db9ba4abc1198c627f0",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-02-09",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6786/informatiepunt-digitale-overheid-ido/09-02-2027"
+  },
+  {
+    "id": "event-c8bf6074ba226caf9c5c",
+    "title": "Peutervoorlezen+",
+    "date": "2027-02-09",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7233/peutervoorlezen-1/09-02-2027"
+  },
+  {
+    "id": "event-753a7109c98163569a5b",
+    "title": "Taalcafé",
+    "date": "2027-02-09",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7717/taalcafe/09-02-2027"
+  },
+  {
+    "id": "event-d8dadddec4c41bfd70f2",
+    "title": "Gabbro in Gabbro film & concert",
+    "date": "2027-02-10",
+    "startTime": "20:30",
+    "endTime": "22:30",
+    "venue": "Worm",
+    "url": "https://worm.org/production/gabbro-in-gabbro-film-concert/"
+  },
+  {
+    "id": "event-b67b1ed5b0da8687e831",
+    "title": "Peutervoorlezen+",
+    "date": "2027-02-11",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7263/peutervoorlezen-1/11-02-2027"
+  },
+  {
+    "id": "event-2fcb065d1e1cad03d190",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-02-11",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7613/spreekuur-jongeren-informatie-punt-jip/11-02-2027"
+  },
+  {
+    "id": "event-379b8d6cd71aa9078a53",
+    "title": "De Dépendance: The Future of Drugs",
+    "date": "2027-02-11",
+    "startTime": "20:30",
+    "endTime": "21:30",
+    "venue": "Worm",
+    "url": "https://worm.org/production/de-dependance-the-future-of-drugs/"
+  },
+  {
+    "id": "event-13ae5358dca872b76f4d",
+    "title": "SODOM by Arno Verbruggen",
+    "date": "2027-02-11",
+    "startTime": "20:30",
+    "endTime": "22:00",
+    "venue": "Worm",
+    "url": "https://worm.org/production/sodom-by-arno-verbruggen/"
+  },
+  {
+    "id": "event-b226943890a0b5405d12",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-02-12",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6823/informatiepunt-digitale-overheid-ido/12-02-2027"
+  },
+  {
+    "id": "event-9b6b97e9edbcb9d79752",
+    "title": "De VAK Jazz Jam",
+    "date": "2027-02-12",
+    "startTime": "19:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7651/de-vak-jazz-jam/12-02-2027"
+  },
+  {
+    "id": "event-17cfe31d40656b437000",
+    "title": "Sjoerd Jansen - \"Zonder Invloed\"",
+    "date": "2027-02-12",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://cultuurlab.stager.co/shop/comedylab"
+  },
+  {
+    "id": "event-86c89aee223ae2df8081",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-02-16",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6787/informatiepunt-digitale-overheid-ido/16-02-2027"
+  },
+  {
+    "id": "event-c6c2c8e0ff827ba87e6a",
+    "title": "Peutervoorlezen+",
+    "date": "2027-02-16",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7234/peutervoorlezen-1/16-02-2027"
+  },
+  {
+    "id": "event-4b9b27dad85fbfb64593",
+    "title": "Lunchpauzeconcert",
+    "date": "2027-02-16",
+    "startTime": "12:15",
+    "endTime": "13:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7786/lunchpauzeconcert/16-02-2027"
+  },
+  {
+    "id": "event-0f09103505e118d7d25d",
+    "title": "OPEN: Architectuurcafé lezing",
+    "date": "2027-02-16",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7310/open-architectuurcafe-lezing/16-02-2027"
+  },
+  {
+    "id": "event-4d35d217c9e8ccd5187c",
+    "title": "Taalcafé",
+    "date": "2027-02-16",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7718/taalcafe/16-02-2027"
+  },
+  {
+    "id": "event-08bce3649065e8f8bf4e",
+    "title": "Peutervoorlezen+",
+    "date": "2027-02-18",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7264/peutervoorlezen-1/18-02-2027"
+  },
+  {
+    "id": "event-5826bd93f5ba5ad32484",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-02-18",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7614/spreekuur-jongeren-informatie-punt-jip/18-02-2027"
+  },
+  {
+    "id": "event-eab29e1e4c868f053196",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-02-19",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6824/informatiepunt-digitale-overheid-ido/19-02-2027"
+  },
+  {
+    "id": "event-8ff85c7a2c9f7a39360a",
+    "title": "Knipkring Delft: ontdek de kunst van het papierknippen",
+    "date": "2027-02-22",
+    "startTime": "13:30",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7477/knipkring-delft-ontdek-de-kunst-van-het-papierknippen/22-02-2027"
+  },
+  {
+    "id": "event-af7f54b9c916d56c0c54",
+    "title": "Peutervoorlezen+",
+    "date": "2027-02-23",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7235/peutervoorlezen-1/23-02-2027"
+  },
+  {
+    "id": "event-750174b2dd0ad914552f",
+    "title": "Peutervoorlezen+",
+    "date": "2027-02-25",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7265/peutervoorlezen-1/25-02-2027"
+  },
+  {
+    "id": "event-8d2df8f985245b19c1f8",
+    "title": "Veteranencafé",
+    "date": "2027-02-25",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://cultuurlab.nl/"
+  },
+  {
+    "id": "event-41dafd49fe684be636a1",
+    "title": "Pubquiz",
+    "date": "2027-02-26",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://www.ticketkantoor.nl/shop/ZiJAQWXEwz"
+  },
+  {
+    "id": "event-68f5e3d673beee795b96",
+    "title": "CoderDojo in OPEN februari",
+    "date": "2027-02-27",
+    "startTime": "14:00",
+    "endTime": "16:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7877/coderdojo-in-open-februari/27-02-2027"
+  },
+  {
+    "id": "event-6634adba4717ab608922",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-03-02",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6789/informatiepunt-digitale-overheid-ido/02-03-2027"
+  },
+  {
+    "id": "event-da4d789f33624f658219",
+    "title": "Peutervoorlezen+",
+    "date": "2027-03-02",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7236/peutervoorlezen-1/02-03-2027"
+  },
+  {
+    "id": "event-7e175dc07fb09d834ed3",
+    "title": "Taalcafé",
+    "date": "2027-03-02",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7719/taalcafe/02-03-2027"
+  },
+  {
+    "id": "event-67153da740dea0f13089",
+    "title": "Nationale Voorleeswedstrijd, de regionale finale!",
+    "date": "2027-03-03",
+    "startTime": "14:30",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7629/nationale-voorleeswedstrijd-de-regionale-finale/03-03-2027"
+  },
+  {
+    "id": "event-76834f2dea7553c18871",
+    "title": "Peutervoorlezen+",
+    "date": "2027-03-04",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7266/peutervoorlezen-1/04-03-2027"
+  },
+  {
+    "id": "event-2e28617e8aa042ddbf0b",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-03-04",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7615/spreekuur-jongeren-informatie-punt-jip/04-03-2027"
+  },
+  {
+    "id": "event-ccdd6688648ffa710f32",
+    "title": "Schrijfcafé",
+    "date": "2027-03-04",
+    "startTime": "13:30",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7336/schrijfcafe/04-03-2027"
+  },
+  {
+    "id": "event-52c78019f4898a2abf1e",
+    "title": "Silent Book Club",
+    "date": "2027-03-04",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7274/silent-book-club/04-03-2027"
+  },
+  {
+    "id": "event-5ce85d9fb5ffab4b3d24",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-03-05",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7653/informatiepunt-digitale-overheid-ido/05-03-2027"
+  },
+  {
     "id": "event-61b9c11faec1cf34bdb5",
     "title": "Met een Vloek en een Zucht | Burger Koekoek",
     "date": "2027-03-05",
@@ -1654,6 +3238,15 @@
     "endTime": null,
     "venue": "HAL015",
     "url": "https://hal015.nl/product/met-een-vloek-en-een-zucht-burger-koekoek/"
+  },
+  {
+    "id": "event-a35834174f57fb4ac553",
+    "title": "Het Blauwe Podium in OPEN",
+    "date": "2027-03-06",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7422/het-blauwe-podium-in-open/06-03-2027"
   },
   {
     "id": "event-45bf129bd48d40354f27",
@@ -1665,6 +3258,78 @@
     "url": "https://hal015.nl/product/plofkraak/"
   },
   {
+    "id": "event-79f9ad4bc51ed9e1a3de",
+    "title": "Alzheimercafé",
+    "date": "2027-03-08",
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7759/alzheimercaf/08-03-2027"
+  },
+  {
+    "id": "event-d77f65c3b43d25d6bd27",
+    "title": "Spellenavond in OPEN",
+    "date": "2027-03-08",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7728/spellenavond-in-open/08-03-2027"
+  },
+  {
+    "id": "event-cb1c82243c788716d500",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-03-09",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6790/informatiepunt-digitale-overheid-ido/09-03-2027"
+  },
+  {
+    "id": "event-01e60336293f1f336cbc",
+    "title": "Peutervoorlezen+",
+    "date": "2027-03-09",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7732/peutervoorlezen-1/09-03-2027"
+  },
+  {
+    "id": "event-84a1a143e717c8fb115b",
+    "title": "Digitale Huiskamer",
+    "date": "2027-03-09",
+    "startTime": "13:00",
+    "endTime": "15:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7162/digitale-huiskamer/09-03-2027"
+  },
+  {
+    "id": "event-b4dbd213b6da166a838c",
+    "title": "Taalcafé",
+    "date": "2027-03-09",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7720/taalcafe/09-03-2027"
+  },
+  {
+    "id": "event-097d24db21e8a5921c0e",
+    "title": "Peutervoorlezen+",
+    "date": "2027-03-11",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7744/peutervoorlezen-1/11-03-2027"
+  },
+  {
+    "id": "event-ce9defb3d43c54eb034b",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-03-11",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7616/spreekuur-jongeren-informatie-punt-jip/11-03-2027"
+  },
+  {
     "id": "event-5ed293a122ce9420d426",
     "title": "Fuad Hassen + Luuk Weggemans + Alina Sharipova + Victor Luis van Es",
     "date": "2027-03-11",
@@ -1672,6 +3337,15 @@
     "endTime": null,
     "venue": "Cultuurlab",
     "url": "https://cultuurlab.stager.co/shop/comedylab"
+  },
+  {
+    "id": "event-2ead036b0ffa72d83668",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-03-12",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7654/informatiepunt-digitale-overheid-ido/12-03-2027"
   },
   {
     "id": "event-93d64c927747a79be429",
@@ -1683,6 +3357,42 @@
     "url": "https://hal015.nl/product/ludique-hartstocht/"
   },
   {
+    "id": "event-dc32f89d9a689dd5d549",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-03-16",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6791/informatiepunt-digitale-overheid-ido/16-03-2027"
+  },
+  {
+    "id": "event-a87a73c47a2dc3efc6ee",
+    "title": "Peutervoorlezen+",
+    "date": "2027-03-16",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7733/peutervoorlezen-1/16-03-2027"
+  },
+  {
+    "id": "event-f153147df6ba0e3aac0d",
+    "title": "Lunchpauzeconcert",
+    "date": "2027-03-16",
+    "startTime": "12:15",
+    "endTime": "13:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7787/lunchpauzeconcert/16-03-2027"
+  },
+  {
+    "id": "event-d8e9112fec41d5f4839f",
+    "title": "Taalcafé",
+    "date": "2027-03-16",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7721/taalcafe/16-03-2027"
+  },
+  {
     "id": "event-c60d715113ef4587716e",
     "title": "Fabian Franciscus | Is het leven al begonnen?",
     "date": "2027-03-17",
@@ -1690,6 +3400,213 @@
     "endTime": null,
     "venue": "HAL015",
     "url": "https://hal015.nl/product/fabian-francisicus-is-het-leven-al-begonnen/"
+  },
+  {
+    "id": "event-b45db4679ca71330e6db",
+    "title": "Peutervoorlezen+",
+    "date": "2027-03-18",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7745/peutervoorlezen-1/18-03-2027"
+  },
+  {
+    "id": "event-bc18d604619db1439106",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-03-18",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7617/spreekuur-jongeren-informatie-punt-jip/18-03-2027"
+  },
+  {
+    "id": "event-78b3f2b7beb3abe021aa",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-03-19",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7655/informatiepunt-digitale-overheid-ido/19-03-2027"
+  },
+  {
+    "id": "event-4f93b10aaf1d6e310fbb",
+    "title": "De Tafel van Delft",
+    "date": "2027-03-19",
+    "startTime": "16:30",
+    "endTime": "17:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7634/de-tafel-van-delft/19-03-2027"
+  },
+  {
+    "id": "event-976ca62c42387aa9d790",
+    "title": "Knipkring Delft: ontdek de kunst van het papierknippen",
+    "date": "2027-03-22",
+    "startTime": "13:30",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7478/knipkring-delft-ontdek-de-kunst-van-het-papierknippen/22-03-2027"
+  },
+  {
+    "id": "event-97065eb5e917ed366779",
+    "title": "Spellenavond in OPEN",
+    "date": "2027-03-22",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7729/spellenavond-in-open/22-03-2027"
+  },
+  {
+    "id": "event-75b5e14e5af53d100326",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-03-23",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6792/informatiepunt-digitale-overheid-ido/23-03-2027"
+  },
+  {
+    "id": "event-a1cda4ed5651adf87408",
+    "title": "Peutervoorlezen+",
+    "date": "2027-03-23",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7734/peutervoorlezen-1/23-03-2027"
+  },
+  {
+    "id": "event-10c83dd87bfe3fd9439c",
+    "title": "Taalcafé",
+    "date": "2027-03-23",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7722/taalcafe/23-03-2027"
+  },
+  {
+    "id": "event-cca71527bede973d8569",
+    "title": "Peutervoorlezen+",
+    "date": "2027-03-25",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7746/peutervoorlezen-1/25-03-2027"
+  },
+  {
+    "id": "event-94743f13b970ae11343d",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-03-25",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7618/spreekuur-jongeren-informatie-punt-jip/25-03-2027"
+  },
+  {
+    "id": "event-4b91eb70a295bed199a0",
+    "title": "Veteranencafé",
+    "date": "2027-03-25",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://cultuurlab.nl/"
+  },
+  {
+    "id": "event-d0ef319bcddb52512918",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-03-26",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7656/informatiepunt-digitale-overheid-ido/26-03-2027"
+  },
+  {
+    "id": "event-82f1d89f615c3c746750",
+    "title": "Pubquiz",
+    "date": "2027-03-26",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://www.ticketkantoor.nl/shop/pzuqLJCZFD"
+  },
+  {
+    "id": "event-aa9fedbf097d19608166",
+    "title": "Digitale Huiskamer",
+    "date": "2027-03-27",
+    "startTime": "13:00",
+    "endTime": "15:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7163/digitale-huiskamer/27-03-2027"
+  },
+  {
+    "id": "event-ca9d6393a98d05579db9",
+    "title": "CoderDojo in OPEN maart",
+    "date": "2027-03-27",
+    "startTime": "14:00",
+    "endTime": "16:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7878/coderdojo-in-open-maart/27-03-2027"
+  },
+  {
+    "id": "event-a112b43ce8f002d33da6",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-03-30",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6793/informatiepunt-digitale-overheid-ido/30-03-2027"
+  },
+  {
+    "id": "event-9cb287f238ad660279ec",
+    "title": "Peutervoorlezen+",
+    "date": "2027-03-30",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7735/peutervoorlezen-1/30-03-2027"
+  },
+  {
+    "id": "event-25cc4eb5cf0b2b49d5e1",
+    "title": "Taalcafé",
+    "date": "2027-03-30",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7723/taalcafe/30-03-2027"
+  },
+  {
+    "id": "event-e5ebc8e58acdc5c111ac",
+    "title": "Peutervoorlezen+",
+    "date": "2027-04-01",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7747/peutervoorlezen-1/01-04-2027"
+  },
+  {
+    "id": "event-38bd3fdc36fc6667af0a",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-04-01",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7619/spreekuur-jongeren-informatie-punt-jip/01-04-2027"
+  },
+  {
+    "id": "event-8cb0b7c76d9be5149182",
+    "title": "Schrijfcafé",
+    "date": "2027-04-01",
+    "startTime": "13:30",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7337/schrijfcafe/01-04-2027"
+  },
+  {
+    "id": "event-aeb87439aa21d5f29515",
+    "title": "Silent Book Club",
+    "date": "2027-04-01",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7275/silent-book-club/01-04-2027"
   },
   {
     "id": "event-af999e0163a20b1c8935",
@@ -1701,6 +3618,348 @@
     "url": "https://hal015.nl/product/gerschwin-bonevacia-blauwzwart/"
   },
   {
+    "id": "event-7f8f24c7569c19a81a29",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-04-02",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7657/informatiepunt-digitale-overheid-ido/02-04-2027"
+  },
+  {
+    "id": "event-08729a29e38a5fa70229",
+    "title": "Te mooi om waar te zijn? Informatieve bijeenkomst over online veiligheid",
+    "date": "2027-04-05",
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7481/te-mooi-om-waar-te-zijn-informatieve-bijeenkomst-over-online-veiligheid/05-04-2027"
+  },
+  {
+    "id": "event-0e3398c7adade74a9e3d",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-04-06",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6794/informatiepunt-digitale-overheid-ido/06-04-2027"
+  },
+  {
+    "id": "event-b4fe5e0c4fe829156e58",
+    "title": "Peutervoorlezen+",
+    "date": "2027-04-06",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7736/peutervoorlezen-1/06-04-2027"
+  },
+  {
+    "id": "event-ab34b249fc278e728caa",
+    "title": "Digitale Huiskamer",
+    "date": "2027-04-06",
+    "startTime": "13:00",
+    "endTime": "15:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7771/digitale-huiskamer/06-04-2027"
+  },
+  {
+    "id": "event-e1cc4a96afb0620fb3d5",
+    "title": "Taalcafé",
+    "date": "2027-04-06",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7724/taalcafe/06-04-2027"
+  },
+  {
+    "id": "event-50e2115f8edebf66e7fd",
+    "title": "Peutervoorlezen+",
+    "date": "2027-04-08",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7748/peutervoorlezen-1/08-04-2027"
+  },
+  {
+    "id": "event-59ecc647d813c455bee5",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-04-08",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7620/spreekuur-jongeren-informatie-punt-jip/08-04-2027"
+  },
+  {
+    "id": "event-2235112b340de8c6592e",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-04-09",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7658/informatiepunt-digitale-overheid-ido/09-04-2027"
+  },
+  {
+    "id": "event-624e74f70482f79fdbc8",
+    "title": "Het Blauwe Podium in OPEN",
+    "date": "2027-04-10",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7423/het-blauwe-podium-in-open/10-04-2027"
+  },
+  {
+    "id": "event-abd003aecdd8dc4e5a04",
+    "title": "Alzheimercafé",
+    "date": "2027-04-12",
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7760/alzheimercaf/12-04-2027"
+  },
+  {
+    "id": "event-b300cf1cc291a7a5cb56",
+    "title": "Spellenavond in OPEN",
+    "date": "2027-04-12",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7730/spellenavond-in-open/12-04-2027"
+  },
+  {
+    "id": "event-111eb9cb0c12d422db01",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-04-13",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6795/informatiepunt-digitale-overheid-ido/13-04-2027"
+  },
+  {
+    "id": "event-2ba98dbc4d5d35e63b2a",
+    "title": "Peutervoorlezen+",
+    "date": "2027-04-13",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7737/peutervoorlezen-1/13-04-2027"
+  },
+  {
+    "id": "event-5f5d0ae1398c9b4030fd",
+    "title": "Peutervoorlezen+",
+    "date": "2027-04-15",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7749/peutervoorlezen-1/15-04-2027"
+  },
+  {
+    "id": "event-4b0efadf6fe215ed1648",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-04-15",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7621/spreekuur-jongeren-informatie-punt-jip/15-04-2027"
+  },
+  {
+    "id": "event-e16944448474d71cafe6",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-04-16",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7659/informatiepunt-digitale-overheid-ido/16-04-2027"
+  },
+  {
+    "id": "event-53772dea33576fd60548",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-04-20",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6796/informatiepunt-digitale-overheid-ido/20-04-2027"
+  },
+  {
+    "id": "event-b899eb9f528a4261b981",
+    "title": "Peutervoorlezen+",
+    "date": "2027-04-20",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7738/peutervoorlezen-1/20-04-2027"
+  },
+  {
+    "id": "event-9ed4b6d551b07f93f3a4",
+    "title": "Lunchpauzeconcert",
+    "date": "2027-04-20",
+    "startTime": "12:15",
+    "endTime": "13:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7788/lunchpauzeconcert/20-04-2027"
+  },
+  {
+    "id": "event-a6b061190b8de451e418",
+    "title": "OPEN: Architectuurcafé lezing",
+    "date": "2027-04-20",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7311/open-architectuurcafe-lezing/20-04-2027"
+  },
+  {
+    "id": "event-14f375fa3db802dc4aa7",
+    "title": "Peutervoorlezen+",
+    "date": "2027-04-22",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7750/peutervoorlezen-1/22-04-2027"
+  },
+  {
+    "id": "event-fafd8754dbdf8673bbeb",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-04-22",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7622/spreekuur-jongeren-informatie-punt-jip/22-04-2027"
+  },
+  {
+    "id": "event-5084b747c92cbc1fabf3",
+    "title": "Veteranencafé",
+    "date": "2027-04-22",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://cultuurlab.nl/"
+  },
+  {
+    "id": "event-0a92d0148b012c9417b7",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-04-23",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7660/informatiepunt-digitale-overheid-ido/23-04-2027"
+  },
+  {
+    "id": "event-4e1b837787ccb16a3653",
+    "title": "Digitale Huiskamer",
+    "date": "2027-04-24",
+    "startTime": "13:00",
+    "endTime": "15:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7772/digitale-huiskamer/24-04-2027"
+  },
+  {
+    "id": "event-75960746c7174af22b5f",
+    "title": "CoderDojo in OPEN april",
+    "date": "2027-04-24",
+    "startTime": "14:00",
+    "endTime": "16:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7879/coderdojo-in-open-april/24-04-2027"
+  },
+  {
+    "id": "event-676286ebd1ff203dd8cd",
+    "title": "Spellenavond in OPEN",
+    "date": "2027-04-26",
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7731/spellenavond-in-open/26-04-2027"
+  },
+  {
+    "id": "event-8c771a5053953f2caeea",
+    "title": "Informatiepunt Digitale Overheid (IDO)",
+    "date": "2027-04-27",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/6797/informatiepunt-digitale-overheid-ido/27-04-2027"
+  },
+  {
+    "id": "event-59cdd4c21ea7c5e08d54",
+    "title": "Peutervoorlezen+",
+    "date": "2027-04-27",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7739/peutervoorlezen-1/27-04-2027"
+  },
+  {
+    "id": "event-9826592186489f46ee90",
+    "title": "Peutervoorlezen+",
+    "date": "2027-04-29",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7751/peutervoorlezen-1/29-04-2027"
+  },
+  {
+    "id": "event-bbae49b1d97b6384c304",
+    "title": "Jeroen Leenders Experience",
+    "date": "2027-04-29",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://cultuurlab.stager.co/shop/comedylab"
+  },
+  {
+    "id": "event-6351e9e2fd80c756c782",
+    "title": "Pubquiz",
+    "date": "2027-04-30",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://www.ticketkantoor.nl/shop/JXbaZRohkH"
+  },
+  {
+    "id": "event-02ec42153cb6017b258f",
+    "title": "Peutervoorlezen+",
+    "date": "2027-05-04",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7740/peutervoorlezen-1/04-05-2027"
+  },
+  {
+    "id": "event-4ca0dfda17d4e4b81673",
+    "title": "Digitale Huiskamer",
+    "date": "2027-05-04",
+    "startTime": "13:00",
+    "endTime": "15:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7773/digitale-huiskamer/04-05-2027"
+  },
+  {
+    "id": "event-d3fdd386c3d691f3af30",
+    "title": "Peutervoorlezen+",
+    "date": "2027-05-06",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7752/peutervoorlezen-1/06-05-2027"
+  },
+  {
+    "id": "event-35e45f18ab28190d40dc",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-05-06",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7623/spreekuur-jongeren-informatie-punt-jip/06-05-2027"
+  },
+  {
+    "id": "event-7e6307b2066a10e71f4d",
+    "title": "Schrijfcafé",
+    "date": "2027-05-06",
+    "startTime": "13:30",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7338/schrijfcafe/06-05-2027"
+  },
+  {
     "id": "event-fe3089ff4a15dc5e4556",
     "title": "DJAM! | Joep Pelt, Bounaly Traoré and special guest Afel Bocoum",
     "date": "2027-05-06",
@@ -1710,12 +3969,291 @@
     "url": "https://hal015.nl/product/djam-joep-pelt-bounaly-traore-and-special-guest-afel-bocoum/"
   },
   {
-    "id": "event-5173a2ecd72e9db9be38",
-    "title": "Chris Verlaan + Vincent Geers + Céline Schrama + Guest",
+    "id": "event-0e701526218f6b5f739c",
+    "title": "Peutervoorlezen+",
+    "date": "2027-05-11",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7741/peutervoorlezen-1/11-05-2027"
+  },
+  {
+    "id": "event-5e57acae285c38d304d3",
+    "title": "Peutervoorlezen+",
+    "date": "2027-05-13",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7753/peutervoorlezen-1/13-05-2027"
+  },
+  {
+    "id": "event-ef12f5677c9930688592",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-05-13",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7624/spreekuur-jongeren-informatie-punt-jip/13-05-2027"
+  },
+  {
+    "id": "event-7c18afa8c59275950db4",
+    "title": "Marie Koet + Chris Verlaan + Vincent Geers + Céline Schrama",
     "date": "2027-05-13",
     "startTime": "20:30",
     "endTime": null,
     "venue": "Cultuurlab",
     "url": "https://cultuurlab.stager.co/shop/comedylab"
+  },
+  {
+    "id": "event-7cc390db62021bcc31ac",
+    "title": "Peutervoorlezen+",
+    "date": "2027-05-18",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7742/peutervoorlezen-1/18-05-2027"
+  },
+  {
+    "id": "event-70a90f16769d523dd269",
+    "title": "Lunchpauzeconcert",
+    "date": "2027-05-18",
+    "startTime": "12:15",
+    "endTime": "13:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7789/lunchpauzeconcert/18-05-2027"
+  },
+  {
+    "id": "event-2f136e6a98d70eae0f35",
+    "title": "OPEN: Architectuurcafé lezing",
+    "date": "2027-05-18",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7312/open-architectuurcafe-lezing/18-05-2027"
+  },
+  {
+    "id": "event-ff42294ea728a902e41f",
+    "title": "Peutervoorlezen+",
+    "date": "2027-05-20",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7754/peutervoorlezen-1/20-05-2027"
+  },
+  {
+    "id": "event-da95ce173d51667da928",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-05-20",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7625/spreekuur-jongeren-informatie-punt-jip/20-05-2027"
+  },
+  {
+    "id": "event-d1078a0aa24ad48992df",
+    "title": "De Tafel van Delft",
+    "date": "2027-05-21",
+    "startTime": "16:30",
+    "endTime": "17:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7635/de-tafel-van-delft/21-05-2027"
+  },
+  {
+    "id": "event-173d43b37c0f2e38930a",
+    "title": "Digitale Huiskamer",
+    "date": "2027-05-22",
+    "startTime": "13:00",
+    "endTime": "15:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7774/digitale-huiskamer/22-05-2027"
+  },
+  {
+    "id": "event-56b99934b5c01f7a905e",
+    "title": "Peutervoorlezen+",
+    "date": "2027-05-25",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7743/peutervoorlezen-1/25-05-2027"
+  },
+  {
+    "id": "event-58ea6f7037f3669d447a",
+    "title": "Peutervoorlezen+",
+    "date": "2027-05-27",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7755/peutervoorlezen-1/27-05-2027"
+  },
+  {
+    "id": "event-37efac3acb440486c17a",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-05-27",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7626/spreekuur-jongeren-informatie-punt-jip/27-05-2027"
+  },
+  {
+    "id": "event-4f6d4220de5bf4963e52",
+    "title": "Veteranencafé - Viering Aspergeseizoen",
+    "date": "2027-05-27",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://cultuurlab.nl/"
+  },
+  {
+    "id": "event-78a0f237360f7e8a8872",
+    "title": "Pubquiz",
+    "date": "2027-05-28",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://www.ticketkantoor.nl/shop/BBEYpnHfeO"
+  },
+  {
+    "id": "event-c72f9c42d3623cfac262",
+    "title": "Digitale Huiskamer",
+    "date": "2027-06-01",
+    "startTime": "13:00",
+    "endTime": "15:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7775/digitale-huiskamer/01-06-2027"
+  },
+  {
+    "id": "event-24ad3933073d27c03c8c",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-06-03",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7627/spreekuur-jongeren-informatie-punt-jip/03-06-2027"
+  },
+  {
+    "id": "event-178ec6ac4802472d43af",
+    "title": "Schrijfcafé",
+    "date": "2027-06-03",
+    "startTime": "13:30",
+    "endTime": "15:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7339/schrijfcafe/03-06-2027"
+  },
+  {
+    "id": "event-176b53ee80fdaa84102f",
+    "title": "Spreekuur Jongeren Informatie Punt (JIP)",
+    "date": "2027-06-10",
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7628/spreekuur-jongeren-informatie-punt-jip/10-06-2027"
+  },
+  {
+    "id": "event-b54c7a84cedc05379786",
+    "title": "Lunchpauzeconcert",
+    "date": "2027-06-15",
+    "startTime": "12:15",
+    "endTime": "13:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7790/lunchpauzeconcert/15-06-2027"
+  },
+  {
+    "id": "event-3addbac8c0a8e213d262",
+    "title": "OPEN: Architectuurcafé lezing",
+    "date": "2027-06-15",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7313/open-architectuurcafe-lezing/15-06-2027"
+  },
+  {
+    "id": "event-4559e60fa41e34c048ac",
+    "title": "Veteranencafé",
+    "date": "2027-06-24",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://cultuurlab.nl/"
+  },
+  {
+    "id": "event-8cec0b92fd8bc95deba0",
+    "title": "Pubquiz",
+    "date": "2027-06-25",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "Cultuurlab",
+    "url": "https://www.ticketkantoor.nl/shop/bEUWBvoifj"
+  },
+  {
+    "id": "event-12b3d414b11ecfe887e7",
+    "title": "Digitale Huiskamer",
+    "date": "2027-06-26",
+    "startTime": "13:00",
+    "endTime": "15:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7776/digitale-huiskamer/26-06-2027"
+  },
+  {
+    "id": "event-e9448379c23a4e868d32",
+    "title": "Digitale Huiskamer",
+    "date": "2027-07-06",
+    "startTime": "13:00",
+    "endTime": "15:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7777/digitale-huiskamer/06-07-2027"
+  },
+  {
+    "id": "event-680cf9a7c629f26ea368",
+    "title": "Lunchpauzeconcert",
+    "date": "2027-07-20",
+    "startTime": "12:15",
+    "endTime": "13:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7791/lunchpauzeconcert/20-07-2027"
+  },
+  {
+    "id": "event-e62e541d5286b73a0311",
+    "title": "Digitale Huiskamer",
+    "date": "2027-07-24",
+    "startTime": "13:00",
+    "endTime": "15:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7778/digitale-huiskamer/24-07-2027"
+  },
+  {
+    "id": "event-aab654bffdef00697fb9",
+    "title": "OPEN: Architectuurcafé lezing",
+    "date": "2027-09-21",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7314/open-architectuurcafe-lezing/21-09-2027"
+  },
+  {
+    "id": "event-baad1c18fb0799d4f8dd",
+    "title": "OPEN: Architectuurcafé lezing",
+    "date": "2027-10-26",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7315/open-architectuurcafe-lezing/26-10-2027"
+  },
+  {
+    "id": "event-b11cb16d0be8baa1f552",
+    "title": "YA Bookfest 2027 > Pre register",
+    "date": "2027-10-30",
+    "startTime": "16:00",
+    "endTime": "22:00",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7570/ya-bookfest-2027/30-10-2027"
+  },
+  {
+    "id": "event-8411954ff210531dfc7e",
+    "title": "OPEN: Architectuurcafé lezing",
+    "date": "2027-11-16",
+    "startTime": "20:00",
+    "endTime": "21:30",
+    "venue": "OPEN Delft",
+    "url": "https://dok.op-shop.nl/7316/open-architectuurcafe-lezing/16-11-2027"
   }
 ]
