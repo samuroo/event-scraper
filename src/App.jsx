@@ -16,7 +16,7 @@ function toggled(set, value) {
 }
 
 export default function App() {
-  const [today] = useState(() => new Date());
+  const [today, setToday] = useState(() => new Date());
   const [month, setMonth] = useState(() => new Date(today.getFullYear(), today.getMonth(), 1));
   const [selectedDate, setSelectedDate] = useState(() => dateKey(today));
   const [selectedCities, setSelectedCities] = useState(() => new Set(cities));
@@ -42,6 +42,13 @@ export default function App() {
     });
   }
 
+  function goToToday() {
+    const now = new Date();
+    setToday(now);
+    setMonth(new Date(now.getFullYear(), now.getMonth(), 1));
+    setSelectedDate(dateKey(now));
+  }
+
   function changeMonth(offset) {
     const next = new Date(month.getFullYear(), month.getMonth() + offset, 1);
     setMonth(next);
@@ -64,7 +71,10 @@ export default function App() {
       <div className="calendar-content">
         <Calendar month={month} today={dateKey(today)} selectedDate={selectedDate}
           eventDates={eventDates} onSelectDate={setSelectedDate} onChangeMonth={changeMonth} />
-        <p className="example-note">Check the original listing for event details and availability.</p>
+        <div className="calendar-footer">
+          <p className="example-note">Check the original listing for event details and availability.</p>
+          <button type="button" className="today-button" onClick={goToToday}>Today</button>
+        </div>
         {selectedDate ? <EventList date={selectedDate} events={selectedEvents} />
           : <p className="empty-state">Select a date to see events.</p>}
       </div>

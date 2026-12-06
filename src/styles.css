@@ -46,7 +46,9 @@ h1 { font-size: 18px; font-weight: 600; }
 .day[aria-pressed="true"] { background: #303030; color: #fff; }
 .event-dot { width: 4px; height: 4px; border-radius: 50%; background: currentColor; visibility: hidden; }
 .event-dot.visible { visibility: visible; }
-.example-note { margin: 10px 0 24px; color: #707070; font-size: 12px; }
+.calendar-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 10px 0 24px; }
+.example-note { color: #707070; font-size: 12px; }
+.today-button { flex-shrink: 0; padding: 6px 12px; min-height: 36px; font-size: 12px; }
 h2 { font-size: 16px; font-weight: 600; margin-bottom: 12px; }
 .events ul { list-style: none; padding: 0; margin: 0; }
 .events li { display: grid; grid-template-columns: 100px 1fr; gap: 12px; padding: 14px 0; border-top: 1px solid #e6e6e6; font-size: 14px; }
