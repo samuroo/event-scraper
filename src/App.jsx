@@ -30,11 +30,12 @@ export default function App() {
     setSelectedCities((previous) => toggled(previous, city));
   }
 
-  function setSources(venues, checked) {
+  function setSources(venues, selectedVenues) {
+    const selection = new Set(selectedVenues);
     setSelectedSources((previous) => {
       const next = new Set(previous);
       for (const venue of venues) {
-        if (checked) next.add(venue);
+        if (selection.has(venue)) next.add(venue);
         else next.delete(venue);
       }
       return next;

@@ -1,11 +1,11 @@
 // Labels match the README; values match the venues in events.json.
-// A source may sit in several categories; ticking it anywhere toggles the same filter.
+// Selection presets can include the same source in several categories.
 export const cities = ['Delft', 'Rotterdam'];
 
 export const categories = [
   { id: 'music', label: 'Music' },
-  { id: 'arts', label: 'Arts & culture' },
-  { id: 'learning', label: 'Workshops & learning' },
+  { id: 'arts', label: 'Arts & Culture' },
+  { id: 'learning', label: 'Workshops & Learning' },
 ];
 
 export const sources = [
@@ -13,7 +13,6 @@ export const sources = [
   { label: 'STECK', venue: 'STECK', city: 'Delft', categories: ['music'] },
   { label: 'OJV De Koornbeurs', venue: 'OJV De Koornbeurs', city: 'Delft', categories: ['music', 'arts'] },
   { label: 'HAL015', venue: 'HAL015', city: 'Delft', categories: ['music', 'arts'] },
-  { label: 'Theater de Veste', venue: 'Theater de Veste', city: 'Delft', categories: ['arts'] },
   { label: 'Cultuurlab', venue: 'Cultuurlab', city: 'Delft', categories: ['arts', 'music'] },
   { label: 'Filmhuis Lumen', venue: 'Filmhuis Lumen', city: 'Delft', categories: ['arts'] },
   { label: 'Delfts Brouwhuis', venue: 'Delfts Brouwhuis', city: 'Delft', categories: ['arts'] },

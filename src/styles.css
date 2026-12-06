@@ -9,7 +9,11 @@ main { width: min(100% - 24px, 720px); margin: 32px auto; display: grid; grid-te
 .source-filter input { width: 16px; height: 16px; margin: 0; flex-shrink: 0; accent-color: #303030; }
 .source-filter input:focus-visible { outline: 2px solid #333; outline-offset: 3px; }
 .city-filter { margin-bottom: 24px; }
-.group-heading { margin-bottom: 4px; font-size: 12px; font-weight: 600; letter-spacing: .06em; }
+.source-selection { display: flex; align-items: center; gap: 6px; font-size: 12px; }
+.source-selection label { flex-shrink: 0; }
+.source-selection select { min-width: 0; max-width: 100%; flex: 1; padding: 5px 2px; font: inherit; color: inherit; background: #fff; border: 1px solid #dedede; border-radius: 3px; cursor: pointer; }
+.source-selection select:focus-visible { outline: 2px solid #333; outline-offset: 3px; }
+.source-adjustment { margin-top: 4px; color: #707070; font-size: 12px; }
 .source-group { border-bottom: 1px solid #e6e6e6; }
 .source-group summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; font-size: 14px; font-weight: 500; cursor: pointer; list-style: none; }
 .source-group summary::-webkit-details-marker { display: none; }
@@ -19,11 +23,11 @@ main { width: min(100% - 24px, 720px); margin: 32px auto; display: grid; grid-te
 .group-count { margin-left: auto; color: #707070; font-size: 12px; font-variant-numeric: tabular-nums; }
 .source-group .source-filter { padding-bottom: 12px; }
 .source-group .empty-state { padding-bottom: 12px; }
-.select-all { padding: 4px 10px; margin-bottom: 4px; font-size: 12px; }
 @media (max-width: 640px) {
   main { width: min(100% - 24px, 480px); grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .city-filter, .source-group .source-filter { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 12px; }
-  .city-filter legend, .select-all { grid-column: 1 / -1; justify-self: start; }
+  .city-filter legend { grid-column: 1 / -1; justify-self: start; }
+  .source-selection { max-width: 260px; }
   .source-filter label { min-height: 44px; }
 }
 button, a { -webkit-tap-highlight-color: transparent; }

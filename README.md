@@ -5,11 +5,13 @@
 A community event web scraper for Delft and Rotterdam, collecting local events
 into a simple calendar. The project may later expand to Den Haag.
 
-Use the City checkboxes and the Sources dropdowns (Music, Arts & culture,
-Workshops & learning) to filter both the event list and calendar dots. A source
-can appear in more than one dropdown; ticking it anywhere toggles the same
-filter. Everything starts selected; on mobile the filters appear above the
-calendar. Cities and categories are set per source in `src/data/sources.js`.
+Use the City checkboxes and the Select dropdown (None, All, Music, Arts & Culture,
+Workshops & Learning) to filter both the event list and calendar dots. Presets
+replace the selection for visible sources only; hidden cities retain their selections.
+Expand Sources to adjust individual checkboxes. Each source appears once, and
+manual changes show a "Manually adjusted" note below the last chosen preset.
+Everything starts selected; on mobile the filters appear above the calendar.
+Cities and categories are set per source in `src/data/sources.js`.
 
 ## Project structure
 
