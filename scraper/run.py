@@ -22,10 +22,12 @@ from scraper.normalize import AMSTERDAM, is_upcoming
 from scraper.sources import hal015, bebop, open_delft, delfts_brouwhuis
 from scraper.sources import tu_delft, theater_de_veste, koornbeurs, steck, cultuurlab
 from scraper.sources import filmhuis_lumen, worm, maassilo, now_wow, jazzcafe_dizzy, mono, toffler
+from scraper.sources import wolbodo, pip, gemeente_delft
 
 SOURCES = (hal015, bebop, open_delft, delfts_brouwhuis,
            tu_delft, theater_de_veste, koornbeurs, steck, cultuurlab,
-           filmhuis_lumen, worm, maassilo, now_wow, jazzcafe_dizzy, mono, toffler)
+           filmhuis_lumen, worm, maassilo, now_wow, jazzcafe_dizzy, mono, toffler,
+           wolbodo, pip, gemeente_delft)
 OUTPUT = ROOT / "src" / "data" / "events.json"
 
 
@@ -64,7 +66,7 @@ def run(sources=SOURCES, output=OUTPUT, now=None):
         return 1
 
     events, removed = deduplicate(events)
-    events.sort(key=lambda event: (event["date"], event["startTime"], event["venue"], event["title"]))
+    events.sort(key=lambda event: (event["date"], event["startTime"] or "99:99", event["venue"], event["title"]))
     write_events(events, output)
     print(f"\nDuplicates removed: {removed}\nTotal events written: {len(events)}")
     print(f"Output: {Path(output).resolve()}")

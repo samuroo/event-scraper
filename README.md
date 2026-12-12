@@ -2,8 +2,8 @@
 
 **Live website: [samuroo.github.io/event-scraper](https://samuroo.github.io/event-scraper/)**
 
-A community event web scraper for Delft and Rotterdam, collecting local events
-into a simple calendar. The project may later expand to Den Haag.
+A community event web scraper for Delft, Rotterdam and Den Haag, collecting
+local events into a simple calendar.
 
 Use the City checkboxes and the Select dropdown (None, All, Music, Arts & Culture,
 Workshops & Learning) to filter both the event list and calendar dots. Presets
@@ -51,8 +51,13 @@ or database is needed. Tests live in `scraper/tests/`.
 ```
 
 Dates use `YYYY-MM-DD`; times use `HH:MM` in Europe/Amsterdam. `endTime` can be
-`null`. The URL links to the original event or source page. The scraper creates
-stable IDs automatically; the example above is illustrative.
+`null`. An explicit `startTime: null` means the source publishes no start time;
+the site shows **Time not listed**, sorts it after timed events and keeps it
+through the end of its listed day. A missing start-time field is still an error.
+Municipal entries retain optional `location` and `status` fields in the data,
+but these are not displayed. `venue` remains the source/filter name.
+The URL links to the original event or source page. The scraper creates stable
+IDs automatically; the example above is illustrative.
 
 ## Run the scraper
 
@@ -89,7 +94,9 @@ scraper does **not** publish the site.
 
 ## Event sources
 
-Checked 29 September 2026; Rotterdam sources and Filmhuis Lumen added 27 November 2026. “Partial” means some listings are intentionally skipped.
+Checked 29 September 2026; Rotterdam sources and Filmhuis Lumen added 27 November 2026.
+Wolbodo, PIP and Gemeente Delft added and checked 9 December 2026 on `new_venues`.
+“Partial” means some listings are intentionally skipped.
 
 | Source | Parsing method | Coverage | Works? |
 | --- | --- | --- | --- |
@@ -109,6 +116,32 @@ Checked 29 September 2026; Rotterdam sources and Filmhuis Lumen added 27 Novembe
 | [Jazz Cafe Dizzy](https://dizzy.nl/) (Rotterdam) | Homepage event cards | Events shown on the homepage (about a month ahead) | Partial |
 | [Mono](https://www.mono.ooo/program) (Rotterdam) | Programme cards + start times from the page's embedded data | Listed programme; no end times published | Yes |
 | [Toffler](https://www.toffler.nl/club/) (Rotterdam) | HTML club listing | Upcoming nights; **times are the club's published house hours (23:00–05:00), not per-event times** | Partial |
+| [Wolbodo](https://wolpop.nl/agenda/) (Delft) | Upcoming Wolpop agenda plus event JSON-LD | Public Wolpop programme explicitly located at Wolbodo; no members-only activities or undated recurring meals | Partial |
+| [PIP](https://pipdenhaag.nl/events/) (Den Haag) | Upcoming HTML cards | Advertised start/end times; year inferred within a bounded window and checked against weekday/order; untimed announcements and archive excluded | Partial |
+| [Gemeente Delft](https://www.delft.nl/evenementen-delft) (Delft) | Municipal permit-calendar HTML table | Listed public events, with location and permit status; no times published; date ranges appear on each day | Partial |
+
+### New source coverage
+
+Each new source follows the existing fetch/parse separation in its own module:
+`scraper/sources/wolbodo.py`, `pip.py` and `gemeente_delft.py`. All use the shared
+robots-aware fetcher and are registered in `scraper/run.py`. Saved live-page
+excerpts and offline regression tests are in `scraper/tests/`.
+
+- **Wolbodo:** its homepage links to the Wolpop programme. Event structured data
+  supplies the full date and time; cancelled/postponed events and other locations
+  are excluded. Date-only end values are not interpreted as midnight.
+- **PIP:** only the direct upcoming cards are parsed. The site's archive reuses
+  the same card classes, so it is explicitly excluded. December/January rollover
+  is supported; an ambiguous weekday or reordered programme fails visibly.
+  Unknown end times remain empty. No ticket-shop scraping is required.
+- **Gemeente Delft:** this is a citywide event source, not a physical venue or
+  council-meeting feed. `Aangevraagd` means a permit has been requested;
+  `Verleend` means granted. These statuses are retained only in the data; cancelled,
+  withdrawn or refused entries are excluded. The separate activities portal
+  (which also includes building works and other notices) is not collected.
+
+Source presets: Wolbodo and PIP are under Music and Arts & Culture; Gemeente
+Delft is under Arts & Culture. Den Haag behaves like the other city checkboxes.
 
 No browser automation is needed. Fetching uses a clear User-Agent, robots rules,
 timeouts and request spacing. Past starts are excluded, including earlier today.

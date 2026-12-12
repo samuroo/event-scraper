@@ -61,7 +61,7 @@ export default function App() {
   const eventDates = new Set(visibleEvents.map((event) => event.date));
   const selectedEvents = visibleEvents
     .filter((event) => event.date === selectedDate)
-    .sort((a, b) => a.startTime.localeCompare(b.startTime));
+    .sort((a, b) => (a.startTime ?? '99:99').localeCompare(b.startTime ?? '99:99'));
 
   return (
     <main>

@@ -1,6 +1,6 @@
 // Labels match the README; values match the venues in events.json.
 // Selection presets can include the same source in several categories.
-export const cities = ['Delft', 'Rotterdam'];
+export const cities = ['Delft', 'Rotterdam', 'Den Haag'];
 
 export const categories = [
   { id: 'music', label: 'Music' },
@@ -18,10 +18,13 @@ export const sources = [
   { label: 'Delfts Brouwhuis', venue: 'Delfts Brouwhuis', city: 'Delft', categories: ['arts'] },
   { label: 'TU Delft', venue: 'TU Delft / Studium Generale', city: 'Delft', categories: ['learning'] },
   { label: 'OPEN Delft', venue: 'OPEN Delft', city: 'Delft', categories: ['learning'] },
+  { label: 'Wolbodo', venue: 'Wolbodo', city: 'Delft', categories: ['music', 'arts'] },
+  { label: 'Gemeente Delft', venue: 'Gemeente Delft', city: 'Delft', categories: ['arts'] },
   { label: 'Worm', venue: 'Worm', city: 'Rotterdam', categories: ['music', 'arts'] },
   { label: 'Maassilo', venue: 'Maassilo', city: 'Rotterdam', categories: ['music'] },
   { label: 'Now&Wow', venue: 'Now&Wow', city: 'Rotterdam', categories: ['music'] },
   { label: 'Jazz Cafe Dizzy', venue: 'Jazz Cafe Dizzy', city: 'Rotterdam', categories: ['music'] },
   { label: 'Mono', venue: 'Mono', city: 'Rotterdam', categories: ['music', 'arts'] },
   { label: 'Toffler', venue: 'Toffler', city: 'Rotterdam', categories: ['music'] },
+  { label: 'PIP', venue: 'PIP', city: 'Den Haag', categories: ['music', 'arts'] },
 ];

@@ -3,6 +3,24 @@
 Tests never fetch live websites. HTML excerpts retain parsing fields and their
 containers; images, descriptions, and irrelevant styling were removed where practical.
 
+Captured 9 December 2026 using the shared robots-aware fetcher:
+
+- `wolbodo_agenda.html`: upcoming container and one past item from
+  https://wolpop.nl/agenda/. https://wolbodo.nl/ links directly to this organiser's
+  events. `wolbodo_event.html` retains Event JSON-LD from
+  https://wolpop.nl/event/folkpunk-december-2026/, including the explicit Wolbodo
+  location, timezone-aware start and date-only end (not an end time).
+- `pip.html`: eight upcoming cards, the archive boundary and one past card from
+  https://pipdenhaag.nl/events/. Both upcoming and past cards use
+  `event--upcoming`; only direct children of the wrapper are upcoming. Past
+  events sit inside `.eventsPrev`. Includes December/January rollover, unknown
+  ends and two season announcements without times.
+- `gemeente_delft.html`: the full permit-calendar table from
+  https://www.delft.nl/evenementen-delft. The header supplies year 2026; rows have
+  dates/ranges, locations and permit status but no start times. Times are stored
+  as null (user-approved), and ranges expand to each advertised day. Synthetic
+  mutations in the tests exercise cancellation, missing years and malformed dates.
+
 Captured 27 September 2026:
 
 - `bebop.html`: two `.event-summary` entries from https://shop.jazzcafebebop.nl/.

@@ -8,7 +8,8 @@ export default function EventList({ date, events }) {
         <ul>{events.map((event) => (
           <li key={event.id}>
             <div className="event-time">
-              <time dateTime={`${event.date}T${event.startTime}`}>{event.startTime}</time>
+              {event.startTime ? <time dateTime={`${event.date}T${event.startTime}`}>{event.startTime}</time>
+                : <span>Time not listed</span>}
               {event.endTime && <>–<time>{event.endTime}</time></>}
             </div>
             <div>

@@ -100,18 +100,25 @@ def normalize_event(raw, base_url):
     event = {
         "title": title,
         "date": parse_date(raw.get("date")),
-        "startTime": normalize_time(raw.get("startTime")),
+        # Explicit null means the source publishes a date but no time. A missing
+        # field still fails, so a broken parser cannot silently become untimed.
+        "startTime": None if "startTime" in raw and raw["startTime"] is None else normalize_time(raw.get("startTime")),
         "endTime": normalize_time(raw["endTime"]) if raw.get("endTime") else None,
         "venue": VENUES.get(venue.casefold(), venue),
         "url": absolute_url(raw.get("url"), base_url),
     }
+    for field in ("location", "status"):
+        if raw.get(field):
+            event[field] = whitespace(raw[field])
     digest = hashlib.sha256("\x1f".join(event_key(event)).encode("utf-8")).hexdigest()[:20]
     return {"id": f"event-{digest}", **event}
 
 
 def is_upcoming(event, now):
-    """Upcoming means the advertised start has not passed in Amsterdam."""
+    """Timed starts must not have passed; untimed events remain all day."""
     if now.tzinfo is None:
         raise ValueError("now must include a timezone")
+    if event["startTime"] is None:
+        return date.fromisoformat(event["date"]) >= now.astimezone(AMSTERDAM).date()
     start = datetime.fromisoformat(f"{event['date']}T{event['startTime']}").replace(tzinfo=AMSTERDAM)
     return start >= now.astimezone(AMSTERDAM)

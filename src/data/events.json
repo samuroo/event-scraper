@@ -1629,6 +1629,17 @@
     "url": "https://dizzy.nl/events/joan-fort-trio-feat-benjamin-herman/"
   },
   {
+    "id": "event-fe39af65a11fcae649ec",
+    "title": "Openbare Chanoeka-viering",
+    "date": "2026-12-09",
+    "startTime": null,
+    "endTime": null,
+    "venue": "Gemeente Delft",
+    "url": "https://www.delft.nl/evenementen-delft",
+    "location": "Gasthuisplaats",
+    "status": "Verleend"
+  },
+  {
     "id": "event-c9c8471d9b400b3173be",
     "title": "Peutervoorlezen+",
     "date": "2026-12-10",
@@ -1773,6 +1784,15 @@
     "url": "https://hal015.nl/product/turbine-volume-16-the-final-volume/"
   },
   {
+    "id": "event-f052a4c82d9e16406179",
+    "title": "Folkpunk",
+    "date": "2026-12-12",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "Wolbodo",
+    "url": "https://wolpop.nl/event/folkpunk-december-2026/"
+  },
+  {
     "id": "event-a8e9e4fe7497f8cc6796",
     "title": "Metalcafé",
     "date": "2026-12-12",
@@ -1800,6 +1820,26 @@
     "url": "https://maassilo.com/dance/agenda/rotterdam-rave-winter-special-by-night-2026/"
   },
   {
+    "id": "event-7ea7372e1738054ed3e7",
+    "title": "PIP x TRESOR",
+    "date": "2026-12-12",
+    "startTime": "23:59",
+    "endTime": "06:00",
+    "venue": "PIP",
+    "url": "https://ra.co/events/2402479"
+  },
+  {
+    "id": "event-2deee25cba1da96594a2",
+    "title": "Kerstmarkt Bikolaan",
+    "date": "2026-12-12",
+    "startTime": null,
+    "endTime": null,
+    "venue": "Gemeente Delft",
+    "url": "https://www.delft.nl/evenementen-delft",
+    "location": "Bikolaan",
+    "status": "Verleend"
+  },
+  {
     "id": "event-dd5d04c87b829766e217",
     "title": "Delft Vertelt #43",
     "date": "2026-12-13",
@@ -1825,6 +1865,17 @@
     "endTime": "23:00",
     "venue": "Worm",
     "url": "https://worm.org/production/worms-underground-kino-club-gran-finale/"
+  },
+  {
+    "id": "event-c09a426d1b05c9a8b96b",
+    "title": "Rotary Santa Run",
+    "date": "2026-12-13",
+    "startTime": null,
+    "endTime": null,
+    "venue": "Gemeente Delft",
+    "url": "https://www.delft.nl/evenementen-delft",
+    "location": "Binnenstad",
+    "status": "Aangevraagd"
   },
   {
     "id": "event-119a953adb8a09a38fd4",
@@ -1935,6 +1986,17 @@
     "url": "https://worm.org/production/beauty-pity/"
   },
   {
+    "id": "event-834e46c76cd8c499ab1b",
+    "title": "Kerstmarkt Lichtpuntjes",
+    "date": "2026-12-16",
+    "startTime": null,
+    "endTime": null,
+    "venue": "Gemeente Delft",
+    "url": "https://www.delft.nl/evenementen-delft",
+    "location": "Koepoortplaats, Parkeerplaats Delft Centre",
+    "status": "Aangevraagd"
+  },
+  {
     "id": "event-08f2c23231c2d6a29d25",
     "title": "Peutervoorlezen+",
     "date": "2026-12-17",
@@ -2034,6 +2096,15 @@
     "url": "https://maassilo.com/dance/agenda/joase-all-night-indoor-festival-x-nowwow/"
   },
   {
+    "id": "event-e9571497eadbdb4acee2",
+    "title": "Latin Diaspora",
+    "date": "2026-12-18",
+    "startTime": "23:00",
+    "endTime": "05:00",
+    "venue": "PIP",
+    "url": "https://pip.stager.co/shop/default/events/111670852"
+  },
+  {
     "id": "event-6749d238d61475e76b32",
     "title": "TOFFLER Presents Paco Osuna",
     "date": "2026-12-18",
@@ -2088,6 +2159,26 @@
     "url": "https://worm.org/production/nepo-baby/"
   },
   {
+    "id": "event-6341d6037863d5ddbebd",
+    "title": "TANNING IN DE PLANNING",
+    "date": "2026-12-19",
+    "startTime": "23:59",
+    "endTime": "06:00",
+    "venue": "PIP",
+    "url": "https://ra.co/events/2540598"
+  },
+  {
+    "id": "event-873b44d4c72e87203b06",
+    "title": "Kerstmarkt Onafhankelijk Delft",
+    "date": "2026-12-19",
+    "startTime": null,
+    "endTime": null,
+    "venue": "Gemeente Delft",
+    "url": "https://www.delft.nl/evenementen-delft",
+    "location": "Markt",
+    "status": "Verleend"
+  },
+  {
     "id": "event-bb66ef1e2ca92c1fc29a",
     "title": "Money Vision Fest",
     "date": "2026-12-20",
@@ -2106,6 +2197,17 @@
     "url": "https://maassilo.com/dance/agenda/winter-aan-de-maas-2/"
   },
   {
+    "id": "event-22ddedf651035943521e",
+    "title": "Frozen Foreest",
+    "date": "2026-12-21",
+    "startTime": null,
+    "endTime": null,
+    "venue": "Gemeente Delft",
+    "url": "https://www.delft.nl/evenementen-delft",
+    "location": "Van Foreestplein",
+    "status": "Aangevraagd"
+  },
+  {
     "id": "event-056a7984d8b3edc8b6b1",
     "title": "Peutervoorlezen+",
     "date": "2026-12-22",
@@ -2113,6 +2215,17 @@
     "endTime": "11:00",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7226/peutervoorlezen-1/22-12-2026"
+  },
+  {
+    "id": "event-fb3f98ef2bcc2ed602eb",
+    "title": "Frozen Foreest",
+    "date": "2026-12-22",
+    "startTime": null,
+    "endTime": null,
+    "venue": "Gemeente Delft",
+    "url": "https://www.delft.nl/evenementen-delft",
+    "location": "Van Foreestplein",
+    "status": "Aangevraagd"
   },
   {
     "id": "event-d6274ccfb8ece03f6946",
@@ -2133,6 +2246,17 @@
     "url": "https://worm.org/production/two-mountains-weighing-down-my-chest/"
   },
   {
+    "id": "event-0d21c01e685913b052e9",
+    "title": "Frozen Foreest",
+    "date": "2026-12-23",
+    "startTime": null,
+    "endTime": null,
+    "venue": "Gemeente Delft",
+    "url": "https://www.delft.nl/evenementen-delft",
+    "location": "Van Foreestplein",
+    "status": "Aangevraagd"
+  },
+  {
     "id": "event-b1a85c0d646c78797a8d",
     "title": "Peutervoorlezen+",
     "date": "2026-12-24",
@@ -2149,6 +2273,15 @@
     "endTime": "04:00",
     "venue": "Maassilo",
     "url": "https://maassilo.com/dance/agenda/tropical-valley/"
+  },
+  {
+    "id": "event-4fbbb2c1b9f17d63bc33",
+    "title": "PIP presents X-MAS All Night Long w/ Sandrien",
+    "date": "2026-12-26",
+    "startTime": "23:59",
+    "endTime": "06:00",
+    "venue": "PIP",
+    "url": "https://ra.co/events/2402466"
   },
   {
     "id": "event-40137555ecc75d7bfd4c",
@@ -2239,6 +2372,46 @@
     "endTime": "06:00",
     "venue": "Now&Wow",
     "url": "https://maassilo.com/dance/agenda/moon-x-buiten-gewoon-nye/"
+  },
+  {
+    "id": "event-ffe06e06560a6c0f406c",
+    "title": "PIP presents NYE (@ Inter-City)",
+    "date": "2026-12-31",
+    "startTime": "22:00",
+    "endTime": null,
+    "venue": "PIP",
+    "url": "https://pip.stager.co/shop/default/events/111708781"
+  },
+  {
+    "id": "event-eeff6bc69d688045790b",
+    "title": "Vreugdevuur Brasserskade",
+    "date": "2026-12-31",
+    "startTime": null,
+    "endTime": null,
+    "venue": "Gemeente Delft",
+    "url": "https://www.delft.nl/evenementen-delft",
+    "location": "Castrop-Rauxellaan",
+    "status": "Aangevraagd"
+  },
+  {
+    "id": "event-4ba052b93f1bb688c0f2",
+    "title": "Vreugdevuur Tanthof",
+    "date": "2026-12-31",
+    "startTime": null,
+    "endTime": null,
+    "venue": "Gemeente Delft",
+    "url": "https://www.delft.nl/evenementen-delft",
+    "location": "Abtswoudseweg / Kalfjeslaan",
+    "status": "Aangevraagd"
+  },
+  {
+    "id": "event-acb3eb9fdeed4b8c371a",
+    "title": "THE FINAL AFTER",
+    "date": "2027-01-01",
+    "startTime": "06:00",
+    "endTime": null,
+    "venue": "PIP",
+    "url": "https://ra.co/events/2594921"
   },
   {
     "id": "event-ddbd103be9c7dc648256",
