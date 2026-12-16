@@ -20,12 +20,12 @@ if str(ROOT) not in sys.path:
 from scraper.deduplicate import deduplicate
 from scraper.normalize import AMSTERDAM, is_upcoming
 from scraper.sources import hal015, bebop, open_delft, delfts_brouwhuis
-from scraper.sources import tu_delft, theater_de_veste, koornbeurs, steck, cultuurlab
+from scraper.sources import tu_delft, koornbeurs, steck, cultuurlab
 from scraper.sources import filmhuis_lumen, worm, maassilo, now_wow, jazzcafe_dizzy, mono, toffler
 from scraper.sources import wolbodo, pip, gemeente_delft
 
 SOURCES = (hal015, bebop, open_delft, delfts_brouwhuis,
-           tu_delft, theater_de_veste, koornbeurs, steck, cultuurlab,
+           tu_delft, koornbeurs, steck, cultuurlab,
            filmhuis_lumen, worm, maassilo, now_wow, jazzcafe_dizzy, mono, toffler,
            wolbodo, pip, gemeente_delft)
 OUTPUT = ROOT / "src" / "data" / "events.json"

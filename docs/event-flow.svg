@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="264" viewBox="0 0 800 264" role="img" aria-labelledby="title desc">
+  <title id="title">How listings reach the calendar</title>
+  <desc id="desc">Venue websites feed Python scrapers. The validator checks results without writing. The runner writes events.json. React combines that file with city and venue filters to display the calendar.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path fill="#46726f" d="M0 0 6 3 0 6Z"/></marker>
+  </defs>
+  <rect width="800" height="264" rx="14" fill="#f3f7f6"/>
+  <g fill="#fff" stroke="#b3cfca">
+    <rect x="16" y="24" width="154" height="78" rx="10"/>
+    <rect x="213" y="24" width="164" height="78" rx="10"/>
+    <rect x="420" y="24" width="154" height="78" rx="10"/>
+    <rect x="617" y="24" width="167" height="78" rx="10" fill="#124b49"/>
+    <rect x="213" y="163" width="164" height="78" rx="10" fill="#d9eeea"/>
+    <rect x="617" y="163" width="167" height="78" rx="10"/>
+  </g>
+  <g stroke="#46726f" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M170 63H207"/><path d="M377 63H414"/><path d="M574 63H611"/>
+    <path d="M295 102V157"/><path d="M700 163V108"/>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#173c39" font-size="17" font-weight="bold">
+    <text x="93" y="57">Venue sites</text><text x="295" y="57">Python scrapers</text>
+    <text x="497" y="57">events.json</text><text x="700" y="57" fill="#fff">Calendar</text>
+    <text x="295" y="196">validate.py</text><text x="700" y="196">sources.js</text>
+    <g font-weight="normal" font-size="14" fill="#426661">
+      <text x="93" y="81">Public listings</text><text x="295" y="81">Collect and format</text>
+      <text x="497" y="81">Written by run.py</text><text x="700" y="81" fill="#d9eeea">React website</text>
+      <text x="295" y="220">Read-only checks</text><text x="700" y="220">Cities and filters</text>
+    </g>
+  </g>
+</svg>

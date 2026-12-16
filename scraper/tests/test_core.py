@@ -1,3 +1,5 @@
+"""Offline checks for shared scraper behavior using synthetic events and mocked HTTP."""
+
 import contextlib
 from datetime import datetime, timezone
 import io
@@ -13,78 +15,18 @@ import requests
 from scraper.deduplicate import deduplicate
 from scraper.fetch import FetchError, PageFetcher
 from scraper.normalize import AMSTERDAM, is_upcoming, normalize_event, parse_date, time_range
-from scraper.parsing import ParseError
+from scraper.parsing import ParseError, parse_cards
 from scraper.run import run, write_events
-from scraper.sources import bebop, delfts_brouwhuis, hal015, open_delft
-
-FIXTURES = Path(__file__).parent / 'fixtures'
+from scraper import validate
 
 
-def fixture(name):
-    return (FIXTURES / f'{name}.html').read_text(encoding='utf-8')
-
-
-class ParserTests(unittest.TestCase):
-    def assert_event(self, event, title, date, start, end, venue, url):
-        self.assertEqual(set(event), {'id', 'title', 'date', 'startTime', 'endTime', 'venue', 'url'})
-        self.assertEqual([event[key] for key in ('title', 'date', 'startTime', 'endTime', 'venue', 'url')],
-                         [title, date, start, end, venue, url])
-        self.assertTrue(event['id'].startswith('event-'))
-
-    def test_bebop(self):
-        events = bebop.parse_page(fixture('bebop'))
-        self.assertEqual(len(events), 2)
-        self.assert_event(events[0], 'Biertocht Delft | Herfst editie | 2026', '2026-10-17',
-                          '12:00', '23:00', 'Jazz Cafe Bebop',
-                          'https://shop.jazzcafebebop.nl/home/biertocht-delft-herfst-2026/date/196/2026-10-17')
-        self.assertEqual(events[1]['date'], '2026-10-18')
-        self.assertNotEqual(events[0]['id'], events[1]['id'])
-
-    def test_open_delft(self):
-        events = open_delft.parse_page(fixture('open_delft'))
-        self.assertEqual(len(events), 3)
-        self.assert_event(events[0], 'Informatiepunt Digitale Overheid (IDO)', '2026-09-29',
-                          '10:00', '12:00', 'OPEN Delft',
-                          'https://dok.op-shop.nl/6767/informatiepunt-digitale-overheid-ido/29-09-2026')
-        self.assertEqual(events[1]['date'], '2026-09-30')  # Range kept as one listed start.
-        self.assertEqual(events[2]['venue'], 'OPEN Delft')  # DOK in OPEN alias.
-
-    def test_brouwhuis(self):
-        events = delfts_brouwhuis.parse_page(fixture('delfts_brouwhuis'))
-        self.assertEqual(len(events), 2)
-        self.assert_event(events[0], 'groover jazz sunday', '2026-10-04', '15:00', None,
-                          'Delfts Brouwhuis', 'https://delftsbrouwhuis.nl/events/#event-5112')
-
-    def test_hal015_live_html_fixture(self):
-        events = hal015.parse_page(fixture('hal015'))
-        self.assertEqual(len(events), 2)
-        self.assert_event(events[0], 'Het danspaleis', '2026-09-30', '14:00', None,
-                          'HAL015', 'https://hal015.nl/product/het-danspaleis/')
-
-    def test_unavailable_or_changed_page_is_not_silent_success(self):
-        for module in (hal015, bebop, open_delft, delfts_brouwhuis):
-            with self.subTest(module=module.NAME), self.assertRaises(ParseError):
-                module.parse_page(fixture('hal015_unavailable'))
-
-    def test_bad_entry_does_not_drop_valid_entries(self):
-        html = fixture('bebop').replace('2026-10-17', 'missing-year')
-        with contextlib.redirect_stdout(io.StringIO()) as log:
-            events = bebop.parse_page(html)
-        self.assertEqual(len(events), 1)
-        self.assertIn('skipping entry', log.getvalue())
-
-    def test_fetch_separate_from_parse(self):
-        with patch.object(bebop, 'fetch_page', return_value=fixture('bebop')) as fetch:
-            self.assertEqual(len(bebop.scrape_events()), 2)
-        fetch.assert_called_once_with(bebop.URL)
+def sample_event(**updates):
+    raw = {'title': ' Live\n Jazz ', 'date': '3 oktober 2026', 'startTime': '9.05 uur',
+           'venue': 'Example Hall', 'url': '/event'}
+    return normalize_event({**raw, **updates}, 'https://example.com/')
 
 
 class NormalizationTests(unittest.TestCase):
-    def event(self, **updates):
-        raw = {'title': ' Live\n Jazz ', 'date': '3 oktober 2026', 'startTime': '9.05 uur',
-               'venue': 'Jazz Café Bebop', 'url': '/event'}
-        return normalize_event({**raw, **updates}, 'https://example.com/')
-
     def test_dates_and_explicit_years(self):
         for text in ('zaterdag 3 oktober 2026', '3 okt. 2026', '03-10-2026', '2026-10-03'):
             self.assertEqual(parse_date(text), '2026-10-03')
@@ -104,38 +46,56 @@ class NormalizationTests(unittest.TestCase):
                 time_range(text)
 
     def test_optional_fields_whitespace_urls_and_stable_ids(self):
-        event = self.event()
+        event = sample_event()
         self.assertEqual(event['title'], 'Live Jazz')
-        self.assertEqual(event['venue'], 'Jazz Cafe Bebop')
+        self.assertEqual(event['venue'], 'Example Hall')
         self.assertEqual(event['startTime'], '09:05')
         self.assertIsNone(event['endTime'])
         self.assertEqual(event['url'], 'https://example.com/event')
-        self.assertEqual(event['id'], self.event(title='LIVE  JAZZ', venue='Bebop', url='/new')['id'])
+        self.assertEqual(event['id'], sample_event(title='LIVE  JAZZ', venue='example hall', url='/new')['id'])
         with self.assertRaises(ValueError):
-            self.event(url='javascript:alert(1)')
+            sample_event(url='javascript:alert(1)')
 
     def test_deduplication_keeps_first_and_different_occurrences(self):
-        first = self.event()
-        different_time = self.event(startTime='10:00')
-        unique, count = deduplicate([first, self.event(title='live jazz', url='/other'), different_time])
+        first = sample_event()
+        different_time = sample_event(startTime='10:00')
+        unique, count = deduplicate([first, sample_event(title='live jazz', url='/other'), different_time])
         self.assertEqual(unique, [first, different_time])
         self.assertEqual(count, 1)
 
     def test_filter_uses_amsterdam_including_today_and_dst(self):
         now = datetime(2026, 10, 3, 7, 0, tzinfo=timezone.utc)  # 09:00 Amsterdam
-        self.assertTrue(is_upcoming(self.event(), now))
-        self.assertFalse(is_upcoming(self.event(startTime='08:59'), now))
-        self.assertFalse(is_upcoming(self.event(date='2026-10-02'), now))
+        self.assertTrue(is_upcoming(sample_event(), now))
+        self.assertFalse(is_upcoming(sample_event(startTime='08:59'), now))
+        self.assertFalse(is_upcoming(sample_event(date='2026-10-02'), now))
         winter = datetime(2026, 12, 1, 8, 0, tzinfo=timezone.utc)  # 09:00 Amsterdam
-        self.assertTrue(is_upcoming(self.event(date='2026-12-01'), winter))
+        self.assertTrue(is_upcoming(sample_event(date='2026-12-01'), winter))
+
+    def test_untimed_event_expires_at_amsterdam_midnight(self):
+        event = sample_event(date='2026-12-06', startTime=None)
+        self.assertTrue(is_upcoming(event, datetime(2026, 12, 6, 22, 59, tzinfo=timezone.utc)))
+        self.assertFalse(is_upcoming(event, datetime(2026, 12, 6, 23, tzinfo=timezone.utc)))
+        del event['startTime']
+        with self.assertRaises(ValueError):
+            normalize_event(event, 'https://example.com/')
+
+    def test_invalid_entries_are_skipped_but_total_failure_is_reported(self):
+        valid = sample_event()
+        invalid = {**valid, 'date': '31 februari 2026'}
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(parse_cards([invalid, valid], dict, source='test',
+                                         base_url='https://example.com/'), [valid])
+            for cards in ([], [invalid]):
+                with self.subTest(cards=cards), self.assertRaises(ParseError):
+                    parse_cards(cards, dict, source='test', base_url='https://example.com/')
 
 
 class RunnerTests(unittest.TestCase):
     def test_failure_isolation_dedup_sort_filter_and_json(self):
-        events = bebop.parse_page(fixture('bebop'))
-        past = {**events[0], 'date': '2020-01-01'}
+        events = [sample_event(), sample_event(startTime='10:00'), sample_event(startTime=None)]
+        past = sample_event(date='2020-01-01')
         sources = [SimpleNamespace(NAME='broken', scrape_events=Mock(side_effect=requests.Timeout('timeout'))),
-                   SimpleNamespace(NAME='working', scrape_events=lambda: [events[1], past, events[0], events[0]])]
+                   SimpleNamespace(NAME='working', scrape_events=lambda: [events[2], events[1], past, events[0], events[0]])]
         with tempfile.TemporaryDirectory() as folder, contextlib.redirect_stdout(io.StringIO()) as log:
             path = Path(folder) / 'events.json'
             self.assertEqual(run(sources, path, datetime(2026, 9, 27, tzinfo=AMSTERDAM)), 0)
@@ -167,6 +127,41 @@ class RunnerTests(unittest.TestCase):
                     write_events([{}], path)
             self.assertEqual(path.read_text(), '[]')
             self.assertEqual(len(list(Path(folder).iterdir())), 1)
+
+
+class ValidationTests(unittest.TestCase):
+    def test_bad_rows_do_not_hide_valid_events_or_duplicates(self):
+        event = {**sample_event(), 'price': 0}
+        rows = [event, event, sample_event(startTime=None),
+                {**event, 'date': '2026-02-31'}, {**event, 'url': '/relative'},
+                {**event, 'startTime': '9:5'}, {**event, 'title': 'Other'}, {}]
+        now = datetime(2026, 10, 3, 8, tzinfo=AMSTERDAM)
+        summary, errors, warnings = validate.inspect_events(rows, now, previous=20)
+        self.assertIn('2 unique upcoming', summary)
+        self.assertIn('price coverage: 2/3', summary)
+        self.assertEqual(len(errors), 5)
+        self.assertIn('1 duplicate entries', warnings)
+        self.assertTrue(any('20 to 2' in message for message in warnings))
+
+    def test_all_continues_after_failure_and_preserves_snapshot(self):
+        def partial():
+            print('Example: skipping entry 2: missing title')
+            return [sample_event(date='2099-01-01')]
+
+        sources = {
+            'broken': SimpleNamespace(NAME='Broken', URL='https://example.com/',
+                                      scrape_events=Mock(side_effect=FetchError('offline'))),
+            'empty': SimpleNamespace(NAME='Empty', URL='https://example.com/', scrape_events=list),
+            'partial': SimpleNamespace(NAME='Example', URL='https://example.com/', scrape_events=partial),
+        }
+        with tempfile.TemporaryDirectory() as folder, contextlib.redirect_stdout(io.StringIO()) as log:
+            path = Path(folder) / 'events.json'
+            path.write_bytes(b'[]')
+            with patch.object(validate, 'ACTIVE', sources), patch.object(validate, 'OUTPUT', path):
+                self.assertEqual(validate.main(['--all']), 1)
+                self.assertIn('2 with warnings, 1 failed', log.getvalue())
+                self.assertEqual(validate.main(['partial']), 0)
+            self.assertEqual(path.read_bytes(), b'[]')
 
 
 class FetchTests(unittest.TestCase):
