@@ -2015,6 +2015,24 @@
     "url": "https://dok.op-shop.nl/7607/spreekuur-jongeren-informatie-punt-jip/17-12-2026"
   },
   {
+    "id": "event-22bb3ca9b43103c07067",
+    "title": "Dune: Part Three",
+    "date": "2026-12-17",
+    "startTime": "15:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
+  },
+  {
+    "id": "event-bbad829dda845e7967fc",
+    "title": "Fjord",
+    "date": "2026-12-17",
+    "startTime": "15:20",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/fjord"
+  },
+  {
     "id": "event-45d42b32e913cef62a7d",
     "title": "Kerstmis tap-take-over",
     "date": "2026-12-17",
@@ -2022,6 +2040,33 @@
     "endTime": null,
     "venue": "Delfts Brouwhuis",
     "url": "https://delftsbrouwhuis.nl/events/#event-1124"
+  },
+  {
+    "id": "event-fe2808a30a895cb3a7e0",
+    "title": "The Debut",
+    "date": "2026-12-17",
+    "startTime": "18:15",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
+    "id": "event-dc47fb16266dc68be314",
+    "title": "Mouse",
+    "date": "2026-12-17",
+    "startTime": "18:40",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mouse"
+  },
+  {
+    "id": "event-58d1615327bf45686ed7",
+    "title": "Groundation",
+    "date": "2026-12-17",
+    "startTime": "19:15",
+    "endTime": "19:45",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/groundation-1/2026-12-17-1930/"
   },
   {
     "id": "event-9ff2e56309ddeb0e6c07",
@@ -2033,6 +2078,51 @@
     "url": "https://dok.op-shop.nl/7892/queer-leesclub-in-open-nl/17-12-2026"
   },
   {
+    "id": "event-69700528618949a04f3f",
+    "title": "CITY OF THE SUN",
+    "date": "2026-12-17",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/city-of-the-sun/"
+  },
+  {
+    "id": "event-5877bdc465b563cb295c",
+    "title": "Here We Live and Now 2026",
+    "date": "2026-12-17",
+    "startTime": "20:15",
+    "endTime": "21:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/here-we-live-and-now-2026/2026-12-17-2015/"
+  },
+  {
+    "id": "event-89316349f9fb34b2008f",
+    "title": "LA PEGATINA",
+    "date": "2026-12-17",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/la-pegatina-11/"
+  },
+  {
+    "id": "event-538a167a7fcb34e501c5",
+    "title": "Dune: Part Three",
+    "date": "2026-12-17",
+    "startTime": "20:40",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
+  },
+  {
+    "id": "event-80ccbb0728b79cb3039d",
+    "title": "Club Kid",
+    "date": "2026-12-17",
+    "startTime": "21:25",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/club-kid"
+  },
+  {
     "id": "event-be8cd2567169f1360680",
     "title": "Tribute to the Tower of Power",
     "date": "2026-12-17",
@@ -2040,6 +2130,24 @@
     "endTime": null,
     "venue": "Jazz Cafe Dizzy",
     "url": "https://dizzy.nl/events/tribute-to-the-tower-of-power/"
+  },
+  {
+    "id": "event-837074652511459d5881",
+    "title": "Paardcafé: Club Pony!",
+    "date": "2026-12-17",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-club-pony-120/"
+  },
+  {
+    "id": "event-4f60356e3c5f5aa6e303",
+    "title": "I&I : Tell your story",
+    "date": "2026-12-17",
+    "startTime": null,
+    "endTime": null,
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/ii-tell-your-story/17-12-2026/"
   },
   {
     "id": "event-bd2a9b81bc1eb86e5f0a",
@@ -2051,6 +2159,60 @@
     "url": "https://dok.op-shop.nl/6817/informatiepunt-digitale-overheid-ido/18-12-2026"
   },
   {
+    "id": "event-2961332aa5ae9b8c678a",
+    "title": "Dune: Part Three",
+    "date": "2026-12-18",
+    "startTime": "12:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
+  },
+  {
+    "id": "event-d23c800f16f54f7d005a",
+    "title": "The Debut",
+    "date": "2026-12-18",
+    "startTime": "13:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
+    "id": "event-83b172454d1cd9930d9f",
+    "title": "Club Kid",
+    "date": "2026-12-18",
+    "startTime": "15:15",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/club-kid"
+  },
+  {
+    "id": "event-e49910c5a85d30c463a9",
+    "title": "Minotaur",
+    "date": "2026-12-18",
+    "startTime": "15:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/minotaur"
+  },
+  {
+    "id": "event-dafe5d9c3da9312fa924",
+    "title": "Mouse",
+    "date": "2026-12-18",
+    "startTime": "18:10",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mouse"
+  },
+  {
+    "id": "event-19358878bc49ec332986",
+    "title": "The Debut",
+    "date": "2026-12-18",
+    "startTime": "18:45",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
     "id": "event-a6317a3ce55fb422d436",
     "title": "De VAK Jazz Jam",
     "date": "2026-12-18",
@@ -2058,6 +2220,15 @@
     "endTime": "21:30",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7650/de-vak-jazz-jam/18-12-2026"
+  },
+  {
+    "id": "event-b4d77b877984fd3e7910",
+    "title": "MY BABY",
+    "date": "2026-12-18",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/my-baby-6/"
   },
   {
     "id": "event-3dd0261198c2e5a10290",
@@ -2076,6 +2247,42 @@
     "endTime": "00:00",
     "venue": "Cultuurlab",
     "url": "https://www.ticketkantoor.nl/shop/DSSdYFkLgb"
+  },
+  {
+    "id": "event-e07ae271eaabf88aaae4",
+    "title": "Paardcafé: Popquiz XL",
+    "date": "2026-12-18",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-popquiz-xl-8/"
+  },
+  {
+    "id": "event-f110a94c1296dc39b63e",
+    "title": "Here We Live and Now 2026",
+    "date": "2026-12-18",
+    "startTime": "20:15",
+    "endTime": "21:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/here-we-live-and-now-2026/2026-12-18-2015/"
+  },
+  {
+    "id": "event-356d9fbfa3b5c7a1bf06",
+    "title": "Dune: Part Three",
+    "date": "2026-12-18",
+    "startTime": "20:50",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
+  },
+  {
+    "id": "event-5ed115f236f4f28a3452",
+    "title": "Turist (2014)",
+    "date": "2026-12-18",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/turist-2014"
   },
   {
     "id": "event-3b64bdda80b42b6dfbcc",
@@ -2123,6 +2330,51 @@
     "url": "https://worm.org/production/noclout-1-year-anniversary-w-andrea-costanza-gisza-le-shay/"
   },
   {
+    "id": "event-a642b0ff6fe463d82497",
+    "title": "Paardcafé: Nobra",
+    "date": "2026-12-18",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-nobra/"
+  },
+  {
+    "id": "event-f05456220c2725d2f016",
+    "title": "I&I : Tell your story",
+    "date": "2026-12-18",
+    "startTime": null,
+    "endTime": null,
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/ii-tell-your-story/18-12-2026/"
+  },
+  {
+    "id": "event-39437ad06984bfd632ba",
+    "title": "OFFprojects open class",
+    "date": "2026-12-19",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2026-12-19-1030/"
+  },
+  {
+    "id": "event-7e375e34e5167f8166a7",
+    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+    "date": "2026-12-19",
+    "startTime": "12:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dikkie-dik-3-dikkie-dik-krijgt-bezoek"
+  },
+  {
+    "id": "event-f13dd8825241744294d2",
+    "title": "Fjord",
+    "date": "2026-12-19",
+    "startTime": "13:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/fjord"
+  },
+  {
     "id": "event-f1f93319e71017c3ac85",
     "title": "Legends event",
     "date": "2026-12-19",
@@ -2132,6 +2384,15 @@
     "url": "https://maassilo.com/dance/agenda/legends-event/"
   },
   {
+    "id": "event-9e12273f4b6b0528cca1",
+    "title": "Mouse",
+    "date": "2026-12-19",
+    "startTime": "14:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mouse"
+  },
+  {
     "id": "event-93773a97005bf3f49323",
     "title": "CoderDojo in OPEN december",
     "date": "2026-12-19",
@@ -2139,6 +2400,78 @@
     "endTime": "16:00",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7172/coderdojo-in-open-december/19-12-2026"
+  },
+  {
+    "id": "event-9d8f80653d13ea466926",
+    "title": "Dune: Part Three",
+    "date": "2026-12-19",
+    "startTime": "16:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
+  },
+  {
+    "id": "event-f46c099cabee98375a09",
+    "title": "Fargo (1996)",
+    "date": "2026-12-19",
+    "startTime": "16:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/fargo-1996"
+  },
+  {
+    "id": "event-b4039c51dcdcd5225fa2",
+    "title": "Dune: Part Three",
+    "date": "2026-12-19",
+    "startTime": "18:40",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
+  },
+  {
+    "id": "event-c6ddfba0f8e4237d9d0b",
+    "title": "The Debut",
+    "date": "2026-12-19",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
+    "id": "event-1e8a7c06f104ddce8826",
+    "title": "Paardcafé: Hard & Heavy",
+    "date": "2026-12-19",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-hard-heavy-5/"
+  },
+  {
+    "id": "event-c3b9dc4cf799915c6ad0",
+    "title": "STATE POWER",
+    "date": "2026-12-19",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/state-power/"
+  },
+  {
+    "id": "event-153bdad0ce505ad187f6",
+    "title": "Mouse",
+    "date": "2026-12-19",
+    "startTime": "21:15",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mouse"
+  },
+  {
+    "id": "event-6075be7ad1adb0cda89a",
+    "title": "Club Kid",
+    "date": "2026-12-19",
+    "startTime": "21:40",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/club-kid"
   },
   {
     "id": "event-3412ef0b2045b70fa7b9",
@@ -2157,6 +2490,15 @@
     "endTime": "04:00",
     "venue": "Worm",
     "url": "https://worm.org/production/nepo-baby/"
+  },
+  {
+    "id": "event-9d188b3c68fadd7f889f",
+    "title": "Paardcafé: Peach Club",
+    "date": "2026-12-19",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-peach-club-3/"
   },
   {
     "id": "event-6341d6037863d5ddbebd",
@@ -2179,6 +2521,60 @@
     "status": "Verleend"
   },
   {
+    "id": "event-7429d64ff4b776ce7c3a",
+    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+    "date": "2026-12-20",
+    "startTime": "12:20",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dikkie-dik-3-dikkie-dik-krijgt-bezoek"
+  },
+  {
+    "id": "event-11a216b8ef8b02c23cf4",
+    "title": "Mouse",
+    "date": "2026-12-20",
+    "startTime": "13:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mouse"
+  },
+  {
+    "id": "event-bbdd5834439a8e73677d",
+    "title": "Dune: Part Three",
+    "date": "2026-12-20",
+    "startTime": "14:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
+  },
+  {
+    "id": "event-d684e5b4a6d3c68d0866",
+    "title": "The Debut",
+    "date": "2026-12-20",
+    "startTime": "15:45",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
+    "id": "event-df98713c6516c3e5ae58",
+    "title": "You Can See Everything",
+    "date": "2026-12-20",
+    "startTime": "17:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/you-can-see-everything"
+  },
+  {
+    "id": "event-b1f0cb437b803824c1b5",
+    "title": "Mean Girls (2004)",
+    "date": "2026-12-20",
+    "startTime": "18:20",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mean-girls-2004"
+  },
+  {
     "id": "event-bb66ef1e2ca92c1fc29a",
     "title": "Money Vision Fest",
     "date": "2026-12-20",
@@ -2195,6 +2591,60 @@
     "endTime": "22:00",
     "venue": "Maassilo",
     "url": "https://maassilo.com/dance/agenda/winter-aan-de-maas-2/"
+  },
+  {
+    "id": "event-f5acd660cd296df942e7",
+    "title": "Paddington 2 (2017) - NL gesproken",
+    "date": "2026-12-21",
+    "startTime": "15:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/paddington-2-2017-nl-gesproken"
+  },
+  {
+    "id": "event-5dba2c6efe16b45bdad3",
+    "title": "The Debut",
+    "date": "2026-12-21",
+    "startTime": "15:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
+    "id": "event-3784e3ca22a40f766a87",
+    "title": "Mouse",
+    "date": "2026-12-21",
+    "startTime": "17:45",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mouse"
+  },
+  {
+    "id": "event-c7ce15f262a5715acb35",
+    "title": "The Debut",
+    "date": "2026-12-21",
+    "startTime": "18:45",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
+    "id": "event-adbbe45fea4df4ef92b4",
+    "title": "Dune: Part Three",
+    "date": "2026-12-21",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
+  },
+  {
+    "id": "event-8ddd44d94c8c974efbaf",
+    "title": "Sneak Preview",
+    "date": "2026-12-21",
+    "startTime": "21:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/sneak-preview"
   },
   {
     "id": "event-22ddedf651035943521e",
@@ -2217,6 +2667,60 @@
     "url": "https://dok.op-shop.nl/7226/peutervoorlezen-1/22-12-2026"
   },
   {
+    "id": "event-46f37f4829e92ee9a6d0",
+    "title": "Paddington 2 (2017) - NL gesproken",
+    "date": "2026-12-22",
+    "startTime": "15:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/paddington-2-2017-nl-gesproken"
+  },
+  {
+    "id": "event-24c53cd4e0ef7755a315",
+    "title": "Dune: Part Three",
+    "date": "2026-12-22",
+    "startTime": "15:20",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
+  },
+  {
+    "id": "event-fe1254b8edfbdd698699",
+    "title": "The Holdovers (2023)",
+    "date": "2026-12-22",
+    "startTime": "17:15",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-holdovers-2023"
+  },
+  {
+    "id": "event-73b1820cb714ff3304a3",
+    "title": "Dune: Part Three",
+    "date": "2026-12-22",
+    "startTime": "18:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
+  },
+  {
+    "id": "event-ec7363e472231f66f955",
+    "title": "The Debut",
+    "date": "2026-12-22",
+    "startTime": "20:10",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
+    "id": "event-0421b401f607ae1ba308",
+    "title": "Mouse",
+    "date": "2026-12-22",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mouse"
+  },
+  {
     "id": "event-fb3f98ef2bcc2ed602eb",
     "title": "Frozen Foreest",
     "date": "2026-12-22",
@@ -2237,6 +2741,51 @@
     "url": "https://dok.op-shop.nl/7904/winterse-kinderfilms/23-12-2026"
   },
   {
+    "id": "event-5c583f1639369cd202e6",
+    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+    "date": "2026-12-23",
+    "startTime": "15:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dikkie-dik-3-dikkie-dik-krijgt-bezoek"
+  },
+  {
+    "id": "event-31c947c452e203c390eb",
+    "title": "Fjord",
+    "date": "2026-12-23",
+    "startTime": "15:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/fjord"
+  },
+  {
+    "id": "event-79f68e199654185cd7e6",
+    "title": "Bridget Jones's Diary (2001)",
+    "date": "2026-12-23",
+    "startTime": "16:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/bridget-joness-diary-2001"
+  },
+  {
+    "id": "event-6483ddc32120850be5aa",
+    "title": "The Debut",
+    "date": "2026-12-23",
+    "startTime": "18:40",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
+    "id": "event-47fb2bb85020402da975",
+    "title": "Mouse",
+    "date": "2026-12-23",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mouse"
+  },
+  {
     "id": "event-37bf1675e61142dd04ab",
     "title": "TWO MOUNTAINS WEIGHING DOWN MY CHEST",
     "date": "2026-12-23",
@@ -2244,6 +2793,24 @@
     "endTime": "22:30",
     "venue": "Worm",
     "url": "https://worm.org/production/two-mountains-weighing-down-my-chest/"
+  },
+  {
+    "id": "event-60b25a9fbd6a402bc6ac",
+    "title": "Edward Scissorhands (1990)",
+    "date": "2026-12-23",
+    "startTime": "21:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/edward-scissorhands-1990"
+  },
+  {
+    "id": "event-8959903a0f9b835dc5f2",
+    "title": "Dune: Part Three",
+    "date": "2026-12-23",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
   },
   {
     "id": "event-0d21c01e685913b052e9",
@@ -2266,6 +2833,177 @@
     "url": "https://dok.op-shop.nl/7256/peutervoorlezen-1/24-12-2026"
   },
   {
+    "id": "event-b3db9f14538112c72811",
+    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+    "date": "2026-12-24",
+    "startTime": "15:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dikkie-dik-3-dikkie-dik-krijgt-bezoek"
+  },
+  {
+    "id": "event-2bfda1f3d30a6f98cecf",
+    "title": "Mouse",
+    "date": "2026-12-24",
+    "startTime": "15:15",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mouse"
+  },
+  {
+    "id": "event-7b4b3664fbc9b798b536",
+    "title": "The Holdovers (2023)",
+    "date": "2026-12-24",
+    "startTime": "16:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-holdovers-2023"
+  },
+  {
+    "id": "event-83af46067bcb0248c77e",
+    "title": "Home Alone (1990)",
+    "date": "2026-12-24",
+    "startTime": "17:45",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/home-alone-1990"
+  },
+  {
+    "id": "event-087a10a377483bbc006b",
+    "title": "The Debut",
+    "date": "2026-12-24",
+    "startTime": "19:15",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
+    "id": "event-6496699d4da833d73340",
+    "title": "Dune: Part Three",
+    "date": "2026-12-24",
+    "startTime": "20:15",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
+  },
+  {
+    "id": "event-5cef3226db240c854122",
+    "title": "Paardcafé: Mic Drop Christmas edition!",
+    "date": "2026-12-24",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-mic-drop-christmas-edition/"
+  },
+  {
+    "id": "event-9506dbedfac019aa4983",
+    "title": "Club Kid",
+    "date": "2026-12-24",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/club-kid"
+  },
+  {
+    "id": "event-c33dcdd751f03f96eae0",
+    "title": "Paardcafé: A very Prosciutto Christmas Party!",
+    "date": "2026-12-24",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-a-very-prosciutto-christmas-party/"
+  },
+  {
+    "id": "event-6937c1717108407ca682",
+    "title": "Paardcafé: Single Bells met Mispoes",
+    "date": "2026-12-25",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-single-bells-met-mispoes/"
+  },
+  {
+    "id": "event-6fc7d319f568f1f2067e",
+    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+    "date": "2026-12-26",
+    "startTime": "12:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dikkie-dik-3-dikkie-dik-krijgt-bezoek"
+  },
+  {
+    "id": "event-b0848c4a9320aa6507ff",
+    "title": "Home Alone (1990)",
+    "date": "2026-12-26",
+    "startTime": "13:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/home-alone-1990"
+  },
+  {
+    "id": "event-3fe0ef4cc268affc2f63",
+    "title": "Club Kid",
+    "date": "2026-12-26",
+    "startTime": "14:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/club-kid"
+  },
+  {
+    "id": "event-6399c1fa1ca2f25046f1",
+    "title": "The Holdovers (2023)",
+    "date": "2026-12-26",
+    "startTime": "15:15",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-holdovers-2023"
+  },
+  {
+    "id": "event-34e05e5cce6d7bb917bf",
+    "title": "Mouse",
+    "date": "2026-12-26",
+    "startTime": "16:40",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mouse"
+  },
+  {
+    "id": "event-c60fbc33e7e96ce62382",
+    "title": "Dune: Part Three",
+    "date": "2026-12-26",
+    "startTime": "18:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
+  },
+  {
+    "id": "event-c1f1cf752240f56598a1",
+    "title": "The Debut",
+    "date": "2026-12-26",
+    "startTime": "19:10",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
+    "id": "event-1204b53423715fd8acbc",
+    "title": "Club Kid",
+    "date": "2026-12-26",
+    "startTime": "21:10",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/club-kid"
+  },
+  {
+    "id": "event-f7bf6fef5b2ca53ea418",
+    "title": "Edward Scissorhands (1990)",
+    "date": "2026-12-26",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/edward-scissorhands-1990"
+  },
+  {
     "id": "event-6e63b31df852c37c007c",
     "title": "Tropical Valley",
     "date": "2026-12-26",
@@ -2273,6 +3011,15 @@
     "endTime": "04:00",
     "venue": "Maassilo",
     "url": "https://maassilo.com/dance/agenda/tropical-valley/"
+  },
+  {
+    "id": "event-5f1df9f6994ecce0cd3c",
+    "title": "Paardcafé: Fabelachtige kerstfeest",
+    "date": "2026-12-26",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-fabel-indie-kerst/"
   },
   {
     "id": "event-4fbbb2c1b9f17d63bc33",
@@ -2284,6 +3031,33 @@
     "url": "https://ra.co/events/2402466"
   },
   {
+    "id": "event-08888389453fedb6237f",
+    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+    "date": "2026-12-27",
+    "startTime": "12:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dikkie-dik-3-dikkie-dik-krijgt-bezoek"
+  },
+  {
+    "id": "event-1251a91ab492fb3eab95",
+    "title": "Paddington 2 (2017) - NL gesproken",
+    "date": "2026-12-27",
+    "startTime": "13:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/paddington-2-2017-nl-gesproken"
+  },
+  {
+    "id": "event-db59f3c14495e700206b",
+    "title": "The Debut",
+    "date": "2026-12-27",
+    "startTime": "14:10",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
     "id": "event-40137555ecc75d7bfd4c",
     "title": "U92",
     "date": "2026-12-27",
@@ -2291,6 +3065,51 @@
     "endTime": "23:00",
     "venue": "Maassilo",
     "url": "https://maassilo.com/dance/agenda/u92/"
+  },
+  {
+    "id": "event-85ec3e295ef27d53ae82",
+    "title": "Bridget Jones's Diary (2001)",
+    "date": "2026-12-27",
+    "startTime": "16:15",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/bridget-joness-diary-2001"
+  },
+  {
+    "id": "event-9be2e587dd446a132419",
+    "title": "You Can See Everything",
+    "date": "2026-12-27",
+    "startTime": "16:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/you-can-see-everything"
+  },
+  {
+    "id": "event-ed02c44ea95f75bab9d9",
+    "title": "Turist (2014)",
+    "date": "2026-12-27",
+    "startTime": "18:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/turist-2014"
+  },
+  {
+    "id": "event-c96822a3eca3a612f192",
+    "title": "INDOROCK & MORE 2026 met MARLON PICHEL",
+    "date": "2026-12-27",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/indorock-more-2026-met-marlon-pichel/"
+  },
+  {
+    "id": "event-d368bd8282943fe4bb8a",
+    "title": "THE JAMES BROWN EXPERIENCE",
+    "date": "2026-12-27",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/james-brown-experience/"
   },
   {
     "id": "event-936c63fb31b7dd9f97fd",
@@ -2302,6 +3121,105 @@
     "url": "https://cultuurlab.nl/"
   },
   {
+    "id": "event-83a8280e12c329b4a9ec",
+    "title": "Dune: Part Three",
+    "date": "2026-12-27",
+    "startTime": "20:15",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
+  },
+  {
+    "id": "event-4b523edf2e67e3a53693",
+    "title": "Mouse",
+    "date": "2026-12-27",
+    "startTime": "21:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mouse"
+  },
+  {
+    "id": "event-d4f6a47bfd36af6c1d26",
+    "title": "Mouse",
+    "date": "2026-12-28",
+    "startTime": "12:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mouse"
+  },
+  {
+    "id": "event-78ff49246a7f8c298fde",
+    "title": "The Debut",
+    "date": "2026-12-28",
+    "startTime": "12:45",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
+    "id": "event-0d356b096c762f95e237",
+    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+    "date": "2026-12-28",
+    "startTime": "15:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dikkie-dik-3-dikkie-dik-krijgt-bezoek"
+  },
+  {
+    "id": "event-d1cc4aaca3f21bc34a81",
+    "title": "Home Alone (1990)",
+    "date": "2026-12-28",
+    "startTime": "16:40",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/home-alone-1990"
+  },
+  {
+    "id": "event-7eb47c0ffc8642b65d02",
+    "title": "The Debut",
+    "date": "2026-12-28",
+    "startTime": "18:20",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
+    "id": "event-9ce90f3ebf0908bfce08",
+    "title": "Mean Girls (2004)",
+    "date": "2026-12-28",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mean-girls-2004"
+  },
+  {
+    "id": "event-e6568678b534a68238e7",
+    "title": "40UP",
+    "date": "2026-12-28",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/40up-48/"
+  },
+  {
+    "id": "event-aab9f1e7ad103b874555",
+    "title": "Dune: Part Three",
+    "date": "2026-12-28",
+    "startTime": "20:40",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
+  },
+  {
+    "id": "event-6519838de1c531149100",
+    "title": "Sneak Preview",
+    "date": "2026-12-28",
+    "startTime": "21:10",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/sneak-preview"
+  },
+  {
     "id": "event-8a1d959142a60169c345",
     "title": "Peutervoorlezen+",
     "date": "2026-12-29",
@@ -2311,6 +3229,33 @@
     "url": "https://dok.op-shop.nl/7227/peutervoorlezen-1/29-12-2026"
   },
   {
+    "id": "event-5e695cfbd25ce815dc4b",
+    "title": "Dune: Part Three",
+    "date": "2026-12-29",
+    "startTime": "12:45",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
+  },
+  {
+    "id": "event-0b4314efd9cf905b16c5",
+    "title": "Club Kid",
+    "date": "2026-12-29",
+    "startTime": "16:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/club-kid"
+  },
+  {
+    "id": "event-351c2b9aab76d67d382a",
+    "title": "Mouse",
+    "date": "2026-12-29",
+    "startTime": "18:35",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mouse"
+  },
+  {
     "id": "event-9dc70ae1cb8acd0f6097",
     "title": "Pubquiz",
     "date": "2026-12-29",
@@ -2318,6 +3263,96 @@
     "endTime": null,
     "venue": "Cultuurlab",
     "url": "https://www.ticketkantoor.nl/shop/yJEHhRLYuz"
+  },
+  {
+    "id": "event-9c2c661042c7fd062655",
+    "title": "The Debut",
+    "date": "2026-12-29",
+    "startTime": "20:40",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
+    "id": "event-22bd47c9af040d447bbf",
+    "title": "Fargo (1996)",
+    "date": "2026-12-29",
+    "startTime": "21:15",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/fargo-1996"
+  },
+  {
+    "id": "event-374253f8df62cabb4c7c",
+    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+    "date": "2026-12-30",
+    "startTime": "12:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dikkie-dik-3-dikkie-dik-krijgt-bezoek"
+  },
+  {
+    "id": "event-9dfd09dfb30037a14aaa",
+    "title": "The Debut",
+    "date": "2026-12-30",
+    "startTime": "13:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
+    "id": "event-233f69b9b1db0ddfa3c8",
+    "title": "Club Kid",
+    "date": "2026-12-30",
+    "startTime": "14:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/club-kid"
+  },
+  {
+    "id": "event-bf63f1a6f47a3b5b2582",
+    "title": "The Debut",
+    "date": "2026-12-30",
+    "startTime": "16:50",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/the-debut"
+  },
+  {
+    "id": "event-066bd6849697ed4c0adb",
+    "title": "Mouse",
+    "date": "2026-12-30",
+    "startTime": "18:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mouse"
+  },
+  {
+    "id": "event-1bf43982189e7917a297",
+    "title": "Edward Scissorhands (1990)",
+    "date": "2026-12-30",
+    "startTime": "19:15",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/edward-scissorhands-1990"
+  },
+  {
+    "id": "event-8ce6d85017cc35bed98f",
+    "title": "La Bola Negra - EN subs",
+    "date": "2026-12-30",
+    "startTime": "21:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/la-bola-negra-en-subs"
+  },
+  {
+    "id": "event-8783105fb662cb149661",
+    "title": "Dune: Part Three",
+    "date": "2026-12-30",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/dune-part-three"
   },
   {
     "id": "event-9fa9bba7e6e0ed9f25cf",
@@ -2372,6 +3407,15 @@
     "endTime": "06:00",
     "venue": "Now&Wow",
     "url": "https://maassilo.com/dance/agenda/moon-x-buiten-gewoon-nye/"
+  },
+  {
+    "id": "event-71598c10eb5bc40cfc78",
+    "title": "NYE REFLECTIONS",
+    "date": "2026-12-31",
+    "startTime": "22:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/nye-reflections/"
   },
   {
     "id": "event-ffe06e06560a6c0f406c",
@@ -2432,6 +3476,24 @@
     "url": "https://dok.op-shop.nl/7906/winterse-kinderfilms/02-01-2027"
   },
   {
+    "id": "event-610ad34c94c1585e52c6",
+    "title": "Turist (2014)",
+    "date": "2027-01-02",
+    "startTime": "16:15",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/turist-2014"
+  },
+  {
+    "id": "event-83494390bae129bfefaf",
+    "title": "Fargo (1996)",
+    "date": "2027-01-02",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/fargo-1996"
+  },
+  {
     "id": "event-08e798421b7c6418b20c",
     "title": "brouwerij tour",
     "date": "2027-01-03",
@@ -2439,6 +3501,24 @@
     "endTime": "13:00",
     "venue": "Delfts Brouwhuis",
     "url": "https://delftsbrouwhuis.nl/events/#event-4950"
+  },
+  {
+    "id": "event-c44c66b15bb294d92b7a",
+    "title": "Mean Girls (2004)",
+    "date": "2027-01-03",
+    "startTime": "15:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/mean-girls-2004"
+  },
+  {
+    "id": "event-abe0d9399494b158f9ea",
+    "title": "You Can See Everything",
+    "date": "2027-01-03",
+    "startTime": "15:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/you-can-see-everything"
   },
   {
     "id": "event-96667101ad5fc91397a4",
@@ -2457,6 +3537,24 @@
     "endTime": "11:00",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7228/peutervoorlezen-1/05-01-2027"
+  },
+  {
+    "id": "event-c2e0f6707e518fe314b4",
+    "title": "La Bola Negra - EN subs",
+    "date": "2027-01-05",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/la-bola-negra-en-subs"
+  },
+  {
+    "id": "event-f482a1938d5d816c7ac7",
+    "title": "Fargo (1996)",
+    "date": "2027-01-06",
+    "startTime": "21:00",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/fargo-1996"
   },
   {
     "id": "event-f76856d81d8aa86076c2",
@@ -2504,6 +3602,15 @@
     "url": "https://dok.op-shop.nl/7272/silent-book-club/07-01-2027"
   },
   {
+    "id": "event-451cf54485a397aa7d29",
+    "title": "Paardcafé: Club Pony",
+    "date": "2027-01-07",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-club-pony-122/"
+  },
+  {
     "id": "event-0b7d9f46d8bf1fb4f60c",
     "title": "Informatiepunt Digitale Overheid (IDO)",
     "date": "2027-01-08",
@@ -2522,6 +3629,24 @@
     "url": "https://maassilo.com/dance/agenda/husnu-arkan/"
   },
   {
+    "id": "event-a373af18156438c843d6",
+    "title": "Paardcafé: Me Buurmeisje",
+    "date": "2027-01-08",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-me-buurmeisje-24/"
+  },
+  {
+    "id": "event-f0cb2019212e3d6c1d49",
+    "title": "OFFprojects open class",
+    "date": "2027-01-09",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-01-09-1030/"
+  },
+  {
     "id": "event-644385f8b3f346e628d1",
     "title": "Het Blauwe Podium in OPEN",
     "date": "2027-01-09",
@@ -2531,6 +3656,15 @@
     "url": "https://dok.op-shop.nl/7420/het-blauwe-podium-in-open/09-01-2027"
   },
   {
+    "id": "event-407a51ab4db0fe07fe9c",
+    "title": "THE BIRD EXPERIENCE",
+    "date": "2027-01-09",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/the-bird-experience/"
+  },
+  {
     "id": "event-ce29dd95712bc49e7a94",
     "title": "Dovetail & Lukraak",
     "date": "2027-01-09",
@@ -2538,6 +3672,42 @@
     "endTime": "23:30",
     "venue": "Worm",
     "url": "https://worm.org/production/dovetail-lukraak/"
+  },
+  {
+    "id": "event-6b5e832766c96a85fb86",
+    "title": "Paardcafé: Old Man’s Riot & Bayline",
+    "date": "2027-01-09",
+    "startTime": "21:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-old-mans-riot-bayline/"
+  },
+  {
+    "id": "event-f0a46fe54e1fd95a0163",
+    "title": "Paardcafé: TEACH",
+    "date": "2027-01-09",
+    "startTime": "23:59",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-teach-17/"
+  },
+  {
+    "id": "event-7e0986ac8f2c4e8ff7d9",
+    "title": "ROCKODONTS",
+    "date": "2027-01-10",
+    "startTime": "13:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/rockodonts-10-1/"
+  },
+  {
+    "id": "event-c45f4ee21b06d737e1e7",
+    "title": "La Bola Negra",
+    "date": "2027-01-10",
+    "startTime": "14:30",
+    "endTime": null,
+    "venue": "Flora Filmtheater & Café Restaurant",
+    "url": "https://florafilmtheater.nl/film/la-bola-negra"
   },
   {
     "id": "event-4d31fce1804a587f3eb0",
@@ -2621,6 +3791,24 @@
     "url": "https://dok.op-shop.nl/7609/spreekuur-jongeren-informatie-punt-jip/14-01-2027"
   },
   {
+    "id": "event-ba46a32932ac20337f28",
+    "title": "Musical Utopias #9 Excess",
+    "date": "2027-01-14",
+    "startTime": "19:30",
+    "endTime": "22:40",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/musical-utopias-9-excess/2027-01-14-1930/"
+  },
+  {
+    "id": "event-20a60dbbe00a4b1239ab",
+    "title": "Paardcafé: Club Pony",
+    "date": "2027-01-14",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-club-pony-124/"
+  },
+  {
     "id": "event-01d03049cb22fd29f600",
     "title": "Informatiepunt Digitale Overheid (IDO)",
     "date": "2027-01-15",
@@ -2639,6 +3827,42 @@
     "url": "https://dok.op-shop.nl/7633/de-tafel-van-delft/15-01-2027"
   },
   {
+    "id": "event-2524e6ac0df0969b567e",
+    "title": "Future Dance of Nostalgia",
+    "date": "2027-01-15",
+    "startTime": "19:30",
+    "endTime": "19:45",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/future-dance-of-nostalgia/2027-01-15-1930/"
+  },
+  {
+    "id": "event-ffdf58f8dc391aa0aadb",
+    "title": "Asset, Liability & Equity",
+    "date": "2027-01-15",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/asset-liability-equity/2027-01-15-2015/"
+  },
+  {
+    "id": "event-09467679acc71cdd9216",
+    "title": "Paardcafé: Fabel",
+    "date": "2027-01-15",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-fabel-35/"
+  },
+  {
+    "id": "event-7b65331d1e38577233cb",
+    "title": "OFFprojects open class",
+    "date": "2027-01-16",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-01-16-1030/"
+  },
+  {
     "id": "event-007cce83dc3763d6fded",
     "title": "Whisky Festival Delft",
     "date": "2027-01-16",
@@ -2646,6 +3870,123 @@
     "endTime": null,
     "venue": "HAL015",
     "url": "https://hal015.nl/product/whisky-festival-delft/"
+  },
+  {
+    "id": "event-ef06814e6cf310385283",
+    "title": "Grow Some",
+    "date": "2027-01-16",
+    "startTime": "18:00",
+    "endTime": "18:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/grow-some/2027-01-16-1800/"
+  },
+  {
+    "id": "event-5c845298689e95675827",
+    "title": "Grow Some",
+    "date": "2027-01-16",
+    "startTime": "18:30",
+    "endTime": "18:45",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/grow-some/2027-01-16-1830/"
+  },
+  {
+    "id": "event-f9dfc7151b5d155d3f39",
+    "title": "Grow Some",
+    "date": "2027-01-16",
+    "startTime": "19:00",
+    "endTime": "19:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/grow-some/2027-01-16-1900/"
+  },
+  {
+    "id": "event-cb714c1b71533cd80447",
+    "title": "Grow Some",
+    "date": "2027-01-16",
+    "startTime": "19:30",
+    "endTime": "19:45",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/grow-some/2027-01-16-1930/"
+  },
+  {
+    "id": "event-f1cec9a28b2e777b44fa",
+    "title": "Grow Some",
+    "date": "2027-01-16",
+    "startTime": "20:00",
+    "endTime": "20:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/grow-some/2027-01-16-2000/"
+  },
+  {
+    "id": "event-04872d3c977f72626b95",
+    "title": "Paardcafé: The Hague Creators Club Night",
+    "date": "2027-01-16",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-the-hague-creators-at-paard-cafe/"
+  },
+  {
+    "id": "event-6bacb219cfedb1039f5a",
+    "title": "Asset, Liability & Equity",
+    "date": "2027-01-16",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/asset-liability-equity/2027-01-16-2015/"
+  },
+  {
+    "id": "event-756f42136e84a63683e5",
+    "title": "Charlie Chaplin x Residentie Orkest",
+    "date": "2027-01-16",
+    "startTime": "20:15",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/charliechaplinxro/"
+  },
+  {
+    "id": "event-3ad9f8cc7d0a5f85b159",
+    "title": "Grow Some",
+    "date": "2027-01-16",
+    "startTime": "20:30",
+    "endTime": "20:45",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/grow-some/2027-01-16-2030/"
+  },
+  {
+    "id": "event-da365f4cd7262fcee8bb",
+    "title": "Grow Some",
+    "date": "2027-01-16",
+    "startTime": "21:00",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/grow-some/2027-01-16-2100/"
+  },
+  {
+    "id": "event-88c1e2312a3350e67ec5",
+    "title": "Grow Some",
+    "date": "2027-01-16",
+    "startTime": "21:30",
+    "endTime": "21:45",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/grow-some/2027-01-16-2130/"
+  },
+  {
+    "id": "event-4dc43a5d01cc8a836435",
+    "title": "FIESTA MACUMBA",
+    "date": "2027-01-16",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/fiesta-macumba-16-1-2/"
+  },
+  {
+    "id": "event-b59e7f1ebb726eeb2c86",
+    "title": "Paardcafé: Mies Luid",
+    "date": "2027-01-16",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-mies-luid-28/"
   },
   {
     "id": "event-43af5e085ca10456ce77",
@@ -2702,6 +4043,15 @@
     "url": "https://dok.op-shop.nl/7931/voorstelling-gewoon-zoals-je-bent/20-01-2027"
   },
   {
+    "id": "event-f24beb680d1a74ad3de0",
+    "title": "GIRLS OF THE INTERNET",
+    "date": "2027-01-20",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/girls-of-the-internet/"
+  },
+  {
     "id": "event-2d75b579d0cfd0fc7879",
     "title": "Nationale Voorleesdagen: Peuter voorlezen",
     "date": "2027-01-21",
@@ -2747,6 +4097,15 @@
     "url": "https://dok.op-shop.nl/7610/spreekuur-jongeren-informatie-punt-jip/21-01-2027"
   },
   {
+    "id": "event-b30844e6f6915b62b045",
+    "title": "Asset, Liability & Equity",
+    "date": "2027-01-21",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/asset-liability-equity/2027-01-21-2015/"
+  },
+  {
     "id": "event-a34626b31e98c31b78a5",
     "title": "Felix van den Berg + Jeroen Leenders + Tim Kroezen + Janneke de Bijl",
     "date": "2027-01-21",
@@ -2763,6 +4122,15 @@
     "endTime": null,
     "venue": "HAL015",
     "url": "https://hal015.nl/product/wouter-monden-met-blokjes/"
+  },
+  {
+    "id": "event-5b2eae54aaa59850e037",
+    "title": "Paardcafé: Club Pony",
+    "date": "2027-01-21",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-club-pony-126/"
   },
   {
     "id": "event-68671f98573462e00f0e",
@@ -2783,6 +4151,51 @@
     "url": "https://dok.op-shop.nl/7911/bouwen-met-kapla/22-01-2027"
   },
   {
+    "id": "event-7a74f696447b9900cdaf",
+    "title": "THE DIRTY DADDIES",
+    "date": "2027-01-22",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/the-dirty-daddies-22-01/"
+  },
+  {
+    "id": "event-4791e905497f5efd5bcc",
+    "title": "Asset, Liability & Equity",
+    "date": "2027-01-22",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/asset-liability-equity/2027-01-22-2015/"
+  },
+  {
+    "id": "event-7e85981c04cfab836d37",
+    "title": "BYWATER CALL",
+    "date": "2027-01-22",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/bywater-call-3/"
+  },
+  {
+    "id": "event-db74aadc82ce6b9df99b",
+    "title": "Paardcafé: Thyme Flies",
+    "date": "2027-01-22",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-thyme-flies-23/"
+  },
+  {
+    "id": "event-b0c2316a9d6f8883cde3",
+    "title": "OFFprojects open class",
+    "date": "2027-01-23",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-01-23-1030/"
+  },
+  {
     "id": "event-7ad75667b181ff7cefdb",
     "title": "Digitale Huiskamer",
     "date": "2027-01-23",
@@ -2801,6 +4214,33 @@
     "url": "https://dok.op-shop.nl/7928/schrijversbezoek-loes-riphagen/23-01-2027"
   },
   {
+    "id": "event-0b1bfe6b4d6d6908924e",
+    "title": "THE DIRTY DADDIES",
+    "date": "2027-01-23",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/the-dirty-daddies-8/"
+  },
+  {
+    "id": "event-986286cbe742b2e86ef3",
+    "title": "Asset, Liability & Equity",
+    "date": "2027-01-23",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/asset-liability-equity/2027-01-23-2015/"
+  },
+  {
+    "id": "event-8fa4799b5ee4013bd858",
+    "title": "THE HAGUE SONGBOOK EXCHANGE",
+    "date": "2027-01-24",
+    "startTime": "13:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/the-hague-songbook-exchange-5/"
+  },
+  {
     "id": "event-85a9f22bde390237ec34",
     "title": "Mark Lotterman speelt Hans Verhagen & Andre Manuel",
     "date": "2027-01-24",
@@ -2808,6 +4248,15 @@
     "endTime": "18:00",
     "venue": "Worm",
     "url": "https://worm.org/production/mark-lotterman-speelt-hans-verhagen-andre-manuel/"
+  },
+  {
+    "id": "event-87fdbc55e9c7646cd811",
+    "title": "CESAR: HET VERHAAL VAN EEN DRUMMER",
+    "date": "2027-01-24",
+    "startTime": "16:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/cesar-het-verhaal-van-een-drummer/"
   },
   {
     "id": "event-8b0bf5afb06c58efe5c3",
@@ -2927,6 +4376,24 @@
     "url": "https://dok.op-shop.nl/7611/spreekuur-jongeren-informatie-punt-jip/28-01-2027"
   },
   {
+    "id": "event-3cf90e6c31b9a871243c",
+    "title": "Fear Me",
+    "date": "2027-01-28",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/fear-me/2027-01-28-2015/"
+  },
+  {
+    "id": "event-7af938fa8d7ea1dd21fe",
+    "title": "Paardcafé: Club Pony",
+    "date": "2027-01-28",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-club-pony-128/"
+  },
+  {
     "id": "event-60be253494b37cde3d44",
     "title": "Informatiepunt Digitale Overheid (IDO)",
     "date": "2027-01-29",
@@ -2945,6 +4412,24 @@
     "url": "https://dok.op-shop.nl/7910/bouwen-met-kapla/29-01-2027"
   },
   {
+    "id": "event-e2f2bab83adb7c6176db",
+    "title": "HET GOEDE DOEL®",
+    "date": "2027-01-29",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/het-goede-doel/"
+  },
+  {
+    "id": "event-ae158a1e75fb043c99cb",
+    "title": "Fear Me",
+    "date": "2027-01-29",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/fear-me/2027-01-29-2015/"
+  },
+  {
     "id": "event-23c4a1061040ec82603d",
     "title": "Pubquiz",
     "date": "2027-01-29",
@@ -2954,6 +4439,24 @@
     "url": "https://www.ticketkantoor.nl/shop/wZlJPomlmD"
   },
   {
+    "id": "event-da619071d504ce7f7f91",
+    "title": "Paardcafé: Gettin 80s 90s Wit it!",
+    "date": "2027-01-29",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-gettin-80s-90s-wit-it-79/"
+  },
+  {
+    "id": "event-8acb139589edbb3369b5",
+    "title": "OFFprojects open class",
+    "date": "2027-01-30",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-01-30-1030/"
+  },
+  {
     "id": "event-8c7009aef7301c0ba661",
     "title": "De Meneertjes",
     "date": "2027-01-30",
@@ -2961,6 +4464,24 @@
     "endTime": null,
     "venue": "HAL015",
     "url": "https://hal015.nl/product/de-meneertjes/"
+  },
+  {
+    "id": "event-839f8ef409413fd7dada",
+    "title": "JOB DUTCHTUBER & BILLY THE KIT",
+    "date": "2027-01-31",
+    "startTime": "14:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/job-dutchtuber-billy-the-kit-2/"
+  },
+  {
+    "id": "event-9905e1bbbd3953aa2127",
+    "title": "JAN AKKERMAN 80",
+    "date": "2027-01-31",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/jan-akkerman-80/"
   },
   {
     "id": "event-b5f54cf1266085e20933",
@@ -3017,6 +4538,15 @@
     "url": "https://dok.op-shop.nl/7335/schrijfcafe/04-02-2027"
   },
   {
+    "id": "event-6ebfcaef042b945fae50",
+    "title": "Cadance Festival: Quilting a better place",
+    "date": "2027-02-04",
+    "startTime": "15:30",
+    "endTime": "16:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/quilting-a-better-place-tijdslots/04-02-2027/"
+  },
+  {
     "id": "event-9229f5e5dbadfb2d14f0",
     "title": "Silent Book Club",
     "date": "2027-02-04",
@@ -3024,6 +4554,15 @@
     "endTime": "21:30",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7273/silent-book-club/04-02-2027"
+  },
+  {
+    "id": "event-6785a67d2f5b415c16c6",
+    "title": "Cadance Festival: Project Rebirth",
+    "date": "2027-02-04",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/project-rebirth/2027-02-04-2015/"
   },
   {
     "id": "event-3ef80ddff23b9ee36709",
@@ -3035,6 +4574,24 @@
     "url": "https://hal015.nl/product/annick-boer-vol-erin/"
   },
   {
+    "id": "event-c795f05cd89acd87a11b",
+    "title": "HENGE",
+    "date": "2027-02-04",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/henge-3/"
+  },
+  {
+    "id": "event-81469341f7640f78a233",
+    "title": "Cadance Festival: Aichoucha",
+    "date": "2027-02-04",
+    "startTime": "21:30",
+    "endTime": "22:50",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/aichoucha/2027-02-04-2130/"
+  },
+  {
     "id": "event-30b55c0192a3a6a4622a",
     "title": "Informatiepunt Digitale Overheid (IDO)",
     "date": "2027-02-05",
@@ -3044,6 +4601,51 @@
     "url": "https://dok.op-shop.nl/6822/informatiepunt-digitale-overheid-ido/05-02-2027"
   },
   {
+    "id": "event-2529bbd02e2769c43d0d",
+    "title": "Cadance Festival: Quilting a better place",
+    "date": "2027-02-05",
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/quilting-a-better-place-tijdslots/05-02-2027/"
+  },
+  {
+    "id": "event-d88564c813420707074d",
+    "title": "Cadance Festival: Holy Fools",
+    "date": "2027-02-05",
+    "startTime": "19:00",
+    "endTime": "19:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/holy-fools/2027-02-05-1900/"
+  },
+  {
+    "id": "event-60e81fb18117cbf8a803",
+    "title": "Cadance Festival: Project Rebirth",
+    "date": "2027-02-05",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/project-rebirth/2027-02-05-2015/"
+  },
+  {
+    "id": "event-0c949ba3f32c10755bf8",
+    "title": "Cadance Festival: Currents of Sound",
+    "date": "2027-02-05",
+    "startTime": "21:30",
+    "endTime": "22:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/currents-of-sound-1/2027-02-05-2130/"
+  },
+  {
+    "id": "event-d5f2aaa1fc541216fded",
+    "title": "Cadance Festival: Currents of Sound: Raphael Rogiński",
+    "date": "2027-02-05",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/currents-of-sound-raphael-roginski/05-02-2027-2130/"
+  },
+  {
     "id": "event-a08fa3781d7e2be2e1a4",
     "title": "Het Blauwe Podium in OPEN",
     "date": "2027-02-06",
@@ -3051,6 +4653,33 @@
     "endTime": "15:30",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7421/het-blauwe-podium-in-open/06-02-2027"
+  },
+  {
+    "id": "event-55308616b3761653b40f",
+    "title": "Cadance Festival: Quilting a better place",
+    "date": "2027-02-06",
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/quilting-a-better-place-tijdslots/06-02-2027/"
+  },
+  {
+    "id": "event-eecca62503ff3ca7406b",
+    "title": "THEE MARLOES",
+    "date": "2027-02-06",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/thee-marloes/"
+  },
+  {
+    "id": "event-f2c455449b63162dde30",
+    "title": "Cadance Festival: A BODY OF RUMOURS",
+    "date": "2027-02-06",
+    "startTime": "20:15",
+    "endTime": "20:45",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/a-body-of-rumours/2027-02-06-2015/"
   },
   {
     "id": "event-ed89c1aad7afb174ca31",
@@ -3069,6 +4698,24 @@
     "endTime": "23:30",
     "venue": "Worm",
     "url": "https://worm.org/production/circuit-worm-x-amarte-x-de-fabriek/"
+  },
+  {
+    "id": "event-cfc5de28b85bc00a14d8",
+    "title": "Cadance Festival: Currents of Sound",
+    "date": "2027-02-06",
+    "startTime": "21:00",
+    "endTime": "22:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/currents-of-sound-1/2027-02-06-2100/"
+  },
+  {
+    "id": "event-d07c798b4c7f8d32fa0d",
+    "title": "Cadance Festival: Currents of Sound: Suzan Peeters",
+    "date": "2027-02-06",
+    "startTime": "21:00",
+    "endTime": null,
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/currents-of-sound-suzan-peeters/06-02-2027-2100/"
   },
   {
     "id": "event-18f5888bf7a209af335c",
@@ -3125,6 +4772,24 @@
     "url": "https://dok.op-shop.nl/7717/taalcafe/09-02-2027"
   },
   {
+    "id": "event-da6283748b5e98d421af",
+    "title": "JOSHUA RADIN",
+    "date": "2027-02-10",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/joshua-radin/"
+  },
+  {
+    "id": "event-0de1796957ba2f2ed368",
+    "title": "NEW COOL COLLECTIVE",
+    "date": "2027-02-10",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/new-cool-collective-13/"
+  },
+  {
     "id": "event-d8dadddec4c41bfd70f2",
     "title": "Gabbro in Gabbro film & concert",
     "date": "2027-02-10",
@@ -3150,6 +4815,33 @@
     "endTime": "17:00",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7613/spreekuur-jongeren-informatie-punt-jip/11-02-2027"
+  },
+  {
+    "id": "event-1c5ee31de72653d761af",
+    "title": "Cadance Festival: Quilting a better place",
+    "date": "2027-02-11",
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/quilting-a-better-place-tijdslots/11-02-2027/"
+  },
+  {
+    "id": "event-5a38b4faa26f7b277b57",
+    "title": "Cadance Festival: Attempts Left + Leo Spreksel award",
+    "date": "2027-02-11",
+    "startTime": "19:00",
+    "endTime": "19:45",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/attempts-left-plus-leo-spreksel-award/2027-02-11-1900/"
+  },
+  {
+    "id": "event-75deb790c6a891459c3f",
+    "title": "Cadance Festival: Unwritten",
+    "date": "2027-02-11",
+    "startTime": "20:15",
+    "endTime": "20:40",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/unwritten/2027-02-11-2015/"
   },
   {
     "id": "event-379b8d6cd71aa9078a53",
@@ -3179,6 +4871,24 @@
     "url": "https://dok.op-shop.nl/6823/informatiepunt-digitale-overheid-ido/12-02-2027"
   },
   {
+    "id": "event-289476a751a81c36a6a8",
+    "title": "Cadance Festival: Quilting a better place",
+    "date": "2027-02-12",
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/quilting-a-better-place-tijdslots/12-02-2027/"
+  },
+  {
+    "id": "event-10d5a90f60253297c385",
+    "title": "Cadance Festival: Offerings",
+    "date": "2027-02-12",
+    "startTime": "19:00",
+    "endTime": "22:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offerings/2027-02-12-1900/"
+  },
+  {
     "id": "event-9b6b97e9edbcb9d79752",
     "title": "De VAK Jazz Jam",
     "date": "2027-02-12",
@@ -3188,6 +4898,15 @@
     "url": "https://dok.op-shop.nl/7651/de-vak-jazz-jam/12-02-2027"
   },
   {
+    "id": "event-7b2a5b8775ce22a83f82",
+    "title": "Cadance Festival: Unwritten",
+    "date": "2027-02-12",
+    "startTime": "20:15",
+    "endTime": "20:40",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/unwritten/2027-02-12-2015/"
+  },
+  {
     "id": "event-17cfe31d40656b437000",
     "title": "Sjoerd Jansen - \"Zonder Invloed\"",
     "date": "2027-02-12",
@@ -3195,6 +4914,51 @@
     "endTime": null,
     "venue": "Cultuurlab",
     "url": "https://cultuurlab.stager.co/shop/comedylab"
+  },
+  {
+    "id": "event-53eb0235cc7c30aa3394",
+    "title": "OFFprojects open class",
+    "date": "2027-02-13",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-02-13-1030/"
+  },
+  {
+    "id": "event-d3b1a39443dc592e75e6",
+    "title": "Cadance Festival: Quilting a better place",
+    "date": "2027-02-13",
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/quilting-a-better-place-tijdslots/13-02-2027/"
+  },
+  {
+    "id": "event-7029b169c08aa4335e79",
+    "title": "Cadance Festival: BothBodies",
+    "date": "2027-02-13",
+    "startTime": "19:00",
+    "endTime": "19:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/bothbodies/2027-02-13-1900/"
+  },
+  {
+    "id": "event-b7cb7bd28a28e565caa4",
+    "title": "Cadance Festival: Currents of Sound",
+    "date": "2027-02-13",
+    "startTime": "21:30",
+    "endTime": "22:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/currents-of-sound-1/2027-02-13-2130-1/"
+  },
+  {
+    "id": "event-4ee1777c5b086541db7c",
+    "title": "Cadance Festival: Currents of Sound: Shakuar",
+    "date": "2027-02-13",
+    "startTime": "21:30",
+    "endTime": "22:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/currents-of-sound-shakuar/13-02-2027-2130/"
   },
   {
     "id": "event-86c89aee223ae2df8081",
@@ -3242,6 +5006,15 @@
     "url": "https://dok.op-shop.nl/7718/taalcafe/16-02-2027"
   },
   {
+    "id": "event-704b5f880465e275c3d6",
+    "title": "GRIMNER, WAYLANDER & VANSIND",
+    "date": "2027-02-17",
+    "startTime": "19:45",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/grimner-waylander-vansind/"
+  },
+  {
     "id": "event-08bce3649065e8f8bf4e",
     "title": "Peutervoorlezen+",
     "date": "2027-02-18",
@@ -3260,6 +5033,15 @@
     "url": "https://dok.op-shop.nl/7614/spreekuur-jongeren-informatie-punt-jip/18-02-2027"
   },
   {
+    "id": "event-49b5161e6d5569d34c95",
+    "title": "Sessions",
+    "date": "2027-02-18",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/sessions/2027-02-18-2015/"
+  },
+  {
     "id": "event-eab29e1e4c868f053196",
     "title": "Informatiepunt Digitale Overheid (IDO)",
     "date": "2027-02-19",
@@ -3267,6 +5049,42 @@
     "endTime": "12:00",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/6824/informatiepunt-digitale-overheid-ido/19-02-2027"
+  },
+  {
+    "id": "event-b78ef85de952308ff26a",
+    "title": "80S VERANTWOORD",
+    "date": "2027-02-19",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/80s-verantwoord-19-2/"
+  },
+  {
+    "id": "event-480e388bbb82d68b80de",
+    "title": "ERWIN NYHOFF & THE PRODIGAL SONS",
+    "date": "2027-02-19",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/erwin-nyhoff-the-prodigal-sons/"
+  },
+  {
+    "id": "event-d9f9ad6a384ce11f3efb",
+    "title": "OFFprojects open class",
+    "date": "2027-02-20",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-02-20-1030/"
+  },
+  {
+    "id": "event-4e145f3ee01c7c1792d6",
+    "title": "Paardcafé: Magazines",
+    "date": "2027-02-20",
+    "startTime": "21:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paardcafe-magazines/"
   },
   {
     "id": "event-8ff85c7a2c9f7a39360a",
@@ -3287,6 +5105,33 @@
     "url": "https://dok.op-shop.nl/7235/peutervoorlezen-1/23-02-2027"
   },
   {
+    "id": "event-1390367fd20be425b72b",
+    "title": "MICK FLANNERY",
+    "date": "2027-02-23",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/mick-flannery/"
+  },
+  {
+    "id": "event-b92d2bccdfdba8cadc89",
+    "title": "MIDGE URE",
+    "date": "2027-02-23",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/midge-ure/"
+  },
+  {
+    "id": "event-171c8a832b942d5bffa1",
+    "title": "OH VOYAGE [verplaatst]",
+    "date": "2027-02-24",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/oh-voyage-3/"
+  },
+  {
     "id": "event-750174b2dd0ad914552f",
     "title": "Peutervoorlezen+",
     "date": "2027-02-25",
@@ -3305,6 +5150,24 @@
     "url": "https://cultuurlab.nl/"
   },
   {
+    "id": "event-8a8525e41f89f374afe1",
+    "title": "FATOUMATA DIAWARA",
+    "date": "2027-02-26",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/fatoumata-diawara-7/"
+  },
+  {
+    "id": "event-22fcdf3450547504dca0",
+    "title": "HOUSEQUAKE",
+    "date": "2027-02-26",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/housequake-8/"
+  },
+  {
     "id": "event-41dafd49fe684be636a1",
     "title": "Pubquiz",
     "date": "2027-02-26",
@@ -3314,6 +5177,15 @@
     "url": "https://www.ticketkantoor.nl/shop/ZiJAQWXEwz"
   },
   {
+    "id": "event-f44e80645640ca241d61",
+    "title": "OFFprojects open class",
+    "date": "2027-02-27",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-02-27-1030/"
+  },
+  {
     "id": "event-68f5e3d673beee795b96",
     "title": "CoderDojo in OPEN februari",
     "date": "2027-02-27",
@@ -3321,6 +5193,33 @@
     "endTime": "16:00",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7877/coderdojo-in-open-februari/27-02-2027"
+  },
+  {
+    "id": "event-36adeaad5a976f529b2a",
+    "title": "Concert in the Dark 2027",
+    "date": "2027-02-28",
+    "startTime": "19:15",
+    "endTime": "20:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/concert-in-the-dark-2027/2027-02-28-1915/"
+  },
+  {
+    "id": "event-e39bdff5498c5f387a97",
+    "title": "Confessions",
+    "date": "2027-02-28",
+    "startTime": "20:15",
+    "endTime": "21:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/confessions/2027-02-28-2015/"
+  },
+  {
+    "id": "event-675806c748234295c4df",
+    "title": "Music for Wilderness Lake (deel 2)",
+    "date": "2027-02-28",
+    "startTime": "21:30",
+    "endTime": null,
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/r-murray-schafer-music-for-wilderness-lake-deel-2/28-02-2027-2130/"
   },
   {
     "id": "event-6634adba4717ab608922",
@@ -3359,6 +5258,15 @@
     "url": "https://dok.op-shop.nl/7629/nationale-voorleeswedstrijd-de-regionale-finale/03-03-2027"
   },
   {
+    "id": "event-231cd0ab180862f78810",
+    "title": "WINONA RIDERS",
+    "date": "2027-03-03",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/winona-riders/"
+  },
+  {
     "id": "event-76834f2dea7553c18871",
     "title": "Peutervoorlezen+",
     "date": "2027-03-04",
@@ -3395,6 +5303,24 @@
     "url": "https://dok.op-shop.nl/7274/silent-book-club/04-03-2027"
   },
   {
+    "id": "event-aa37ea0b956fc0ba9961",
+    "title": "PAULA COLE",
+    "date": "2027-03-04",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/paula-cole/"
+  },
+  {
+    "id": "event-27707c1bff0b8ce6d851",
+    "title": "WENDE [laatste kaarten]",
+    "date": "2027-03-04",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/wende-04302027/"
+  },
+  {
     "id": "event-5ce85d9fb5ffab4b3d24",
     "title": "Informatiepunt Digitale Overheid (IDO)",
     "date": "2027-03-05",
@@ -3404,6 +5330,33 @@
     "url": "https://dok.op-shop.nl/7653/informatiepunt-digitale-overheid-ido/05-03-2027"
   },
   {
+    "id": "event-79094ad58a3b05826e49",
+    "title": "SLOMOSA",
+    "date": "2027-03-05",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/slomosa/"
+  },
+  {
+    "id": "event-6b3fbeff647dcade045c",
+    "title": "WENDE [Extra show]",
+    "date": "2027-03-05",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/wende-05302027/"
+  },
+  {
+    "id": "event-9fcafc775985a8e62a8f",
+    "title": "Please don’t make love to me, I’m exhausted",
+    "date": "2027-03-05",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/please-don-t-make-love-to-me-i-m-exhausted/2027-03-05-2015/"
+  },
+  {
     "id": "event-61b9c11faec1cf34bdb5",
     "title": "Met een Vloek en een Zucht | Burger Koekoek",
     "date": "2027-03-05",
@@ -3411,6 +5364,15 @@
     "endTime": null,
     "venue": "HAL015",
     "url": "https://hal015.nl/product/met-een-vloek-en-een-zucht-burger-koekoek/"
+  },
+  {
+    "id": "event-31486b0789097dd5a5a9",
+    "title": "OFFprojects open class",
+    "date": "2027-03-06",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-03-06-1030/"
   },
   {
     "id": "event-a35834174f57fb4ac553",
@@ -3429,6 +5391,51 @@
     "endTime": null,
     "venue": "HAL015",
     "url": "https://hal015.nl/product/plofkraak/"
+  },
+  {
+    "id": "event-04e9c84bd7285d06ed4c",
+    "title": "CHEF’SPECIAL",
+    "date": "2027-03-06",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/chefspecial-7/"
+  },
+  {
+    "id": "event-d1536fce81e2a7714073",
+    "title": "Default Den Haag",
+    "date": "2027-03-06",
+    "startTime": "20:15",
+    "endTime": "23:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/default-den-haag/2027-03-06-2015/"
+  },
+  {
+    "id": "event-55c388df3e72e158f101",
+    "title": "MAMA AFRICA",
+    "date": "2027-03-06",
+    "startTime": "23:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/mama-africa-37/"
+  },
+  {
+    "id": "event-59932fb4ca09379d306c",
+    "title": "Workshop: klein houtsnijden - Teresa Hunyadi (maart)",
+    "date": "2027-03-07",
+    "startTime": "12:45",
+    "endTime": "15:00",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/workshop-klein-houtsnijden-teresa-hunyadi-maart"
+  },
+  {
+    "id": "event-528ef906f0620798a2e7",
+    "title": "WIJN SPIJS PROEVERIJ | Portugal",
+    "date": "2027-03-07",
+    "startTime": "13:30",
+    "endTime": "17:30",
+    "venue": "De Kurk",
+    "url": "https://www.dekurk.nl/agenda/wijn-spijs-proeverij-portugal"
   },
   {
     "id": "event-79f9ad4bc51ed9e1a3de",
@@ -3485,6 +5492,15 @@
     "url": "https://dok.op-shop.nl/7720/taalcafe/09-03-2027"
   },
   {
+    "id": "event-452d34016f80ed59ed64",
+    "title": "GROTE KOMEET",
+    "date": "2027-03-10",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/grote-komeet/"
+  },
+  {
     "id": "event-097d24db21e8a5921c0e",
     "title": "Peutervoorlezen+",
     "date": "2027-03-11",
@@ -3512,6 +5528,15 @@
     "url": "https://cultuurlab.stager.co/shop/comedylab"
   },
   {
+    "id": "event-811470e7a767381672d3",
+    "title": "HALLO VENRAY",
+    "date": "2027-03-11",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/hallo-venray-7/"
+  },
+  {
     "id": "event-2ead036b0ffa72d83668",
     "title": "Informatiepunt Digitale Overheid (IDO)",
     "date": "2027-03-12",
@@ -3521,6 +5546,15 @@
     "url": "https://dok.op-shop.nl/7654/informatiepunt-digitale-overheid-ido/12-03-2027"
   },
   {
+    "id": "event-52417195f9512e9c7490",
+    "title": "Breaking Generations",
+    "date": "2027-03-12",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/breaking-generations/2027-03-12-2015/"
+  },
+  {
     "id": "event-93d64c927747a79be429",
     "title": "LUDIQUE! | Hartstocht",
     "date": "2027-03-12",
@@ -3528,6 +5562,69 @@
     "endTime": null,
     "venue": "HAL015",
     "url": "https://hal015.nl/product/ludique-hartstocht/"
+  },
+  {
+    "id": "event-fa51ccb658781fd91d2c",
+    "title": "SHREK RAVE",
+    "date": "2027-03-12",
+    "startTime": "21:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/shrek-rave-3/"
+  },
+  {
+    "id": "event-8c48c54e2fd8c8d67011",
+    "title": "OFFprojects open class",
+    "date": "2027-03-13",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-03-13-1030/"
+  },
+  {
+    "id": "event-52872e8e2c852fa77e8b",
+    "title": "MILES O’BRIEN",
+    "date": "2027-03-13",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/miles-obrien/"
+  },
+  {
+    "id": "event-5c3f2421463039d0dacf",
+    "title": "THE HAUNTED YOUTH",
+    "date": "2027-03-13",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/the-haunted-youth/"
+  },
+  {
+    "id": "event-893afe15f7f5e187d84b",
+    "title": "Breaking Generations",
+    "date": "2027-03-13",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/breaking-generations/2027-03-13-2015/"
+  },
+  {
+    "id": "event-f97199e9fa341ba1aeee",
+    "title": "WIJN SPIJS PROEVERIJ | Portugal",
+    "date": "2027-03-14",
+    "startTime": "13:30",
+    "endTime": "17:30",
+    "venue": "De Kurk",
+    "url": "https://www.dekurk.nl/agenda/wijn-spijs-proeverij-portugal"
+  },
+  {
+    "id": "event-c02e613fd767d1252a70",
+    "title": "IRIS HOND & BAND",
+    "date": "2027-03-14",
+    "startTime": "15:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/iris-hond-band/"
   },
   {
     "id": "event-dc32f89d9a689dd5d549",
@@ -3593,6 +5690,42 @@
     "url": "https://dok.op-shop.nl/7617/spreekuur-jongeren-informatie-punt-jip/18-03-2027"
   },
   {
+    "id": "event-2816454038d8a3db2edc",
+    "title": "Altitude Attitudes",
+    "date": "2027-03-18",
+    "startTime": "19:00",
+    "endTime": "20:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/altitude-attitudes/2027-03-18-1900/"
+  },
+  {
+    "id": "event-cc1fd153f38b6ee0bed4",
+    "title": "DULFER TOTAL RESPONSE!",
+    "date": "2027-03-18",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/dulfer-total-response-3/"
+  },
+  {
+    "id": "event-7d91efc369b6af9d1b58",
+    "title": "JET VAN DER STEEN",
+    "date": "2027-03-18",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/jet-van-der-steen-5/"
+  },
+  {
+    "id": "event-2ff49aa919f68d25e640",
+    "title": "Cirque Mania #23: Codarts Circus Arts",
+    "date": "2027-03-18",
+    "startTime": "20:15",
+    "endTime": "21:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/codarts-circus-arts/2027-03-18-2015-1/"
+  },
+  {
     "id": "event-78b3f2b7beb3abe021aa",
     "title": "Informatiepunt Digitale Overheid (IDO)",
     "date": "2027-03-19",
@@ -3609,6 +5742,78 @@
     "endTime": "17:30",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7634/de-tafel-van-delft/19-03-2027"
+  },
+  {
+    "id": "event-da4c303c8e4a915278ee",
+    "title": "RUBEN HILLEN",
+    "date": "2027-03-19",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/ruben-hillen/"
+  },
+  {
+    "id": "event-d3b1ef4abe1c64422afa",
+    "title": "Cirque Mania #23: Codarts Circus Arts",
+    "date": "2027-03-19",
+    "startTime": "20:15",
+    "endTime": "21:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/codarts-circus-arts/2027-03-19-2015-1/"
+  },
+  {
+    "id": "event-434ca386fc12b643b35e",
+    "title": "NEO(N)-CRUSADE",
+    "date": "2027-03-19",
+    "startTime": "21:45",
+    "endTime": "00:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/neo-n-crusade/2027-03-19-2145/"
+  },
+  {
+    "id": "event-471ec0083547d935cccd",
+    "title": "OFFprojects open class",
+    "date": "2027-03-20",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-03-20-1030/"
+  },
+  {
+    "id": "event-ef6346b09221930b058f",
+    "title": "Oblivious",
+    "date": "2027-03-20",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/oblivious/2027-03-20-2015/"
+  },
+  {
+    "id": "event-201aa62cdb073669d678",
+    "title": "NEO(N)-CRUSADE",
+    "date": "2027-03-20",
+    "startTime": "21:30",
+    "endTime": "23:45",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/neo-n-crusade/2027-03-20-2130/"
+  },
+  {
+    "id": "event-4da2b18350fa28c154e1",
+    "title": "Oblivious",
+    "date": "2027-03-21",
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/oblivious/2027-03-21-1500/"
+  },
+  {
+    "id": "event-c7176ea56813f06bf46a",
+    "title": "Panel talk: Queer Futurism",
+    "date": "2027-03-21",
+    "startTime": "16:15",
+    "endTime": "17:45",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/panel-talk-queer-futurism/2027-03-21-1615/"
   },
   {
     "id": "event-976ca62c42387aa9d790",
@@ -3656,6 +5861,24 @@
     "url": "https://dok.op-shop.nl/7722/taalcafe/23-03-2027"
   },
   {
+    "id": "event-d1a59a20d524d3d16306",
+    "title": "YVES BERENDSE",
+    "date": "2027-03-23",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/yves-berendse/"
+  },
+  {
+    "id": "event-091b5a09549470e343a6",
+    "title": "PERSONAL TRAINER",
+    "date": "2027-03-24",
+    "startTime": "00:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/personal-trainer-3/"
+  },
+  {
     "id": "event-cca71527bede973d8569",
     "title": "Peutervoorlezen+",
     "date": "2027-03-25",
@@ -3683,6 +5906,33 @@
     "url": "https://cultuurlab.nl/"
   },
   {
+    "id": "event-e2bcb82141a380b50576",
+    "title": "Children of Zeus",
+    "date": "2027-03-25",
+    "startTime": "19:00",
+    "endTime": "19:55",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/children-of-zeus/2027-03-25-1900/"
+  },
+  {
+    "id": "event-c45246bfbcd1dd9d575a",
+    "title": "RUDEBOY X BOSKAT",
+    "date": "2027-03-25",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/rudeboy-x-boskat/"
+  },
+  {
+    "id": "event-7114292ab992f15123ca",
+    "title": "Passion: A Resurrection Loop",
+    "date": "2027-03-25",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/passion-a-resurrection-loop/2027-03-25-2015/"
+  },
+  {
     "id": "event-d0ef319bcddb52512918",
     "title": "Informatiepunt Digitale Overheid (IDO)",
     "date": "2027-03-26",
@@ -3692,6 +5942,33 @@
     "url": "https://dok.op-shop.nl/7656/informatiepunt-digitale-overheid-ido/26-03-2027"
   },
   {
+    "id": "event-e7f080cd2656ca1b283d",
+    "title": "EDWIN EVERS BAND",
+    "date": "2027-03-26",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/edwin-evers-band-3/"
+  },
+  {
+    "id": "event-bbfea18d73fd71e0a1a1",
+    "title": "NO BARRIER",
+    "date": "2027-03-26",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/no-barrier-8/"
+  },
+  {
+    "id": "event-d2c0e15dd48f4f2f5a47",
+    "title": "Passion: A Resurrection Loop",
+    "date": "2027-03-26",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/passion-a-resurrection-loop/2027-03-26-2015/"
+  },
+  {
     "id": "event-82f1d89f615c3c746750",
     "title": "Pubquiz",
     "date": "2027-03-26",
@@ -3699,6 +5976,15 @@
     "endTime": null,
     "venue": "Cultuurlab",
     "url": "https://www.ticketkantoor.nl/shop/pzuqLJCZFD"
+  },
+  {
+    "id": "event-8f121735bbac10287f16",
+    "title": "OFFprojects open class",
+    "date": "2027-03-27",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-03-27-1030/"
   },
   {
     "id": "event-aa9fedbf097d19608166",
@@ -3719,6 +6005,33 @@
     "url": "https://dok.op-shop.nl/7878/coderdojo-in-open-maart/27-03-2027"
   },
   {
+    "id": "event-3ccfdfe10d865d2a5ce3",
+    "title": "EDWIN EVERS BAND",
+    "date": "2027-03-27",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/edwin-evers-band-3/"
+  },
+  {
+    "id": "event-a56700752ebf20a61d26",
+    "title": "Passion: A Resurrection Loop",
+    "date": "2027-03-27",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/passion-a-resurrection-loop/2027-03-27-2015/"
+  },
+  {
+    "id": "event-d9ca8e0ac3a5ea64ad2d",
+    "title": "NEW WAVE CITY",
+    "date": "2027-03-27",
+    "startTime": "21:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/new-wave-city-29/"
+  },
+  {
     "id": "event-a112b43ce8f002d33da6",
     "title": "Informatiepunt Digitale Overheid (IDO)",
     "date": "2027-03-30",
@@ -3737,6 +6050,15 @@
     "url": "https://dok.op-shop.nl/7735/peutervoorlezen-1/30-03-2027"
   },
   {
+    "id": "event-b674770d6493773b330b",
+    "title": "BEZ OBMEZHEN",
+    "date": "2027-03-30",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/bez-obmezhen-3/"
+  },
+  {
     "id": "event-25cc4eb5cf0b2b49d5e1",
     "title": "Taalcafé",
     "date": "2027-03-30",
@@ -3744,6 +6066,24 @@
     "endTime": "21:30",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7723/taalcafe/30-03-2027"
+  },
+  {
+    "id": "event-9d19453493baedaf5302",
+    "title": "Soundscape #6",
+    "date": "2027-03-31",
+    "startTime": "19:30",
+    "endTime": "23:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/soundscape-6/2027-03-31-1930/"
+  },
+  {
+    "id": "event-0fc46fccd838385c811e",
+    "title": "DAVINA MICHELLE",
+    "date": "2027-03-31",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/davina-michelle-5/"
   },
   {
     "id": "event-e5ebc8e58acdc5c111ac",
@@ -3800,6 +6140,60 @@
     "url": "https://dok.op-shop.nl/7657/informatiepunt-digitale-overheid-ido/02-04-2027"
   },
   {
+    "id": "event-9234d8621b13d5b8c638",
+    "title": "ABSYNTHE MINDED",
+    "date": "2027-04-02",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/absynthe-minded/"
+  },
+  {
+    "id": "event-23a61419523d2466654a",
+    "title": "DansClick 28",
+    "date": "2027-04-02",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/dansclick-28/2027-04-02-2015/"
+  },
+  {
+    "id": "event-1f21f4c32e60abd71c15",
+    "title": "OFFprojects open class",
+    "date": "2027-04-03",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-04-03-1030/"
+  },
+  {
+    "id": "event-3c6fdfb5812d63ee1cab",
+    "title": "AMINA",
+    "date": "2027-04-03",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/amina/"
+  },
+  {
+    "id": "event-3eee3841d044cc268ca4",
+    "title": "Leemte",
+    "date": "2027-04-03",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/leemte/2027-04-03-2015/"
+  },
+  {
+    "id": "event-38a05a4b6dd9a8342ffd",
+    "title": "Leemte",
+    "date": "2027-04-04",
+    "startTime": "16:00",
+    "endTime": "17:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/leemte/2027-04-04-1600/"
+  },
+  {
     "id": "event-08729a29e38a5fa70229",
     "title": "Te mooi om waar te zijn? Informatieve bijeenkomst over online veiligheid",
     "date": "2027-04-05",
@@ -3807,6 +6201,15 @@
     "endTime": "21:00",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7481/te-mooi-om-waar-te-zijn-informatieve-bijeenkomst-over-online-veiligheid/05-04-2027"
+  },
+  {
+    "id": "event-359db23736a0c66c4627",
+    "title": "DRAUGVEIL",
+    "date": "2027-04-05",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/draugveil-2/"
   },
   {
     "id": "event-0e3398c7adade74a9e3d",
@@ -3872,6 +6275,24 @@
     "url": "https://dok.op-shop.nl/7658/informatiepunt-digitale-overheid-ido/09-04-2027"
   },
   {
+    "id": "event-e5fc9c2509bd04ad293b",
+    "title": "OFFprojects open class",
+    "date": "2027-04-10",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-04-10-1030/"
+  },
+  {
+    "id": "event-e6d27702a0529672f23e",
+    "title": "Plantenruilbeurs voorjaar 2027",
+    "date": "2027-04-10",
+    "startTime": "10:30",
+    "endTime": null,
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/plantenruilbeurs-voorjaar-2027"
+  },
+  {
     "id": "event-624e74f70482f79fdbc8",
     "title": "Het Blauwe Podium in OPEN",
     "date": "2027-04-10",
@@ -3917,6 +6338,24 @@
     "url": "https://dok.op-shop.nl/7737/peutervoorlezen-1/13-04-2027"
   },
   {
+    "id": "event-23b4f254c0d584e1c5d2",
+    "title": "BEN CAPLAN",
+    "date": "2027-04-13",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/ben-caplan-3/"
+  },
+  {
+    "id": "event-68e6742e58aad66b056e",
+    "title": "THE 113",
+    "date": "2027-04-14",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/the-113/"
+  },
+  {
     "id": "event-5f5d0ae1398c9b4030fd",
     "title": "Peutervoorlezen+",
     "date": "2027-04-15",
@@ -3935,6 +6374,15 @@
     "url": "https://dok.op-shop.nl/7621/spreekuur-jongeren-informatie-punt-jip/15-04-2027"
   },
   {
+    "id": "event-443186365b079f119cc7",
+    "title": "KENSINGTON",
+    "date": "2027-04-15",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/kensington-7/"
+  },
+  {
     "id": "event-e16944448474d71cafe6",
     "title": "Informatiepunt Digitale Overheid (IDO)",
     "date": "2027-04-16",
@@ -3942,6 +6390,69 @@
     "endTime": "12:00",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7659/informatiepunt-digitale-overheid-ido/16-04-2027"
+  },
+  {
+    "id": "event-44681e4f61d2bed4b7bd",
+    "title": "KENSINGTON",
+    "date": "2027-04-16",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/kensington164/"
+  },
+  {
+    "id": "event-e272f6cf528899257ab0",
+    "title": "Women Only Night",
+    "date": "2027-04-16",
+    "startTime": "20:15",
+    "endTime": "21:45",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/women-only-night/2027-04-16-2015/"
+  },
+  {
+    "id": "event-9baeffc725db8f0bf531",
+    "title": "OFFprojects open class",
+    "date": "2027-04-17",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-04-17-1030/"
+  },
+  {
+    "id": "event-6d311584f4cc0a2a7a77",
+    "title": "JETT REBEL",
+    "date": "2027-04-17",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/jett-rebel-9/"
+  },
+  {
+    "id": "event-34db1f1a2d3d6c6cdcaa",
+    "title": "JIM GARDNER",
+    "date": "2027-04-17",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/jim-gardner/"
+  },
+  {
+    "id": "event-c744b512091d5c1802cf",
+    "title": "Bambie speelt Bambi",
+    "date": "2027-04-17",
+    "startTime": "20:15",
+    "endTime": "21:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/bambie-speelt-bambi/2027-04-17-2015/"
+  },
+  {
+    "id": "event-b7131a93c57516f4fdd8",
+    "title": "THE SLOW SHOW",
+    "date": "2027-04-18",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/the-slow-show/"
   },
   {
     "id": "event-53772dea33576fd60548",
@@ -3980,6 +6491,33 @@
     "url": "https://dok.op-shop.nl/7311/open-architectuurcafe-lezing/20-04-2027"
   },
   {
+    "id": "event-f93e3c69134c0ca7c63f",
+    "title": "HIGH FADE",
+    "date": "2027-04-20",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/high-fade-3/"
+  },
+  {
+    "id": "event-1f690e954e3a96799bd7",
+    "title": "ArtScience MA On Stage",
+    "date": "2027-04-21",
+    "startTime": "20:15",
+    "endTime": "21:45",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/artscience-ma-on-stage/2027-04-21-2015/"
+  },
+  {
+    "id": "event-6ad023a0a0a8f859e6a8",
+    "title": "KIM WILDE",
+    "date": "2027-04-21",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/kim-wilde-3/"
+  },
+  {
     "id": "event-14f375fa3db802dc4aa7",
     "title": "Peutervoorlezen+",
     "date": "2027-04-22",
@@ -4016,6 +6554,24 @@
     "url": "https://dok.op-shop.nl/7660/informatiepunt-digitale-overheid-ido/23-04-2027"
   },
   {
+    "id": "event-8ef8526a079ee761cd59",
+    "title": "KIM CHURCHILL",
+    "date": "2027-04-23",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/kim-churchill-3/"
+  },
+  {
+    "id": "event-14ed4f76ed2fc05158bf",
+    "title": "OFFprojects open class",
+    "date": "2027-04-24",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-04-24-1030/"
+  },
+  {
     "id": "event-4e1b837787ccb16a3653",
     "title": "Digitale Huiskamer",
     "date": "2027-04-24",
@@ -4032,6 +6588,33 @@
     "endTime": "16:00",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7879/coderdojo-in-open-april/24-04-2027"
+  },
+  {
+    "id": "event-4534d4f8c8e304429bc6",
+    "title": "GRUNT",
+    "date": "2027-04-24",
+    "startTime": "19:30",
+    "endTime": "19:45",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/grunt/2027-04-24-1930/"
+  },
+  {
+    "id": "event-715a14b07316472c5ffd",
+    "title": "BANSHEE",
+    "date": "2027-04-24",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/banshee/2027-04-24-2015/"
+  },
+  {
+    "id": "event-9fb160498d1b7654fac9",
+    "title": "BANSHEE",
+    "date": "2027-04-25",
+    "startTime": "16:00",
+    "endTime": "17:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/banshee/2027-04-25-1600/"
   },
   {
     "id": "event-676286ebd1ff203dd8cd",
@@ -4079,6 +6662,24 @@
     "url": "https://cultuurlab.stager.co/shop/comedylab"
   },
   {
+    "id": "event-e79a3e22b01c30a1b5b9",
+    "title": "COUNTRY CLUB",
+    "date": "2027-04-30",
+    "startTime": "18:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/country-club-30-4/"
+  },
+  {
+    "id": "event-b8e8abfdd47295ef82f5",
+    "title": "BANSHEE",
+    "date": "2027-04-30",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/banshee/2027-04-30-2015/"
+  },
+  {
     "id": "event-6351e9e2fd80c756c782",
     "title": "Pubquiz",
     "date": "2027-04-30",
@@ -4086,6 +6687,51 @@
     "endTime": null,
     "venue": "Cultuurlab",
     "url": "https://www.ticketkantoor.nl/shop/JXbaZRohkH"
+  },
+  {
+    "id": "event-8af0e471d59215162633",
+    "title": "OFFprojects open class",
+    "date": "2027-05-01",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-05-01-1030/"
+  },
+  {
+    "id": "event-9142606034692bfffb2f",
+    "title": "Klein Verzet",
+    "date": "2027-05-01",
+    "startTime": "19:00",
+    "endTime": "20:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/klein-verzet/2027-05-01-1900/"
+  },
+  {
+    "id": "event-7fe4aaa4e287945ce90a",
+    "title": "BETTIE SERVEERT",
+    "date": "2027-05-01",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/bettie-serveert-3/"
+  },
+  {
+    "id": "event-88d645405c27cf075bfb",
+    "title": "BANSHEE",
+    "date": "2027-05-01",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/banshee/2027-05-01-2015/"
+  },
+  {
+    "id": "event-bbd419040dacf4816905",
+    "title": "BANSHEE",
+    "date": "2027-05-02",
+    "startTime": "16:00",
+    "endTime": "17:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/banshee/2027-05-02-1600/"
   },
   {
     "id": "event-02ec42153cb6017b258f",
@@ -4133,6 +6779,15 @@
     "url": "https://dok.op-shop.nl/7338/schrijfcafe/06-05-2027"
   },
   {
+    "id": "event-1b1e5d243b60ae9b8a36",
+    "title": "PAARD360: HIQPY",
+    "date": "2027-05-06",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/hiqpy-paard360/"
+  },
+  {
     "id": "event-fe3089ff4a15dc5e4556",
     "title": "DJAM! | Joep Pelt, Bounaly Traoré and special guest Afel Bocoum",
     "date": "2027-05-06",
@@ -4140,6 +6795,51 @@
     "endTime": null,
     "venue": "HAL015",
     "url": "https://hal015.nl/product/djam-joep-pelt-bounaly-traore-and-special-guest-afel-bocoum/"
+  },
+  {
+    "id": "event-f65c14431e71e43ef373",
+    "title": "OFFprojects open class",
+    "date": "2027-05-08",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-05-08-1030/"
+  },
+  {
+    "id": "event-823c3785da411efaf70d",
+    "title": "Lingua Ignota",
+    "date": "2027-05-08",
+    "startTime": "19:15",
+    "endTime": "20:00",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/lingua-ignota/2027-05-08-1915/"
+  },
+  {
+    "id": "event-1a3e30a4ac007cef99a5",
+    "title": "DANNY BRYANT",
+    "date": "2027-05-08",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/danny-bryant/"
+  },
+  {
+    "id": "event-65d577d314db8cdb2eae",
+    "title": "Tales and Mutability",
+    "date": "2027-05-08",
+    "startTime": "20:15",
+    "endTime": "21:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/tales-and-mutability/2027-05-08-2015/"
+  },
+  {
+    "id": "event-22eb3658b6c9b72b326a",
+    "title": "Workshop: Vogeltjes Schilderen - Liesbeth Tatjana (mei)",
+    "date": "2027-05-09",
+    "startTime": "12:00",
+    "endTime": "17:00",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/workshop-vogeltjes-schilderen-liesbeth-tatjana-mei"
   },
   {
     "id": "event-0e701526218f6b5f739c",
@@ -4169,6 +6869,15 @@
     "url": "https://dok.op-shop.nl/7624/spreekuur-jongeren-informatie-punt-jip/13-05-2027"
   },
   {
+    "id": "event-d6378cd960c0c3a5001d",
+    "title": "Bambie speelt iets NIEUWS. De goednieuws show / De slechtnieuws show",
+    "date": "2027-05-13",
+    "startTime": "20:15",
+    "endTime": "21:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/bambie-speelt-iets-nieuws-de-goednieuws-show-de-slechtnieuws-show/2027-05-13-2015/"
+  },
+  {
     "id": "event-7c18afa8c59275950db4",
     "title": "Marie Koet + Chris Verlaan + Vincent Geers + Céline Schrama",
     "date": "2027-05-13",
@@ -4176,6 +6885,42 @@
     "endTime": null,
     "venue": "Cultuurlab",
     "url": "https://cultuurlab.stager.co/shop/comedylab"
+  },
+  {
+    "id": "event-6ce27e07983e94e914ce",
+    "title": "Bambie speelt iets NIEUWS. De goednieuws show / De slechtnieuws show",
+    "date": "2027-05-14",
+    "startTime": "20:15",
+    "endTime": "21:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/bambie-speelt-iets-nieuws-de-goednieuws-show-de-slechtnieuws-show/2027-05-14-2015/"
+  },
+  {
+    "id": "event-669ffac40b08d45b7589",
+    "title": "OFFprojects open class",
+    "date": "2027-05-15",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-05-15-1030/"
+  },
+  {
+    "id": "event-9f7c8b5d0d81de5e072e",
+    "title": "Moment of Truth",
+    "date": "2027-05-15",
+    "startTime": "14:30",
+    "endTime": "19:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/moment-of-truth/2027-05-15-1430/"
+  },
+  {
+    "id": "event-2d61bf6fbc641104b239",
+    "title": "Bambie speelt iets NIEUWS. De goednieuws show / De slechtnieuws show",
+    "date": "2027-05-15",
+    "startTime": "20:15",
+    "endTime": "21:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/bambie-speelt-iets-nieuws-de-goednieuws-show-de-slechtnieuws-show/2027-05-15-2015/"
   },
   {
     "id": "event-7cc390db62021bcc31ac",
@@ -4205,6 +6950,15 @@
     "url": "https://dok.op-shop.nl/7312/open-architectuurcafe-lezing/18-05-2027"
   },
   {
+    "id": "event-e0e7c38768e9be415046",
+    "title": "THE BLACK SEEDS",
+    "date": "2027-05-18",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/the-black-seeds/"
+  },
+  {
     "id": "event-ff42294ea728a902e41f",
     "title": "Peutervoorlezen+",
     "date": "2027-05-20",
@@ -4223,6 +6977,24 @@
     "url": "https://dok.op-shop.nl/7625/spreekuur-jongeren-informatie-punt-jip/20-05-2027"
   },
   {
+    "id": "event-31189cedbbd681f02c75",
+    "title": "Een Harp onder de Riem",
+    "date": "2027-05-20",
+    "startTime": "19:00",
+    "endTime": "19:50",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/een-harp-onder-de-riem/2027-05-20-1900/"
+  },
+  {
+    "id": "event-fd6672d231c96481d425",
+    "title": "Bambie speelt iets NIEUWS. De goednieuws show / De slechtnieuws show",
+    "date": "2027-05-20",
+    "startTime": "20:15",
+    "endTime": "21:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/bambie-speelt-iets-nieuws-de-goednieuws-show-de-slechtnieuws-show/2027-05-20-2015/"
+  },
+  {
     "id": "event-d1078a0aa24ad48992df",
     "title": "De Tafel van Delft",
     "date": "2027-05-21",
@@ -4232,6 +7004,24 @@
     "url": "https://dok.op-shop.nl/7635/de-tafel-van-delft/21-05-2027"
   },
   {
+    "id": "event-fa0283bbaa27d6be0d43",
+    "title": "Bambie speelt iets NIEUWS. De goednieuws show / De slechtnieuws show",
+    "date": "2027-05-21",
+    "startTime": "20:15",
+    "endTime": "21:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/bambie-speelt-iets-nieuws-de-goednieuws-show-de-slechtnieuws-show/2027-05-21-2015/"
+  },
+  {
+    "id": "event-bcd1d14d1a162f4e0d52",
+    "title": "OFFprojects open class",
+    "date": "2027-05-22",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-05-22-1030/"
+  },
+  {
     "id": "event-173d43b37c0f2e38930a",
     "title": "Digitale Huiskamer",
     "date": "2027-05-22",
@@ -4239,6 +7029,15 @@
     "endTime": "15:00",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7774/digitale-huiskamer/22-05-2027"
+  },
+  {
+    "id": "event-8812aab1d853c28291f3",
+    "title": "Bambie speelt iets NIEUWS. De goednieuws show / De slechtnieuws show",
+    "date": "2027-05-22",
+    "startTime": "20:15",
+    "endTime": "21:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/bambie-speelt-iets-nieuws-de-goednieuws-show-de-slechtnieuws-show/2027-05-22-2015/"
   },
   {
     "id": "event-56b99934b5c01f7a905e",
@@ -4286,6 +7085,42 @@
     "url": "https://www.ticketkantoor.nl/shop/BBEYpnHfeO"
   },
   {
+    "id": "event-d49f1eb6fd1e1fbf274a",
+    "title": "Hortus Plants & Art Fair 2027",
+    "date": "2027-05-29",
+    "startTime": "10:00",
+    "endTime": "17:00",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/hortus-plants-art-fair-2027"
+  },
+  {
+    "id": "event-e664e32e76086e1f457a",
+    "title": "OFFprojects open class",
+    "date": "2027-05-29",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-05-29-1030/"
+  },
+  {
+    "id": "event-52b723789d7d95b34de6",
+    "title": "Hortus Plants & Art Fair 2027",
+    "date": "2027-05-30",
+    "startTime": "10:00",
+    "endTime": "17:00",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/hortus-plants-art-fair-2027"
+  },
+  {
+    "id": "event-846ba0cef8c49416df44",
+    "title": "KOnStruCt#31",
+    "date": "2027-05-31",
+    "startTime": "20:15",
+    "endTime": "21:15",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/konstruct31/2027-05-31-2015/"
+  },
+  {
     "id": "event-c72f9c42d3623cfac262",
     "title": "Digitale Huiskamer",
     "date": "2027-06-01",
@@ -4313,6 +7148,33 @@
     "url": "https://dok.op-shop.nl/7339/schrijfcafe/03-06-2027"
   },
   {
+    "id": "event-3469ed1b5b31571d906b",
+    "title": "OFFprojects open class",
+    "date": "2027-06-05",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-06-05-1030/"
+  },
+  {
+    "id": "event-4e67e7119aa46c0c86b4",
+    "title": "Workshop: klein houtsnijden - Teresa Hunyadi (6 juni)",
+    "date": "2027-06-06",
+    "startTime": "12:45",
+    "endTime": "15:00",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/workshop-klein-houtsnijden-teresa-hunyadi-6-juni"
+  },
+  {
+    "id": "event-d1551f94e5595a57edeb",
+    "title": "STEEL PULSE",
+    "date": "2027-06-08",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/steel-pulse-2/"
+  },
+  {
     "id": "event-176b53ee80fdaa84102f",
     "title": "Spreekuur Jongeren Informatie Punt (JIP)",
     "date": "2027-06-10",
@@ -4320,6 +7182,15 @@
     "endTime": "17:00",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7628/spreekuur-jongeren-informatie-punt-jip/10-06-2027"
+  },
+  {
+    "id": "event-4419f92b8a3dac0711e6",
+    "title": "OFFprojects open class",
+    "date": "2027-06-12",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-06-12-1030/"
   },
   {
     "id": "event-b54c7a84cedc05379786",
@@ -4340,6 +7211,24 @@
     "url": "https://dok.op-shop.nl/7313/open-architectuurcafe-lezing/15-06-2027"
   },
   {
+    "id": "event-d90de1d2bb5f04ebb27c",
+    "title": "OFFprojects open class",
+    "date": "2027-06-19",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-06-19-1030/"
+  },
+  {
+    "id": "event-08798c8631d7f0b15dde",
+    "title": "Workshop: Vogeltjes Schilderen - Liesbeth Tatjana (juni)",
+    "date": "2027-06-20",
+    "startTime": "12:00",
+    "endTime": "17:00",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/workshop-vogeltjes-schilderen-liesbeth-tatjana-juni"
+  },
+  {
     "id": "event-4559e60fa41e34c048ac",
     "title": "Veteranencafé",
     "date": "2027-06-24",
@@ -4358,6 +7247,15 @@
     "url": "https://www.ticketkantoor.nl/shop/bEUWBvoifj"
   },
   {
+    "id": "event-77fa6c05f6b21dfd9af4",
+    "title": "OFFprojects open class",
+    "date": "2027-06-26",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "venue": "Korzo",
+    "url": "https://korzo.nl/nl/programma/voorstellingen/offprojects-open-class/2027-06-26-1030/"
+  },
+  {
     "id": "event-12b3d414b11ecfe887e7",
     "title": "Digitale Huiskamer",
     "date": "2027-06-26",
@@ -4367,6 +7265,15 @@
     "url": "https://dok.op-shop.nl/7776/digitale-huiskamer/26-06-2027"
   },
   {
+    "id": "event-178eaa4b352cd2bb8df5",
+    "title": "Workshop: Botanische kleur & borduurwerk - Dora Tiho (3 juli)",
+    "date": "2027-07-03",
+    "startTime": "11:00",
+    "endTime": "15:30",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/workshop-botanische-kleur-borduurwerk-dora-tiho-3-juli"
+  },
+  {
     "id": "event-e9448379c23a4e868d32",
     "title": "Digitale Huiskamer",
     "date": "2027-07-06",
@@ -4374,6 +7281,33 @@
     "endTime": "15:00",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7777/digitale-huiskamer/06-07-2027"
+  },
+  {
+    "id": "event-a8ed219fe8687d55e9ae",
+    "title": "Workshop: Print & Stitch – Dora Tiho (juli)",
+    "date": "2027-07-10",
+    "startTime": "11:00",
+    "endTime": "15:30",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/workshop-print-stitch-dora-tiho-juli-1"
+  },
+  {
+    "id": "event-406f7a21415c9dea09f5",
+    "title": "Workshop: Vogeltjes Schilderen - Liesbeth Tatjana (juli)",
+    "date": "2027-07-11",
+    "startTime": "12:00",
+    "endTime": "17:00",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/workshop-vogeltjes-schilderen-liesbeth-tatjana-juli-1"
+  },
+  {
+    "id": "event-74462017c0141e55e3d1",
+    "title": "Workshop: Botanical Gel Plate Printing – Dora Tiho (juli)",
+    "date": "2027-07-17",
+    "startTime": "11:00",
+    "endTime": "15:30",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/workshop-botanical-gel-plate-printing-dora-tiho-juli"
   },
   {
     "id": "event-680cf9a7c629f26ea368",
@@ -4394,6 +7328,69 @@
     "url": "https://dok.op-shop.nl/7778/digitale-huiskamer/24-07-2027"
   },
   {
+    "id": "event-c620a86fb07291ed98e9",
+    "title": "Workshop: Botanische kleur & borduurwerk - Dora Tiho (31 juli)",
+    "date": "2027-07-31",
+    "startTime": "11:00",
+    "endTime": "15:30",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/workshop-botanische-kleur-borduurwerk-dora-tiho-31-juli"
+  },
+  {
+    "id": "event-b9031a0f94f9f8310f95",
+    "title": "Workshop: Print & Stitch – Dora Tiho (aug)",
+    "date": "2027-08-07",
+    "startTime": "11:00",
+    "endTime": "15:30",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/workshop-print-stitch-dora-tiho-aug"
+  },
+  {
+    "id": "event-3231c6e6ed4bdd08a63d",
+    "title": "Workshop: Botanical Gel Plate Printing – Dora Tiho (21 aug)",
+    "date": "2027-08-21",
+    "startTime": "11:00",
+    "endTime": "15:30",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/workshop-botanical-gel-plate-printing-dora-tiho-21-aug"
+  },
+  {
+    "id": "event-72a9645eaf12e002ff4d",
+    "title": "Workshop: klein houtsnijden - Teresa Hunyadi (5 sept)",
+    "date": "2027-09-05",
+    "startTime": "12:45",
+    "endTime": "15:00",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/workshop-klein-houtsnijden-teresa-hunyadi-5-sept"
+  },
+  {
+    "id": "event-af60125db6ef7876d9aa",
+    "title": "THE BLUESBONES",
+    "date": "2027-09-09",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/the-bluesbones/"
+  },
+  {
+    "id": "event-3352dc03733721eb96b4",
+    "title": "EXTINCE",
+    "date": "2027-09-10",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/extince-3/"
+  },
+  {
+    "id": "event-9e0c546386efec92c50f",
+    "title": "Workshop: Botanische kleur & borduurwerk - Dora Tiho (sept)",
+    "date": "2027-09-18",
+    "startTime": "11:00",
+    "endTime": "15:30",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/workshop-botanische-kleur-borduurwerk-dora-tiho-sept"
+  },
+  {
     "id": "event-aab654bffdef00697fb9",
     "title": "OPEN: Architectuurcafé lezing",
     "date": "2027-09-21",
@@ -4401,6 +7398,42 @@
     "endTime": "21:30",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7314/open-architectuurcafe-lezing/21-09-2027"
+  },
+  {
+    "id": "event-4ec2f2a816966b15284d",
+    "title": "Workshop: Print & Stitch – Dora Tiho (sept)",
+    "date": "2027-09-25",
+    "startTime": "11:00",
+    "endTime": "15:30",
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/workshop-print-stitch-dora-tiho-sept"
+  },
+  {
+    "id": "event-0e93d53e615515a3fef7",
+    "title": "STONE FOUNDATION",
+    "date": "2027-09-29",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/stone-foundation/"
+  },
+  {
+    "id": "event-a73d1e8313ecb26bbd6a",
+    "title": "Plantenruilbeurs najaar 2027",
+    "date": "2027-10-09",
+    "startTime": "10:30",
+    "endTime": null,
+    "venue": "TU Delft Hortus Botanicus",
+    "url": "https://www.tudelft.nl/hortus-botanicus/agenda/plantenruilbeurs-najaar-2027"
+  },
+  {
+    "id": "event-ba1480f0e54ffc0a8a7e",
+    "title": "ANA POPOVIC",
+    "date": "2027-10-17",
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/ana-popovic-7/"
   },
   {
     "id": "event-baad1c18fb0799d4f8dd",
@@ -4421,6 +7454,24 @@
     "url": "https://dok.op-shop.nl/7570/ya-bookfest-2027/30-10-2027"
   },
   {
+    "id": "event-7b552d2f207daeb0ca70",
+    "title": "ANOTHER TASTE",
+    "date": "2027-11-11",
+    "startTime": "20:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/another-taste/"
+  },
+  {
+    "id": "event-ecbe52f1de362841c348",
+    "title": "MULA",
+    "date": "2027-11-12",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/mula/"
+  },
+  {
     "id": "event-8411954ff210531dfc7e",
     "title": "OPEN: Architectuurcafé lezing",
     "date": "2027-11-16",
@@ -4428,5 +7479,32 @@
     "endTime": "21:30",
     "venue": "OPEN Delft",
     "url": "https://dok.op-shop.nl/7316/open-architectuurcafe-lezing/16-11-2027"
+  },
+  {
+    "id": "event-a6a6658c3e458dfa5a49",
+    "title": "KOVACS [nieuwe datum]",
+    "date": "2027-11-25",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/kovacs-8/"
+  },
+  {
+    "id": "event-6a58ad846c5aa0453721",
+    "title": "SPLENDID",
+    "date": "2027-11-26",
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/splendid-15/"
+  },
+  {
+    "id": "event-7df7036f9c844448dca6",
+    "title": "MULA: Extra show",
+    "date": "2027-12-04",
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "PAARD",
+    "url": "https://www.paard.nl/event/mula-extra-show-2/"
   }
 ]

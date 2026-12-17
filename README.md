@@ -2,7 +2,7 @@
 
 [Open the calendar](https://samuroo.github.io/event-scraper/) · [Source list](#event-sources) · [Status rules](#venue-status-rules) · [Add a venue](#adding-a-venue)
 
-Find events from **18 active sources** in Delft, Rotterdam and Den Haag.
+Find events from **23 active sources** in Delft, Rotterdam and Den Haag.
 Choose cities, apply a preset and expand **Sources** to adjust individual venues.
 Presets only affect visible sources. Hidden cities keep their selections.
 
@@ -158,6 +158,10 @@ Use the ID with `python scraper/validate.py` for any active row.
 | [OPEN Delft](https://www.opendelft.info/agenda) | `open_delft` | Learning | 🟢 Working | 2026-09-27 | Activity calendar. Multi-day listings appear on their first day. |
 | [Wolbodo](https://wolpop.nl/agenda/) (Delft) | `wolbodo` | Music, Arts | 🟡 Partial | 2026-12-09 | Wolpop agenda and event JSON-LD. Only public events at Wolbodo. |
 | [Gemeente Delft](https://www.delft.nl/evenementen-delft) (Delft) | `gemeente_delft` | Arts | 🟡 Partial | 2026-12-09 | Permit table, including pending applications. Each day of a range appears without a time. |
+| [De Kurk](https://www.dekurk.nl/agenda) | `de_kurk` | Music, Arts | 🟡 Partial | 2026-12-17 | Dated agenda cards and explicit detail-page start/end times; both wine tastings compared. Undated Nachtwacht and monthly dinner recurrences not expanded; ticket shop empty. |
+| [TU Delft Hortus Botanicus](https://www.tudelft.nl/hortus-botanicus/agenda) | `hortus_delft` | Arts, Learning | 🟡 Partial | 2026-12-17 | Both agenda pages and Event metadata. Plant-exchange start corrected from prose; Plants & Art Fair expanded using explicit daily hours. Pasar Botanica omitted pending a daily timetable. |
+| [Oude Kerk](https://www.oudeennieuwekerkdelft.nl/actuele-evenementen/) | `oude_kerk` | Arts, Music | ⚪ Planned | — | Inactive parser for the shared official API, strictly filtered to Oude Kerk. Attempt 2026-12-17: no upcoming one-off occurrences; concert page explicitly empty for Oude Kerk. Golgotha exhibition lacks daily visiting hours; feed ends 16 January but prose says 17 January. Nieuwe Kerk entries excluded. |
+| ['t Postkantoor](https://postkantoordelft.nl/) | `postkantoor` | — | ⚫ Disabled | — | No reliable dated public programme on 2026-12-17. Anniversary link `/10-jaar` returns 404; Postkamer/Balie are private-hire pages. Linked Facebook and Instagram disallow fetching. No parser or filter activated. |
 | [Theater de Veste](https://www.theaterdeveste.nl/programma) | `theater_de_veste` | — | ⚫ Disabled | — | Access challenge on 2026-09-29. No parser. Excluded from collection and filters. |
 
 ### Rotterdam
@@ -176,6 +180,9 @@ Use the ID with `python scraper/validate.py` for any active row.
 | Source | ID | Categories | Status | Last verified | Method and limits |
 | --- | --- | --- | --- | --- | --- |
 | [PIP](https://pipdenhaag.nl/events/) (Den Haag) | `pip` | Music, Arts | 🟡 Partial | 2026-12-09 | Upcoming cards. Checks weekday and year rollover. Untimed announcements skipped. |
+| [PAARD](https://www.paard.nl/event/) (Den Haag) | `paard` | Music, Arts | 🟡 Partial | 2026-12-17 | On-site halls and café; actual starts from detail pages, not incorrect listing metadata. Repeated dated ticket buttons become separate occurrences. External venues, unspecified festival locations and broken details omitted; end times left unknown unless explicitly labelled. |
+| [Flora Filmtheater & Café Restaurant](https://florafilmtheater.nl/agenda) (Den Haag) | `flora` | Arts | 🟡 Partial | 2026-12-17 | Full film agenda and ScreeningEvent metadata, checked against visible times; sold-out shows retained. Three metadata-only screenings excluded. Restaurant and Flora *AiR checked: no dated public events; future prose-only announcements need review. No inferred end times. |
+| [Korzo](https://korzo.nl/nl/programma/voorstellingen/) (Den Haag) | `korzo` | Arts, Music, Learning | 🟡 Partial | 2026-12-17 | Paginated official programme feed; displayed occurrence dates/times, not production ranges. Own rooms only; cancellations and external locations excluded. 114 occurrences; six compared, including an untimed installation. Three grouped Songs for a Passerby booking-slot listings omitted. Prices not collected; zero minimum prices do not establish free admission. |
 
 ### Source notes
 

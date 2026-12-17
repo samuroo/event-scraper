@@ -9,6 +9,32 @@ and preserve unrelated edits. Use the environment setup in the
 [README](../README.md#run-the-scraper). On Windows, substitute
 `.\.venv\Scripts\python.exe` for `python` if the environment is inactive.
 
+## Scope and allowed changes
+
+Follow the steps below for each venue individually. Do not add extra
+deliverables or expand the task unless the user explicitly requests them.
+
+- For a normal venue addition, limit repository changes to the source module,
+  its registration in `scraper/run.py`, `src/data/sources.js`, the verified
+  records in `src/data/events.json`, and the README source table or brief
+  source notes. Update `scraper/validate.py` only if a venue-name mapping is
+  needed. Make the city metadata changes below only when adding a new city.
+- Do not create verification reports, dated Markdown files, research notes,
+  checklists, logs, helper scripts, saved website fixtures or other supporting
+  files in the repository. Use temporary files outside the repository for
+  investigation and targeted snapshot generation.
+- Run the existing tests. Do not add venue-specific tests, either in separate
+  files or in `scraper/tests/test_core.py`. Add reusable tests there only when
+  a necessary change actually modifies shared scraper behavior.
+- Reuse existing helpers. Do not introduce unrelated refactors, dependencies,
+  infrastructure or tooling as part of venue onboarding. Changes to shared
+  code must be necessary for the requested source and kept minimal.
+- Put persistent source status and limitations in the README. Give the
+  verification results directly in the final response, not in a new file.
+- Before finishing, inspect the diff and untracked files. Remove any extra
+  artifacts created during this task, preserve unrelated user work, and
+  explicitly report any required step that remains incomplete.
+
 ## 1. Find the public programme
 
 - Confirm the venue, city and official agenda. Check whether a shared ticket
@@ -73,7 +99,9 @@ for event in events[:5]:
   start/end times, venue and destination links. Look for missing listings as
   well as incorrect records. Compare prices where supported, distinguishing
   admission from booking fees and unknown prices from free entry. Until the
-  event format supports prices, document their availability separately.
+  event format supports prices, describe their availability in the final
+  response and, where useful, a brief README source note. Do not create a
+  separate price report.
 - Investigate each warning, including unexpected empty results. Fix extraction
   errors and recheck affected records. A successful exit can include warnings.
   A structural pass alone cannot establish that the listings are accurate.
@@ -94,9 +122,10 @@ for event in events[:5]:
    as in `run.py` and use `write_events`. A single-source run with the default
    output would replace the entire calendar. Use a full refresh only when in
    scope and check for source failures before accepting the result.
-3. Run the shared checks below. Keep reusable offline checks in
-   `scraper/tests/test_core.py` when changing shared behavior. Avoid creating
-   per-venue test files or saved website fixtures.
+3. Run the existing shared checks below. A venue-only parser addition or fix
+   does not call for new tests. Do not add venue-specific tests to any file.
+   Only when necessary shared behavior changes, add reusable offline checks
+   to `scraper/tests/test_core.py`. Do not save website fixtures.
 
 ```sh
 python -m unittest discover -s scraper/tests -v
@@ -118,7 +147,8 @@ Record the last successful verification separately from any failed attempt.
 Preserve other sources' dates. Keep disabled and planned sources out of both
 the runner and the website filters.
 
-Report the source ID, city, live counts, validator outcome, number of listings
-compared and representative links. Explain warnings, missing data and any
+In the final response, report the source ID, city, live counts, validator
+outcome, number of listings compared and representative links. Explain warnings, missing data and any
 checks that could not run. State whether the website snapshot was updated
-and whether the core tests and build passed.
+and whether the core tests and build passed. This is a response to the user,
+not an instruction to create a verification document or any other extra file.

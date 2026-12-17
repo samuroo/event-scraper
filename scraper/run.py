@@ -23,11 +23,13 @@ from scraper.sources import hal015, bebop, open_delft, delfts_brouwhuis
 from scraper.sources import tu_delft, koornbeurs, steck, cultuurlab
 from scraper.sources import filmhuis_lumen, worm, maassilo, now_wow, jazzcafe_dizzy, mono, toffler
 from scraper.sources import wolbodo, pip, gemeente_delft
+from scraper.sources import paard, de_kurk, hortus_delft, flora
+from scraper.sources import korzo
 
 SOURCES = (hal015, bebop, open_delft, delfts_brouwhuis,
            tu_delft, koornbeurs, steck, cultuurlab,
            filmhuis_lumen, worm, maassilo, now_wow, jazzcafe_dizzy, mono, toffler,
-           wolbodo, pip, gemeente_delft)
+           wolbodo, pip, gemeente_delft, paard, de_kurk, hortus_delft, flora, korzo)
 OUTPUT = ROOT / "src" / "data" / "events.json"
 
 
